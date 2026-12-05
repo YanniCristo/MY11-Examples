@@ -10,6 +10,7 @@ Partite "di cartello" scelte ogni giorno (punteggio = importanza delle due squad
 | Venerdì | 5 dai campionati |
 | Sabato | 10 dai campionati |
 | Domenica | 10 dai campionati |
+| Lunedì | 3 dai campionati |
 | Martedì | 5 di Coppa 1 (Champions) |
 | Mercoledì | 5 di Coppa 1 (Champions) |
 | Giovedì | 3 di Coppa 2 (Europa League) + 2 di Coppa 3 (Conference) |

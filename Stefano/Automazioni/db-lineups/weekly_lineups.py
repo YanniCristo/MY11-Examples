@@ -59,6 +59,7 @@ CUPS = {
 }
 # Quante partite per giorno (lunedì=0 … domenica=6).
 PLAN = {
+    0: [('league', 3)],                                   # lunedì
     4: [('league', 5)],                                   # venerdì
     5: [('league', 10)],                                  # sabato
     6: [('league', 10)],                                  # domenica
