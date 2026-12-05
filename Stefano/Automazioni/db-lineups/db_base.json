@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 2026120502,
+ "version": 2026120503,
  "sections": [
   {
    "id": "weekend",
@@ -39,8 +39,8 @@
        "titleMode": "score",
        "module": "3-4-2-1",
        "logo": "Loghi/Europe/Germany/Bayern.webp",
-       "logoRight": "",
-       "jersey": "",
+       "logoRight": "-",
+       "jersey": "Maglie/Standard/Standard (4).png",
        "isNew": true,
        "subsOnly": true,
        "expiresAt": "2026-12-11T19:30:00Z",
@@ -124,7 +124,7 @@
        "titleMode": "score",
        "module": "4-2-3-1",
        "logo": "Loghi/Europe/Germany/Bayern.webp",
-       "logoRight": "",
+       "logoRight": "-",
        "jersey": "Maglie/Europe/Germany/Bayern.webp",
        "isNew": true,
        "subsOnly": true,

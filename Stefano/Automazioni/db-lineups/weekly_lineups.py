@@ -505,8 +505,11 @@ def lineups(game):
             'titleMode': 'score',
             'module': module,
             'logo': logo(home_t),
-            'logoRight': logo(away_t),
-            'jersey': f"Maglie/{team['folder']}/{team['file']}.webp" if team else '',
+            # '-' = nessun logo a destra (non ripetere quello di casa).
+            'logoRight': logo(away_t) or '-',
+            # Squadra non nostra: maglia Standard del suo colore.
+            'jersey': (f"Maglie/{team['folder']}/{team['file']}.webp" if team
+                       else standard_kit(roster['team'].get('color'))),
             'isNew': True,
             'subsOnly': True,
             'expiresAt': expires.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
@@ -606,6 +609,26 @@ MONTHS = {
 }
 WEEK_TITLE = ('Lineups della settimana', 'Lineups of the week', 'Compos de la semaine',
               'Alineaciones de la semana', 'Escalações da semana', 'Aufstellungen der Woche')
+
+
+# Maglie "Standard" dell'app (colore principale) per le squadre che non
+# abbiamo: si prende quella col colore più vicino a quello ESPN della squadra.
+STANDARD_KITS = {
+    1: (230, 110, 0), 2: (235, 225, 0), 3: (0, 200, 40), 4: (10, 50, 230),
+    5: (225, 0, 0), 6: (150, 10, 40), 7: (230, 50, 10), 8: (10, 15, 70),
+    9: (0, 160, 160), 10: (235, 110, 140), 11: (200, 140, 20), 12: (40, 40, 40),
+    13: (240, 240, 240), 14: (130, 20, 230), 15: (0, 195, 235), 16: (230, 0, 170),
+}
+
+
+def standard_kit(hex_color):
+    """'Maglie/Standard/Standard (N).png' col colore più vicino (sennò bianca)."""
+    try:
+        c = tuple(int(hex_color.strip('#')[i:i + 2], 16) for i in (0, 2, 4))
+    except (ValueError, AttributeError, TypeError):
+        return 'Maglie/Standard/Standard (13).png'
+    n = min(STANDARD_KITS, key=lambda k: sum((a - b) ** 2 for a, b in zip(c, STANDARD_KITS[k])))
+    return f'Maglie/Standard/Standard ({n}).png'
 
 
 def league_names(label):
