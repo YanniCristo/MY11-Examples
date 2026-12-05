@@ -53,5 +53,5 @@ Quando si aggiungono o cambiano regole, si aggiorna questo file.
 ## TEAM OF THE WEEK MY11 (team_of_week.py)
 - Ogni **lunedì alle 9:00 ora di Roma**: 4-3-3 dei migliori della settimana prima (lunedì–domenica). Sempre in testa a LINEUPS DELLA SETTIMANA, nome uguale in tutte le lingue. Vale 7 giorni.
 - Solo **Lega inglese, spagnola, italiana, tedesca, francese**; prima il migliore di ogni lega (se il ruolo è libero), poi gli altri per voto.
-- Voto: lega italiana = Fantacalcio.it; le altre = "voto MY11" calcolato dalle statistiche ESPN (gol, assist, parate, porta inviolata, risultato, cartellini).
+- Voto: **voto MY11 per tutti** (stessa scala), calcolato dalle statistiche ESPN (gol, assist, parate, porta inviolata, risultato, cartellini).
 - Eventi sullo slot: solo voto, gol, assist, rigori parati. Ogni giocatore con la maglia del suo club.

@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 2026120505,
+ "version": 2026120506,
  "sections": [
   {
    "id": "totw",
@@ -45,10 +45,10 @@
        "players": [
         {
          "id": "gk",
-         "starter": "HORNICEK",
+         "starter": "THIAM",
          "reserve": null,
          "rating": 8.0,
-         "jersey": "Maglie/Europe/England/Newcastle.webp"
+         "jersey": "Maglie/Europe/Italy/Monza.webp"
         },
         {
          "id": "lb",

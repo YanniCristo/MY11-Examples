@@ -5,10 +5,9 @@ Si pubblica il lunedì alle 9:00 (ora di Roma) e copre la settimana prima,
 da lunedì a domenica. Solo 5 campionati: Inghilterra, Spagna, Italia,
 Germania, Francia, e si cerca di avere almeno un giocatore da ognuno.
 
-Voto:
-- Lega italiana: voto Fantacalcio.it (Redazione), come le pagelle.
-- Altre leghe: "voto MY11" calcolato dalle statistiche ESPN (gol, assist,
-  parate, porta inviolata, risultato, cartellini). Vedi voto_my11().
+Voto: "voto MY11" per tutti, calcolato dalle statistiche ESPN (gol,
+assist, parate, porta inviolata, risultato, cartellini). Vedi voto_my11().
+Stessa scala in ogni lega (USE_FANTACALCIO = True: Fantacalcio per l'Italia).
 
 Eventi sullo slot: solo voto, gol, assist e rigori parati.
 
@@ -33,6 +32,7 @@ MODULE = '4-3-3'
 # Quanti per ruolo nel 4-3-3.
 NEED = {'gk': 1, 'def': 4, 'mid': 3, 'fw': 3}
 LIFE_DAYS = 7
+USE_FANTACALCIO = False
 
 
 def role(abbr):
@@ -93,8 +93,10 @@ def candidates(game):
     teams = {c['homeAway']: c for c in comp['competitors']}
     score = {c['team']['id']: int(c.get('score') or 0) for c in comp['competitors']}
     folder = W.folder_of(game)
+    # Voto MY11 per tutti (stessa scala in ogni lega). True = Fantacalcio
+    # per la lega italiana.
     votes = {}
-    if game['league'] == 'ita.1':
+    if USE_FANTACALCIO and game['league'] == 'ita.1':
         votes = W.fantacalcio_votes(game['home'], game['away'], game['kickoff'])
     saved_against = penalties_saved(s)
     out = []
