@@ -105,6 +105,13 @@ ALIASES = {
     'shakhtar donetsk': 'Shakhtar', 'atletico-mg': 'Atletico Mineiro',
     'athletico-pr': 'Athletico-PR', 'red bull bragantino': 'Bragantino',
     'sao paulo': 'Sao Paulo', 'vasco da gama': 'Vasco',
+    'coventry city': 'Coventry', 'hull city': 'Hull', 'ipswich town': 'Ipswich',
+    'leeds united': 'Leeds', 'deportivo': 'Deportivo La Coruna',
+    'deportivo la coruna': 'Deportivo La Coruna', 'sc paderborn 07': 'Paderborn',
+    'stade rennais': 'Rennes',
+    'feyenoord rotterdam': 'Feyenoord', 'psv eindhoven': 'PSV',
+    'ajax amsterdam': 'Ajax', 'f.c. kobenhavn': 'Copenhagen',
+    'f.c. kbenhavn': 'Copenhagen',
 }
 # Sigle a 3 lettere (REGOLE_MY11.md); per le altre squadre la sigla ESPN.
 CODES = {
@@ -198,6 +205,29 @@ def our_team(espn_name, folder=None):
     if folder is not None:
         return our_team(espn_name, None)
     return None
+
+
+# Una squadra è "di cartello" da questo punteggio BIG in su.
+IMPORTANT = 7.0
+
+
+def folder_of(game):
+    return (LEAGUES.get(game['league']) or CUPS.get(game['league']))[1]
+
+
+def sides_to_publish(game, folder, home_goals, away_goals):
+    """Solo la formazione della squadra di cartello; entrambe solo se sono
+    tutte e due importanti. Se nessuna è nella lista BIG: chi ha vinto
+    (pareggio: in casa)."""
+    def big(name):
+        t = our_team(name, folder)
+        return BIG.get(t['name'], 0) if t else 0
+    hb, ab = big(game['home']), big(game['away'])
+    if hb >= IMPORTANT and ab >= IMPORTANT:
+        return {'home', 'away'}
+    if hb != ab:
+        return {'home'} if hb > ab else {'away'}
+    return {'away'} if away_goals > home_goals else {'home'}
 
 
 def prestige(espn_name, folder, weight):
@@ -433,8 +463,11 @@ def lineups(game):
         _season(game['kickoff'])
         votes = fantacalcio_votes(game['home'], game['away'], game['kickoff'])
     out = []
+    wanted = sides_to_publish(game, folder_of(game), int(hs or 0), int(as_ or 0))
     for roster in s.get('rosters', []):
         side = roster['homeAway']
+        if side not in wanted:
+            continue
         team_name = roster['team']['displayName']
         players = roster.get('roster') or []
         starters = [p for p in players if p.get('starter')]
@@ -461,6 +494,10 @@ def lineups(game):
         if module is None:
             continue
         team = our_team(team_name, folder)
+        if team is None and game['league'] in LEAGUES:
+            # Tutte le squadre dei campionati scelti hanno maglia e logo:
+            # se succede, manca un alias in ALIASES.
+            print(f'ATTENZIONE: squadra non riconosciuta "{team_name}" ({game["league"]})')
         entry_players = []
         for ids, row in zip(MODS[module], rows):
             for sid, p in zip(ids, row):

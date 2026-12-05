@@ -43,3 +43,9 @@ Lo script legge il DB online (Firestore `catalog/db_lineups_v3` del progetto `my
 - `db_base.json` – copia del DB dell'app, usata solo se il documento online non c'è ancora.
 
 Quando si aggiungono o cambiano regole, si aggiorna questo file.
+
+## Quale squadra pubblicare (dicembre 2026)
+- Per ogni partita scelta si pubblica **solo la formazione della squadra di cartello** (la più importante della lista BIG).
+- **Entrambe** solo se tutte e due sono importanti (punteggio BIG ≥ 7, es. Chelsea-Liverpool, Inter-Milan).
+- Se nessuna delle due è nella lista BIG: chi ha vinto; in caso di pareggio, quella di casa.
+- Tutte le squadre dei campionati scelti hanno maglia e logo nell'app (nome file = nome squadra, es. `Maglie/Europe/Germany/Paderborn.webp`). I nomi ESPN diversi (es. "SC Paderborn 07") si collegano con ALIASES; se il robot scrive "ATTENZIONE: squadra non riconosciuta" manca un alias.
