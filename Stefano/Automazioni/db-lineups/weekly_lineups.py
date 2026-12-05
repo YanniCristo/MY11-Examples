@@ -113,13 +113,21 @@ CODES = {
     'Bologna': 'BOL', 'Torino': 'TOR', 'Genoa': 'GEN', 'Cagliari': 'CAG',
     'Como': 'COM', 'Lecce': 'LEC', 'Udinese': 'UDI', 'Parma': 'PAR',
     'Sassuolo': 'SAS', 'Monza': 'MON', 'Venezia': 'VEN', 'Frosinone': 'FRO',
+    # Sigle ESPN poco chiare o doppie.
+    'Bayern': 'BAY', 'Dortmund': 'BVB', 'Leverkusen': 'LEV', 'Sporting': 'SCP',
+    'Benfica': 'BEN', 'Porto': 'POR', 'Man City': 'MCI', 'Man United': 'MUN',
+    'Atletico Madrid': 'ATM', 'Real Madrid': 'RMA', 'Barcelona': 'BAR',
 }
+# Per nome ESPN, se la squadra non è in teams.json.
+ESPN_CODES = {'SC Paderborn 07': 'PAD'}
 
 
 def code(espn_team, folder):
     t = our_team(espn_team['displayName'], folder)
     if t and t['name'] in CODES:
         return CODES[t['name']]
+    if espn_team['displayName'] in ESPN_CODES:
+        return ESPN_CODES[espn_team['displayName']]
     ab = plain(espn_team.get('abbreviation') or espn_team['displayName']).upper()
     return ab[:4]
 
@@ -492,7 +500,8 @@ def lineups(game):
             'id': f"wk_{game['id']}_{side}",
             'name': f"{team['name'] if team else team_name} ({hc} {hs}-{as_} {ac})",
             'title': f'{hc} {hs} - {as_} {ac}',
-            'subtitle': f"{team['name'] if team else team_name} · {league_label}",
+            'subtitle': {lang: f"{team['name'] if team else team_name} · {name}"
+                         for lang, name in league_names(league_label).items()},
             'titleMode': 'score',
             'module': module,
             'logo': logo(home_t),
@@ -562,8 +571,58 @@ def write(s, path, data):
         sys.exit(f'Errore scrivendo {path}: {r.status_code} {r.text[:300]}')
 
 
+LANGS = ('it', 'en', 'fr', 'es', 'pt', 'de')
+
+
 def e(text):
-    return {lang: text for lang in ('it', 'en', 'fr', 'es', 'pt', 'de')}
+    return {lang: text for lang in LANGS}
+
+
+# Nomi mostrati delle leghe, uguali a quelli dell'app (folder_names.json).
+FOLDER_NAMES = json.load(open(os.path.join(HERE, 'folder_names.json')))
+CUP_NAMES = {
+    1: ('Europa · Coppa 1', 'Europe · Cup 1', 'Europe · Coupe 1',
+        'Europa · Copa 1', 'Europa · Taça 1', 'Europa · Pokal 1'),
+    2: ('Europa · Coppa 2', 'Europe · Cup 2', 'Europe · Coupe 2',
+        'Europa · Copa 2', 'Europa · Taça 2', 'Europa · Pokal 2'),
+    3: ('Europa · Coppa 3', 'Europe · Cup 3', 'Europe · Coupe 3',
+        'Europa · Copa 3', 'Europa · Taça 3', 'Europa · Pokal 3'),
+}
+DAYS = {
+    'it': ('Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab', 'Dom'),
+    'en': ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'),
+    'fr': ('Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam', 'Dim'),
+    'es': ('Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'),
+    'pt': ('Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb', 'Dom'),
+    'de': ('Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'),
+}
+MONTHS = {
+    'it': ('gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'),
+    'en': ('Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'),
+    'fr': ('janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'),
+    'es': ('ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sept', 'oct', 'nov', 'dic'),
+    'pt': ('jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'),
+    'de': ('Jan.', 'Feb.', 'März', 'Apr.', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sept.', 'Okt.', 'Nov.', 'Dez.'),
+}
+WEEK_TITLE = ('Lineup della settimana', 'Line-ups of the week', 'Compos de la semaine',
+              'Alineaciones de la semana', 'Escalações da semana', 'Aufstellungen der Woche')
+
+
+def league_names(label):
+    """Nome della lega/coppa in 6 lingue (label = chiave di LEAGUES/CUPS)."""
+    if label in FOLDER_NAMES:
+        return dict(zip(LANGS, FOLDER_NAMES[label]))
+    if label.startswith('Europe · Cup '):
+        return dict(zip(LANGS, CUP_NAMES[int(label[-1])]))
+    return e(label)
+
+
+def day_title(d):
+    out = {}
+    for lang in LANGS:
+        wd, mo = DAYS[lang][d.weekday()], MONTHS[lang][d.month - 1]
+        out[lang] = f'{wd} {d.day} {mo}' if lang != 'de' else f'{wd} {d.day}. {mo}'
+    return out
 
 
 def weekend_section(all_teams, now):
@@ -579,10 +638,10 @@ def weekend_section(all_teams, now):
         teams = sorted(days[d], key=lambda t: (t['kickoff'], t['id']))
         folders.append({
             'id': f'week_{d:%Y%m%d}',
-            'title': e(f'{d:%a %-d %b}'),
+            'title': day_title(d),
             'teams': teams,
         })
-    return {'id': 'weekend', 'title': e('Line-ups of the week'), 'folders': folders}
+    return {'id': 'weekend', 'title': dict(zip(LANGS, WEEK_TITLE)), 'folders': folders}
 
 
 def main():
