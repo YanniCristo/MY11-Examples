@@ -55,3 +55,8 @@ Quando si aggiungono o cambiano regole, si aggiorna questo file.
 - Solo **Lega inglese, spagnola, italiana, tedesca, francese**; prima il migliore di ogni lega (se il ruolo è libero), poi gli altri per voto.
 - Voto: **voto MY11 per tutti** (stessa scala), calcolato dalle statistiche ESPN (gol, assist, parate, porta inviolata, risultato, cartellini).
 - Eventi sullo slot: solo voto, gol, assist, rigori parati. Ogni giocatore con la maglia del suo club. Riserve accese: nella riserva il nome della sua squadra (nome MY11, non ufficiale: MILAN, non AC MILAN).
+
+## Quando escono (dicembre 2026)
+- Il robot controlla **ogni 10 minuti** (tutto il giorno tranne 07–11 ora di Roma, quando non finiscono partite).
+- Una partita scelta viene pubblicata **appena è finita** (per ESPN "finale"), cioè circa 2 ore dopo il fischio d'inizio: esce nel momento caldo. Se non è ancora finita, riprova al giro dopo.
+- GitHub a volte fa partire i giri programmati con qualche minuto di ritardo.
