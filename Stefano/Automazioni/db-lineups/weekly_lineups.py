@@ -604,7 +604,7 @@ MONTHS = {
     'pt': ('jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'),
     'de': ('Jan.', 'Feb.', 'März', 'Apr.', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sept.', 'Okt.', 'Nov.', 'Dez.'),
 }
-WEEK_TITLE = ('Lineup della settimana', 'Line-ups of the week', 'Compos de la semaine',
+WEEK_TITLE = ('Lineups della settimana', 'Lineups of the week', 'Compos de la semaine',
               'Alineaciones de la semana', 'Escalações da semana', 'Aufstellungen der Woche')
 
 
