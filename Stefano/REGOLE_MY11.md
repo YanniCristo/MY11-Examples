@@ -177,6 +177,10 @@ formations/N/thumbnail.png
 - **Fonte voti Serie A:** pagina `fantacalcio.it/voti-fantacalcio-serie-a/<stagione>/<giornata>`, primo voto della riga (Redazione Fantacalcio); "55" = senza voto. La pagina voti della singola partita mescola righe finte: non usarla.
 - **Archivio su GitHub:** ogni file partita con pagelle va **sia inviato in chat sia caricato** in `Stefano/Pagelle partite/Giornata N/` (una sottocartella per giornata, es. `Giornata 12`). Nome del file uguale al titolo (es. `NAP 1 - 1 LAZ.my11`). Se le squadre scelte sono due nella stessa partita, i due file vanno nella stessa giornata.
 
+## 5b. Formazioni della settimana (DB LINEUPS MY11)
+
+Automatiche, regole a parte: `Stefano/Automazioni/db-lineups/REGOLE_FORMAZIONI_SETTIMANA.md`. Stessi principi di questo file (moduli, riserve solo dove c'è un cambio, eventi, voti Fantacalcio.it per la Serie A, voto minimo 2).
+
 ## 6. Controllo finale prima di consegnare
 
 - **Formazione:** 11 titolari, modulo giusto, ognuno nella posizione giusta.
