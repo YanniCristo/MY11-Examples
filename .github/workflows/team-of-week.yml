@@ -1,0 +1,45 @@
+# TEAM OF THE WEEK MY11: il 4-3-3 dei migliori della settimana.
+# Si pubblica il lunedì alle 9:00 ora di Roma (due orari UTC: inverno e
+# estate; lo script parte solo se a Roma sono le 9).
+# Regole: Stefano/Automazioni/db-lineups/REGOLE_FORMAZIONI_SETTIMANA.md
+name: TEAM OF THE WEEK MY11
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+    - cron: "0 8 * * 1"
+  workflow_dispatch:
+    inputs:
+      settimana:
+        description: "Lunedì della settimana (AAAA-MM-GG), vuoto = settimana scorsa"
+        required: false
+      prova:
+        description: "Prova senza pubblicare"
+        type: boolean
+        default: false
+
+concurrency:
+  group: db-lineups
+  cancel-in-progress: false
+
+jobs:
+  totw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Team of the week
+        env:
+          FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+          FIREBASE_PROJECT: ${{ vars.FIREBASE_PROJECT }}
+        working-directory: Stefano/Automazioni/db-lineups
+        run: |
+          ARGS=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then ARGS="$ARGS --forza"; fi
+          if [ -n "${{ github.event.inputs.settimana }}" ]; then ARGS="$ARGS --settimana ${{ github.event.inputs.settimana }}"; fi
+          if [ "${{ github.event.inputs.prova }}" = "true" ] || [ -z "$FIREBASE_SA_KEY" ]; then ARGS="$ARGS --prova"; fi
+          python3 team_of_week.py $ARGS

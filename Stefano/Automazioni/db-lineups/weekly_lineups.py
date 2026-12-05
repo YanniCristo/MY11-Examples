@@ -295,6 +295,7 @@ def fantacalcio_votes(home, away, kickoff):
     if not h or not a:
         return {}
     pair = f"{_slug(h['name'])}-{_slug(a['name'])}"
+    _season(kickoff)  # prima di leggere le pagine: l'indirizzo contiene la stagione
     start = dt.date(kickoff.year if kickoff.month >= 7 else kickoff.year - 1, 8, 20)
     est = max(1, (kickoff.date() - start).days // 7 + 1)
     for g in (est, est - 1, est - 2, est + 1, est - 3, est - 4):

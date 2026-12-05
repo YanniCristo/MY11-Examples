@@ -1,7 +1,162 @@
 {
  "schema": 2,
- "version": 2026120504,
+ "version": 2026120505,
  "sections": [
+  {
+   "id": "totw",
+   "title": {
+    "it": "TEAM OF THE WEEK MY11",
+    "en": "TEAM OF THE WEEK MY11",
+    "fr": "TEAM OF THE WEEK MY11",
+    "es": "TEAM OF THE WEEK MY11",
+    "pt": "TEAM OF THE WEEK MY11",
+    "de": "TEAM OF THE WEEK MY11"
+   },
+   "folders": [
+    {
+     "id": "totw_20261123",
+     "title": {
+      "it": "23–29 nov",
+      "en": "23–29 Nov",
+      "fr": "23–29 nov.",
+      "es": "23–29 nov",
+      "pt": "23–29 nov",
+      "de": "23.–29. Nov."
+     },
+     "teams": [
+      {
+       "id": "totw_20261123",
+       "name": "TEAM OF THE WEEK MY11 (23–29 Nov)",
+       "title": "TEAM OF THE WEEK MY11",
+       "subtitle": {
+        "it": "23–29 nov",
+        "en": "23–29 Nov",
+        "fr": "23–29 nov.",
+        "es": "23–29 nov",
+        "pt": "23–29 nov",
+        "de": "23.–29. Nov."
+       },
+       "module": "4-3-3",
+       "logo": "",
+       "logoRight": "-",
+       "jersey": "",
+       "isNew": true,
+       "expiresAt": "2026-12-07T08:00:00Z",
+       "players": [
+        {
+         "id": "gk",
+         "starter": "HORNICEK",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/England/Newcastle.webp"
+        },
+        {
+         "id": "lb",
+         "starter": "LEWIS-POTTER",
+         "reserve": null,
+         "rating": 9.5,
+         "jersey": "Maglie/Europe/England/Brentford.webp",
+         "events": {
+          "goal": 2
+         }
+        },
+        {
+         "id": "lcb",
+         "starter": "KEITEL",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/Germany/Augsburg.webp",
+         "events": {
+          "goal": 1
+         }
+        },
+        {
+         "id": "rcb",
+         "starter": "HORST",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/Germany/Paderborn.webp",
+         "events": {
+          "goal": 1
+         }
+        },
+        {
+         "id": "rb",
+         "starter": "AJER",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/England/Brentford.webp",
+         "events": {
+          "goal": 1
+         }
+        },
+        {
+         "id": "mid_left",
+         "starter": "PAZ",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/Italy/Como.webp",
+         "events": {
+          "goal": 1,
+          "assist": 1
+         }
+        },
+        {
+         "id": "mid_center",
+         "starter": "MADDISON",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/England/Tottenham.webp",
+         "events": {
+          "goal": 2
+         }
+        },
+        {
+         "id": "mid_right",
+         "starter": "DINKCI",
+         "reserve": null,
+         "rating": 8.0,
+         "jersey": "Maglie/Europe/Germany/Werder Bremen.webp",
+         "events": {
+          "goal": 2
+         }
+        },
+        {
+         "id": "left_wide",
+         "starter": "MARINO",
+         "reserve": null,
+         "rating": 9.0,
+         "jersey": "Maglie/Europe/Germany/Paderborn.webp",
+         "events": {
+          "goal": 3
+         }
+        },
+        {
+         "id": "st",
+         "starter": "SIMA",
+         "reserve": null,
+         "rating": 10.0,
+         "jersey": "Maglie/Europe/France/Lens.webp",
+         "events": {
+          "goal": 5
+         }
+        },
+        {
+         "id": "right_wide",
+         "starter": "RAPHINHA",
+         "reserve": null,
+         "rating": 9.0,
+         "jersey": "Maglie/Europe/Spain/Barcelona.webp",
+         "events": {
+          "goal": 3
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "weekend",
    "title": {

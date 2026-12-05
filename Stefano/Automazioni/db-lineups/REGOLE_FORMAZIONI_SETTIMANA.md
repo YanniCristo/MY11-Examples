@@ -49,3 +49,9 @@ Quando si aggiungono o cambiano regole, si aggiorna questo file.
 - **Entrambe** solo se tutte e due sono importanti (punteggio BIG ≥ 7, es. Chelsea-Liverpool, Inter-Milan).
 - Se nessuna delle due è nella lista BIG: chi ha vinto; in caso di pareggio, quella di casa.
 - Tutte le squadre dei campionati scelti hanno maglia e logo nell'app (nome file = nome squadra, es. `Maglie/Europe/Germany/Paderborn.webp`). I nomi ESPN diversi (es. "SC Paderborn 07") si collegano con ALIASES; se il robot scrive "ATTENZIONE: squadra non riconosciuta" manca un alias.
+
+## TEAM OF THE WEEK MY11 (team_of_week.py)
+- Ogni **lunedì alle 9:00 ora di Roma**: 4-3-3 dei migliori della settimana prima (lunedì–domenica). Sempre in testa a LINEUPS DELLA SETTIMANA, nome uguale in tutte le lingue. Vale 7 giorni.
+- Solo **Lega inglese, spagnola, italiana, tedesca, francese**; prima il migliore di ogni lega (se il ruolo è libero), poi gli altri per voto.
+- Voto: lega italiana = Fantacalcio.it; le altre = "voto MY11" calcolato dalle statistiche ESPN (gol, assist, parate, porta inviolata, risultato, cartellini).
+- Eventi sullo slot: solo voto, gol, assist, rigori parati. Ogni giocatore con la maglia del suo club.
