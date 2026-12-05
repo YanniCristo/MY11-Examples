@@ -54,4 +54,4 @@ Quando si aggiungono o cambiano regole, si aggiorna questo file.
 - Ogni **lunedì alle 9:00 ora di Roma**: 4-3-3 dei migliori della settimana prima (lunedì–domenica). Sempre in testa a LINEUPS DELLA SETTIMANA, nome uguale in tutte le lingue. Vale 7 giorni.
 - Solo **Lega inglese, spagnola, italiana, tedesca, francese**; prima il migliore di ogni lega (se il ruolo è libero), poi gli altri per voto.
 - Voto: **voto MY11 per tutti** (stessa scala), calcolato dalle statistiche ESPN (gol, assist, parate, porta inviolata, risultato, cartellini).
-- Eventi sullo slot: solo voto, gol, assist, rigori parati. Ogni giocatore con la maglia del suo club.
+- Eventi sullo slot: solo voto, gol, assist, rigori parati. Ogni giocatore con la maglia del suo club. Riserve accese: nella riserva il nome della sua squadra (nome MY11, non ufficiale: MILAN, non AC MILAN).

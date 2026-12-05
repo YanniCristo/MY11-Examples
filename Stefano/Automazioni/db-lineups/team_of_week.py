@@ -166,6 +166,14 @@ def choose(cands):
     return chosen
 
 
+def club_label(name):
+    n = W.plain(name).upper()
+    for pre in ('AC ', 'AS ', 'FC ', 'SC ', 'SSC ', 'CF ', 'RC ', 'SL ', 'AFC ', 'OGC '):
+        if n.startswith(pre):
+            n = n[len(pre):]
+    return n[:15].strip()
+
+
 def place(chosen):
     """Ruoli → slot del 4-3-3 (da sinistra a destra)."""
     rows = W.MODS[MODULE]  # [['gk'], [lb,lcb,rcb,rb], [mid...], [att...]]
@@ -174,7 +182,9 @@ def place(chosen):
     out = []
     for ids, r in zip(rows, ['gk', 'def', 'mid', 'fw']):
         for sid, c in zip(ids, by_role[r]):
-            item = {'id': sid, 'starter': c['name'], 'reserve': None,
+            # Nella riserva la squadra del giocatore (nome MY11, non ufficiale:
+            # MILAN, non AC MILAN).
+            item = {'id': sid, 'starter': c['name'], 'reserve': club_label(c['team']),
                     'rating': c['voto'], 'jersey': c['jersey']}
             if c['events']:
                 item['events'] = c['events']

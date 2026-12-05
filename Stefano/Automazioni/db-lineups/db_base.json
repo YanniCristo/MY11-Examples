@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 2026120506,
+ "version": 2026120507,
  "sections": [
   {
    "id": "totw",
@@ -46,14 +46,14 @@
         {
          "id": "gk",
          "starter": "THIAM",
-         "reserve": null,
+         "reserve": "MONZA",
          "rating": 8.0,
          "jersey": "Maglie/Europe/Italy/Monza.webp"
         },
         {
          "id": "lb",
          "starter": "LEWIS-POTTER",
-         "reserve": null,
+         "reserve": "BRENTFORD",
          "rating": 9.5,
          "jersey": "Maglie/Europe/England/Brentford.webp",
          "events": {
@@ -63,7 +63,7 @@
         {
          "id": "lcb",
          "starter": "KEITEL",
-         "reserve": null,
+         "reserve": "AUGSBURG",
          "rating": 8.0,
          "jersey": "Maglie/Europe/Germany/Augsburg.webp",
          "events": {
@@ -73,7 +73,7 @@
         {
          "id": "rcb",
          "starter": "HORST",
-         "reserve": null,
+         "reserve": "PADERBORN",
          "rating": 8.0,
          "jersey": "Maglie/Europe/Germany/Paderborn.webp",
          "events": {
@@ -83,7 +83,7 @@
         {
          "id": "rb",
          "starter": "AJER",
-         "reserve": null,
+         "reserve": "BRENTFORD",
          "rating": 8.0,
          "jersey": "Maglie/Europe/England/Brentford.webp",
          "events": {
@@ -93,7 +93,7 @@
         {
          "id": "mid_left",
          "starter": "PAZ",
-         "reserve": null,
+         "reserve": "COMO",
          "rating": 8.0,
          "jersey": "Maglie/Europe/Italy/Como.webp",
          "events": {
@@ -104,7 +104,7 @@
         {
          "id": "mid_center",
          "starter": "MADDISON",
-         "reserve": null,
+         "reserve": "TOTTENHAM",
          "rating": 8.0,
          "jersey": "Maglie/Europe/England/Tottenham.webp",
          "events": {
@@ -114,7 +114,7 @@
         {
          "id": "mid_right",
          "starter": "DINKCI",
-         "reserve": null,
+         "reserve": "WERDER BREMEN",
          "rating": 8.0,
          "jersey": "Maglie/Europe/Germany/Werder Bremen.webp",
          "events": {
@@ -124,7 +124,7 @@
         {
          "id": "left_wide",
          "starter": "MARINO",
-         "reserve": null,
+         "reserve": "PADERBORN",
          "rating": 9.0,
          "jersey": "Maglie/Europe/Germany/Paderborn.webp",
          "events": {
@@ -134,7 +134,7 @@
         {
          "id": "st",
          "starter": "SIMA",
-         "reserve": null,
+         "reserve": "LENS",
          "rating": 10.0,
          "jersey": "Maglie/Europe/France/Lens.webp",
          "events": {
@@ -144,7 +144,7 @@
         {
          "id": "right_wide",
          "starter": "RAPHINHA",
-         "reserve": null,
+         "reserve": "BARCELONA",
          "rating": 9.0,
          "jersey": "Maglie/Europe/Spain/Barcelona.webp",
          "events": {
