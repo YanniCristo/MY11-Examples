@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 2026120507,
+ "version": 2026120508,
  "sections": [
   {
    "id": "totw",
@@ -37,8 +37,8 @@
         "de": "23.–29. Nov."
        },
        "module": "4-3-3",
-       "logo": "",
-       "logoRight": "-",
+       "logo": "Icons/my11_logo.webp",
+       "logoRight": "",
        "jersey": "",
        "isNew": true,
        "expiresAt": "2026-12-07T08:00:00Z",

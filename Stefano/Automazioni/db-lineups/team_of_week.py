@@ -240,8 +240,9 @@ def build(monday, now):
         'title': NAME,
         'subtitle': title,
         'module': MODULE,
-        'logo': '',
-        'logoRight': '-',
+        # Logo MY11 ai due lati (file dell'app: assets/images/Icons/my11_logo.webp).
+        'logo': 'Icons/my11_logo.webp',
+        'logoRight': '',
         'jersey': '',
         'isNew': True,
         'expiresAt': expires.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
