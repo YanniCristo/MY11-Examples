@@ -34,6 +34,7 @@ jobs:
       - name: Formazioni della settimana
         env:
           FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+          FIREBASE_PROJECT: ${{ vars.FIREBASE_PROJECT }}
         working-directory: Stefano/Automazioni/db-lineups
         run: |
           ARGS=""

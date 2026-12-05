@@ -32,7 +32,8 @@ from zoneinfo import ZoneInfo
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROME = ZoneInfo('Europe/Rome')
-PROJECT = 'my11-dev'
+# Progetto Firebase dove sta il DB (segreto/variabile FIREBASE_PROJECT su GitHub).
+PROJECT = os.environ.get('FIREBASE_PROJECT') or 'my11-dev'
 BASE = f'https://firestore.googleapis.com/v1/projects/{PROJECT}/databases/(default)/documents'
 DOC = 'catalog/db_lineups_v3'
 META = 'catalog/db_lineups_v3_meta'

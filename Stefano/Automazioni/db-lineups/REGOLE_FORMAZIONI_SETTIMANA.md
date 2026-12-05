@@ -33,7 +33,8 @@ Ogni formazione resta **7 giorni** dalla partita, poi sparisce da sola (anche su
 
 ## Pubblicazione
 Lo script legge il DB online (Firestore `catalog/db_lineups_v3` del progetto `my11-dev`), sostituisce solo la sezione delle formazioni della settimana e, se è cambiato qualcosa, pubblica una versione nuova. Il resto del DB (club, nazionali, storiche, basket) non si tocca.
-- Serve il segreto **FIREBASE_SA_KEY** nel repository (Settings › Secrets and variables › Actions): il JSON di un account di servizio del progetto my11-dev con ruolo *Cloud Datastore User*. Senza il segreto lo script gira in prova e non pubblica.
+- Progetto Firebase: quello scritto nella variabile **FIREBASE_PROJECT** (Settings › Secrets and variables › Actions › Variables), per esempio il Firebase di Stefano; se manca, `my11-dev`.
+- Serve il segreto **FIREBASE_SA_KEY** nel repository (Settings › Secrets and variables › Actions): il JSON di un account di servizio dello stesso progetto con ruolo *Cloud Datastore User*. Senza il segreto lo script gira in prova e non pubblica.
 - Prova a mano: `python3 weekly_lineups.py --prova --giorno 2026-11-29` (scrive `anteprima.json`). Da GitHub: Actions › DB LINEUPS › Run workflow.
 
 ## File
