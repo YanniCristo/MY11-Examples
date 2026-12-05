@@ -1,0 +1,42 @@
+# Formazioni della settimana per DB LINEUPS MY11 (gira da solo, PC spento).
+# Regole: Stefano/Automazioni/db-lineups/REGOLE_FORMAZIONI_SETTIMANA.md
+name: DB LINEUPS - formazioni della settimana
+
+on:
+  schedule:
+    # ogni 30 minuti dalle 13 alle 2 (ora italiana, inverno): partite finite
+    - cron: "*/30 12-23 * * *"
+    - cron: "*/30 0-1 * * *"
+  workflow_dispatch:
+    inputs:
+      giorno:
+        description: "Solo questo giorno (AAAA-MM-GG), vuoto = ieri e oggi"
+        required: false
+      prova:
+        description: "Prova senza pubblicare"
+        type: boolean
+        default: false
+
+concurrency:
+  group: db-lineups
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Formazioni della settimana
+        env:
+          FIREBASE_SA_KEY: ${{ secrets.FIREBASE_SA_KEY }}
+        working-directory: Stefano/Automazioni/db-lineups
+        run: |
+          ARGS=""
+          if [ -n "${{ github.event.inputs.giorno }}" ]; then ARGS="$ARGS --giorno ${{ github.event.inputs.giorno }}"; fi
+          if [ "${{ github.event.inputs.prova }}" = "true" ] || [ -z "$FIREBASE_SA_KEY" ]; then ARGS="$ARGS --prova"; fi
+          python3 weekly_lineups.py $ARGS
