@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "version": 2026120508,
+ "version": 2026120509,
  "sections": [
   {
    "id": "totw",
@@ -168,6 +168,401 @@
     "de": "Aufstellungen der Woche"
    },
    "folders": [
+    {
+     "id": "week_20261205",
+     "title": {
+      "it": "Sab 5 dic",
+      "en": "Sat 5 Dec",
+      "fr": "Sam 5 déc.",
+      "es": "Sáb 5 dic",
+      "pt": "Sáb 5 dez",
+      "de": "Sa 5. Dez."
+     },
+     "teams": [
+      {
+       "id": "wk_401879213_away",
+       "name": "Liverpool (CHE 3-0 LIV)",
+       "title": "CHE 3 - 0 LIV",
+       "subtitle": {
+        "it": "Liverpool · Lega inglese",
+        "en": "Liverpool · English league",
+        "fr": "Liverpool · Ligue anglaise",
+        "es": "Liverpool · Liga inglesa",
+        "pt": "Liverpool · Liga inglesa",
+        "de": "Liverpool · Englische Liga"
+       },
+       "titleMode": "score",
+       "module": "4-2-3-1",
+       "logo": "Loghi/Europe/England/Chelsea.webp",
+       "logoRight": "Loghi/Europe/England/Liverpool.webp",
+       "jersey": "Maglie/Europe/England/Liverpool.webp",
+       "isNew": true,
+       "subsOnly": true,
+       "expiresAt": "2026-12-12T12:30:00Z",
+       "kickoff": "2026-12-05T12:30:00+00:00",
+       "players": [
+        {
+         "id": "gk",
+         "starter": "BECKER",
+         "reserve": null,
+         "events": {
+          "concededGoal": 3
+         }
+        },
+        {
+         "id": "lb",
+         "starter": "KERKEZ",
+         "reserve": null
+        },
+        {
+         "id": "lcb",
+         "starter": "VAN DIJK",
+         "reserve": null
+        },
+        {
+         "id": "rcb",
+         "starter": "JACQUET",
+         "reserve": null
+        },
+        {
+         "id": "rb",
+         "starter": "ARAUJO",
+         "reserve": "GOMEZ",
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "mid_left",
+         "starter": "SZOBOSZLAI",
+         "reserve": "MCCONNELL"
+        },
+        {
+         "id": "mid_right",
+         "starter": "MAC ALLISTER",
+         "reserve": "NYONI",
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "left_wide",
+         "starter": "BARCOLA",
+         "reserve": null,
+         "events": {
+          "redCard": 1
+         }
+        },
+        {
+         "id": "mid_center",
+         "starter": "WIRTZ",
+         "reserve": "NGUMOHA"
+        },
+        {
+         "id": "right_wide",
+         "starter": "MUNOZ",
+         "reserve": null,
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "st",
+         "starter": "ISAK",
+         "reserve": "KOUMAS"
+        }
+       ]
+      },
+      {
+       "id": "wk_401879213_home",
+       "name": "Chelsea (CHE 3-0 LIV)",
+       "title": "CHE 3 - 0 LIV",
+       "subtitle": {
+        "it": "Chelsea · Lega inglese",
+        "en": "Chelsea · English league",
+        "fr": "Chelsea · Ligue anglaise",
+        "es": "Chelsea · Liga inglesa",
+        "pt": "Chelsea · Liga inglesa",
+        "de": "Chelsea · Englische Liga"
+       },
+       "titleMode": "score",
+       "module": "4-2-3-1",
+       "logo": "Loghi/Europe/England/Chelsea.webp",
+       "logoRight": "Loghi/Europe/England/Liverpool.webp",
+       "jersey": "Maglie/Europe/England/Chelsea.webp",
+       "isNew": true,
+       "subsOnly": true,
+       "expiresAt": "2026-12-12T12:30:00Z",
+       "kickoff": "2026-12-05T12:30:00+00:00",
+       "players": [
+        {
+         "id": "gk",
+         "starter": "MARTINEZ",
+         "reserve": null,
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "lb",
+         "starter": "CHAVARRIA",
+         "reserve": null
+        },
+        {
+         "id": "lcb",
+         "starter": "COLWILL",
+         "reserve": null,
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "rcb",
+         "starter": "ACHEAMPONG",
+         "reserve": null
+        },
+        {
+         "id": "rb",
+         "starter": "PALESTRA",
+         "reserve": "GUSTO"
+        },
+        {
+         "id": "mid_left",
+         "starter": "LAVIA",
+         "reserve": null
+        },
+        {
+         "id": "mid_right",
+         "starter": "CAICEDO",
+         "reserve": null,
+         "events": {
+          "goal": 1,
+          "assist": 1
+         }
+        },
+        {
+         "id": "left_wide",
+         "starter": "NETO",
+         "reserve": "BARCO",
+         "events": {
+          "assist": 1
+         }
+        },
+        {
+         "id": "mid_center",
+         "starter": "ROGERS",
+         "reserve": null
+        },
+        {
+         "id": "right_wide",
+         "starter": "PALMER",
+         "reserve": "ESTEVAO",
+         "events": {
+          "yellowCard": 1
+         },
+         "reserveEvents": {
+          "goal": 1
+         }
+        },
+        {
+         "id": "st",
+         "starter": "WELBECK",
+         "reserve": "EMEGHA",
+         "reserveEvents": {
+          "goal": 1,
+          "yellowCard": 1
+         }
+        }
+       ]
+      },
+      {
+       "id": "wk_401884716_home",
+       "name": "Leverkusen (LEV 3-1 BMG)",
+       "title": "LEV 3 - 1 BMG",
+       "subtitle": {
+        "it": "Leverkusen · Lega tedesca",
+        "en": "Leverkusen · German league",
+        "fr": "Leverkusen · Ligue allemande",
+        "es": "Leverkusen · Liga alemana",
+        "pt": "Leverkusen · Liga alemã",
+        "de": "Leverkusen · Deutsche Liga"
+       },
+       "titleMode": "score",
+       "module": "4-2-3-1",
+       "logo": "Loghi/Europe/Germany/Leverkusen.webp",
+       "logoRight": "Loghi/Europe/Germany/Gladbach.webp",
+       "jersey": "Maglie/Europe/Germany/Leverkusen.webp",
+       "isNew": true,
+       "subsOnly": true,
+       "expiresAt": "2026-12-12T14:30:00Z",
+       "kickoff": "2026-12-05T14:30:00+00:00",
+       "players": [
+        {
+         "id": "gk",
+         "starter": "FLEKKEN",
+         "reserve": null,
+         "events": {
+          "concededGoal": 1
+         }
+        },
+        {
+         "id": "lb",
+         "starter": "GUTIERREZ",
+         "reserve": "HOFMANN",
+         "reserveEvents": {
+          "assist": 1
+         }
+        },
+        {
+         "id": "lcb",
+         "starter": "TAPSOBA",
+         "reserve": null
+        },
+        {
+         "id": "rcb",
+         "starter": "BADE",
+         "reserve": "DOUE"
+        },
+        {
+         "id": "rb",
+         "starter": "QUANSAH",
+         "reserve": null
+        },
+        {
+         "id": "mid_left",
+         "starter": "TILLMAN",
+         "reserve": "FERNANDEZ",
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "mid_right",
+         "starter": "GARCIA",
+         "reserve": null
+        },
+        {
+         "id": "left_wide",
+         "starter": "MOREIRA",
+         "reserve": "TELLA"
+        },
+        {
+         "id": "mid_center",
+         "starter": "MAZA",
+         "reserve": null
+        },
+        {
+         "id": "right_wide",
+         "starter": "DIABY",
+         "reserve": null
+        },
+        {
+         "id": "st",
+         "starter": "KOFANE",
+         "reserve": "SCHICK",
+         "reserveEvents": {
+          "goal": 3
+         }
+        }
+       ]
+      },
+      {
+       "id": "wk_401879215_home",
+       "name": "Aston Villa (AVL 3-3 CRY)",
+       "title": "AVL 3 - 3 CRY",
+       "subtitle": {
+        "it": "Aston Villa · Lega inglese",
+        "en": "Aston Villa · English league",
+        "fr": "Aston Villa · Ligue anglaise",
+        "es": "Aston Villa · Liga inglesa",
+        "pt": "Aston Villa · Liga inglesa",
+        "de": "Aston Villa · Englische Liga"
+       },
+       "titleMode": "score",
+       "module": "4-2-3-1",
+       "logo": "Loghi/Europe/England/Aston Villa.webp",
+       "logoRight": "Loghi/Europe/England/Crystal Palace.webp",
+       "jersey": "Maglie/Europe/England/Aston Villa.webp",
+       "isNew": true,
+       "subsOnly": true,
+       "expiresAt": "2026-12-12T15:00:00Z",
+       "kickoff": "2026-12-05T15:00:00+00:00",
+       "players": [
+        {
+         "id": "gk",
+         "starter": "SUZUKI",
+         "reserve": null,
+         "events": {
+          "concededGoal": 3
+         }
+        },
+        {
+         "id": "lb",
+         "starter": "MAATSEN",
+         "reserve": null,
+         "events": {
+          "yellowCard": 1
+         }
+        },
+        {
+         "id": "lcb",
+         "starter": "TORRES",
+         "reserve": null
+        },
+        {
+         "id": "rcb",
+         "starter": "LINDELOF",
+         "reserve": null
+        },
+        {
+         "id": "rb",
+         "starter": "CASH",
+         "reserve": "MBAYE",
+         "reserveEvents": {
+          "goal": 1,
+          "assist": 1
+         }
+        },
+        {
+         "id": "mid_left",
+         "starter": "GOMES",
+         "reserve": "GORETZKA"
+        },
+        {
+         "id": "mid_right",
+         "starter": "HARWOOD-BELLIS",
+         "reserve": null
+        },
+        {
+         "id": "left_wide",
+         "starter": "BUENDIA",
+         "reserve": null
+        },
+        {
+         "id": "mid_center",
+         "starter": "MANZAMBI",
+         "reserve": "ALYSSON",
+         "reserveEvents": {
+          "goal": 1
+         }
+        },
+        {
+         "id": "right_wide",
+         "starter": "MCGINN",
+         "reserve": "BARKLEY"
+        },
+        {
+         "id": "st",
+         "starter": "JACKSON",
+         "reserve": "MADJO",
+         "reserveEvents": {
+          "goal": 1
+         }
+        }
+       ]
+      }
+     ]
+    },
     {
      "id": "week_20261204",
      "title": {
