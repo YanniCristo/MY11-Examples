@@ -282,9 +282,50 @@ def pick(day):
 
 
 # ------------------------------------------------------------ voti
-def rating_for(votes, team, athlete):
-    """Nessuna fonte esterna di voti: le formazioni della settimana escono senza voto."""
-    return None
+def _role(abbr):
+    d = DEPTH.get((abbr or '').upper(), 2.5)
+    return 'gk' if d < 0.5 else 'def' if d < 1.8 else 'mid' if d < 3.3 else 'fw'
+
+
+def _stats(p):
+    return {x['name']: int(x.get('value') or 0) for x in p.get('stats', [])}
+
+
+def voto_my11(p, team_goals, opp_goals, pens_saved=0):
+    """Voto MY11: stimato dalle statistiche della partita (scala 3-10, mezzi punti).
+    Stessa formula del Team of the Week, uguale per tutti i campionati."""
+    st = _stats(p)
+    rl = _role((p.get('position') or {}).get('abbreviation'))
+    v = 6.0
+    v += st.get('totalGoals', 0) * (1.5 if rl in ('gk', 'def') else 1.0)
+    v += st.get('goalAssists', 0) * 0.5
+    if team_goals > opp_goals:
+        v += 0.25
+    elif team_goals < opp_goals:
+        v -= 0.25
+    if rl == 'gk':
+        v += min(1.0, st.get('saves', 0) * 0.15)
+        v += pens_saved * 1.0
+    if rl in ('gk', 'def'):
+        if opp_goals == 0:
+            v += 0.5 if rl == 'gk' else 0.25
+        elif opp_goals >= 3:
+            v -= 0.5
+    v -= st.get('yellowCards', 0) * 0.25
+    v -= st.get('redCards', 0) * 1.5
+    v -= st.get('ownGoals', 0) * 1.0
+    return max(3.0, min(10.0, round(v * 2) / 2))
+
+
+def _pens_saved(summary):
+    out = {}
+    for ev in summary.get('keyEvents', []):
+        text = (ev.get('type', {}).get('text') or '').lower()
+        if 'penalty' in text and 'saved' in text:
+            t = (ev.get('team') or {}).get('id')
+            if t:
+                out[t] = out.get(t, 0) + 1
+    return out
 
 
 # ------------------------------------------------------------ formazioni
@@ -358,7 +399,7 @@ def lineups(game):
                 # primo cambio sullo slot (la riserva è una sola)
                 subs.setdefault(p[1]['athlete']['id'], p[0]['athlete']['id'])
     league_label, folder, _ = (LEAGUES.get(game['league']) or CUPS.get(game['league']))
-    votes = {}  # nessuna fonte esterna di voti
+    saved = _pens_saved(s)
     out = []
     wanted = sides_to_publish(game, folder_of(game), int(hs or 0), int(as_ or 0))
     for roster in s.get('rosters', []):
@@ -366,6 +407,10 @@ def lineups(game):
         if side not in wanted:
             continue
         team_name = roster['team']['displayName']
+        mine = int((hs if side == 'home' else as_) or 0)
+        theirs = int((as_ if side == 'home' else hs) or 0)
+        opp_id = teams['away' if side == 'home' else 'home']['team']['id']
+        pens = saved.get(opp_id, 0)
         players = roster.get('roster') or []
         starters = [p for p in players if p.get('starter')]
         if len(starters) != 11:
@@ -405,9 +450,7 @@ def lineups(game):
                     'starter': label(a, lasts.count(surname(a)) > 1),
                     'reserve': None,
                 }
-                r = rating_for(votes, team['name'] if team else team_name, a)
-                if r is not None:
-                    item['rating'] = r
+                item['rating'] = voto_my11(p, mine, theirs, pens if is_gk else 0)
                 ev = events_of(p.get('stats', []), is_gk)
                 if ev:
                     item['events'] = ev
@@ -416,9 +459,7 @@ def lineups(game):
                     sp = by_id[sub_id]
                     sa = sp['athlete']
                     item['reserve'] = label(sa, lasts.count(surname(sa)) > 1)
-                    rr = rating_for(votes, team['name'] if team else team_name, sa)
-                    if rr is not None:
-                        item['reserveRating'] = rr
+                    item['reserveRating'] = voto_my11(sp, mine, theirs, pens if is_gk else 0)
                     sev = events_of(sp.get('stats', []), is_gk)
                     if sev:
                         item['reserveEvents'] = sev
@@ -635,11 +676,6 @@ def main():
     by_id = {t['id']: t for t in old_teams}
     for t in fresh:
         by_id[t['id']] = t
-    # Le formazioni della settimana non hanno voti: li toglie anche da quelle già pubblicate.
-    for t in by_id.values():
-        for p in t.get('players', []):
-            p.pop('rating', None)
-            p.pop('reserveRating', None)
     new_section = weekend_section(list(by_id.values()), now)
     changed = json.dumps(new_section, sort_keys=True) != json.dumps(old, sort_keys=True)
     rest = [x for x in sections if x.get('id') != 'weekend']
