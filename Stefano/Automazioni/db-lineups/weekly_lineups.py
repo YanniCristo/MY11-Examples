@@ -64,8 +64,8 @@ PLAN = {
     4: [('league', 5)],                                   # venerdì
     5: [('league', 10)],                                  # sabato
     6: [('league', 10)],                                  # domenica
-    1: [('uefa.champions', 5)],                           # martedì
-    2: [('uefa.champions', 5)],                           # mercoledì
+    1: [('uefa.champions', 6)],                           # martedì
+    2: [('uefa.champions', 6)],                           # mercoledì
     3: [('uefa.europa', 3), ('uefa.europa.conf', 2)],     # giovedì
 }
 
