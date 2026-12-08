@@ -75,7 +75,7 @@ BIG = {
     'Arsenal': 9, 'Man United': 9, 'Chelsea': 8.5, 'Bayern': 9.5, 'PSG': 9,
     'Inter': 9, 'Milan': 9, 'Juventus': 9, 'Napoli': 8, 'Atletico Madrid': 8.5,
     'Dortmund': 8, 'Tottenham': 8, 'Roma': 7.5, 'Lazio': 6.5, 'Atalanta': 7,
-    'Benfica': 7, 'Porto': 7, 'Sporting': 6.5, 'Newcastle': 7, 'Aston Villa': 6.5,
+    'Benfica': 7, 'Porto': 7, 'Sporting': 6.5, 'Newcastle': 7, 'Aston Villa': 7,
     'Leverkusen': 7, 'Leipzig': 6, 'Marseille': 6.5, 'Lyon': 6, 'Monaco': 5.5,
     'Flamengo': 7, 'Palmeiras': 6.5, 'Corinthians': 6.5, 'Sao Paulo': 6,
     'Santos': 6, 'Fiorentina': 6, 'Bologna': 5.5, 'Como': 5.5, 'Sevilla': 6,
