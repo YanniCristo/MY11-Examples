@@ -4,8 +4,10 @@ name: DB LINEUPS - formazioni della settimana
 
 on:
   schedule:
-    # ogni 10 minuti (UTC, ferma 06-10): pubblica appena una partita scelta è finita
-    - cron: "*/10 0-5,10-23 * * *"
+    # ogni 30 minuti nelle ore delle partite (UTC 12-01): ~28 giri al giorno,
+    # ~850 minuti al mese, sotto i 2000 gratuiti di un repository privato
+    - cron: "*/30 12-23 * * *"
+    - cron: "*/30 0-1 * * *"
   workflow_dispatch:
     inputs:
       giorno:
