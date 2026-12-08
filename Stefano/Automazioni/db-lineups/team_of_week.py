@@ -126,7 +126,6 @@ def candidates(game):
                 'jersey': (f"Maglie/{our['folder']}/{our['file']}.webp" if our
                            else W.standard_kit(roster['team'].get('color'))),
                 'voto': voto,
-                'real': real is not None,
                 'events': ev,
                 'rank': (voto, st.get('totalGoals', 0) * 2 + st.get('goalAssists', 0),
                          score[tid] - score[opp]),
@@ -243,7 +242,7 @@ def build(monday, now):
     chosen = choose(cands)
     for c in chosen:
         print(f"  {c['role']:3} {c['name']:18} {c['team']:16} {c['league']} voto {c['voto']}"
-              f"{'' if c['real'] else ' (MY11)'} {c['events']}")
+              f" {c['events']}")
     if sum(1 for c in chosen) != 11:
         sys.exit('meno di 11 giocatori: niente TEAM OF THE WEEK')
     publish_at = dt.datetime.combine(monday + dt.timedelta(days=7), dt.time(9), W.ROME)
