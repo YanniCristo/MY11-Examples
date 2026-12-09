@@ -234,6 +234,7 @@ BIG = {
 }
 # Nomi ESPN diversi dai nostri (teams.json).
 ALIASES = {
+    'fc vaduz': 'Vaduz', 'grasshopper': 'Grasshoppers', 'fc zürich': 'Zurich',
     'heart of midlothian': 'Hearts',
     'ofi crete': 'OFI',
     'volos nfc': 'Volos',
