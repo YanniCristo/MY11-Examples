@@ -88,6 +88,32 @@ def find(fm, name):
     return None
 
 
+# ---------------------------------------------------------------- minuti
+def minutes_from_espn(summary):
+    """{athlete_id: minuti giocati} dai cambi ESPN (titolari 90, entrati dal minuto
+    del cambio, usciti fino al minuto del cambio). FotMob non sempre li dà."""
+    def minute(e):
+        t = ((e.get('clock') or {}).get('displayValue') or '0').replace("'", '')
+        try:
+            return min(90, sum(int(x) for x in t.split('+')))
+        except Exception:
+            return 45
+    out = {}
+    for r in summary.get('rosters', []):
+        for p in r.get('roster') or []:
+            if p.get('starter'):
+                out[p['athlete']['id']] = 90
+    for e in summary.get('keyEvents', []):
+        if (e.get('type') or {}).get('type') != 'substitution':
+            continue
+        ps = e.get('participants') or []
+        if len(ps) >= 2:
+            m = minute(e)
+            out[ps[0]['athlete']['id']] = max(0, 90 - m)
+            out[ps[1]['athlete']['id']] = m
+    return out
+
+
 # ---------------------------------------------------------------- attese
 def expected_diff(summary, team_id):
     """Scarto gol atteso per team_id (positivo = favorita) dalle quote ESPN."""
@@ -126,7 +152,7 @@ def voto(espn_stats, role, team_goals, opp_goals, exp_diff=0.0, fm=None,
     a = es.get('goalAssists', 0) or _v(s, 'Assists')
     yel, red = es.get('yellowCards', 0), es.get('redCards', 0)
     og = es.get('ownGoals', 0)
-    mins = minutes if minutes is not None else (_v(s, 'Minutes played') if fm else 90)
+    mins = minutes if minutes else (_v(s, 'Minutes played') if fm and _v(s, 'Minutes played') else 90)
     if mins < 20 and not (g or a or red):
         return None
     f = min(1.0, max(mins, 30) / 90.0)

@@ -96,6 +96,7 @@ def candidates(game):
     saved_against = penalties_saved(s)
     import voto_my11 as VM
     fm_all = VM.fotmob_players(W.get_text, game['league'], game['home'], game['away'])
+    MINS = VM.minutes_from_espn(s)
     out = []
     for roster in s.get('rosters', []):
         tid = roster['team']['id']
@@ -111,7 +112,7 @@ def candidates(game):
             rl = role(p.get('position', {}).get('abbreviation'))
             pens = saved_against.get(opp, 0) if rl == 'gk' else 0
             fm = VM.find(fm_all, p['athlete'].get('displayName', '')) if fm_all else None
-            mins = float((fm.get('Minutes played') or (0, 0))[0] or 0) if fm else None
+            mins = MINS.get(p['athlete']['id'])
             voto = VM.voto(st, rl, score[tid], score[opp], VM.expected_diff(s, tid), fm, mins, pens)
             if voto is None:
                 continue

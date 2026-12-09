@@ -433,12 +433,7 @@ def voto_my11(p, team_goals, opp_goals, pens_saved=0):
     fm = VM.find(VCTX['fm'], p['athlete'].get('displayName', '')) if VCTX['fm'] else None
     if fm and fm.get('_gk'):
         rl = 'gk'
-    mins = None
-    if fm:
-        try:
-            mins = float((fm.get('Minutes played') or (0, 0))[0] or 0)
-        except Exception:
-            mins = None
+    mins = (VCTX.get('mins') or {}).get(p['athlete']['id'])
     exp = VM.expected_diff(VCTX['summary'], VCTX['team_id']) if VCTX['summary'] else 0.0
     return VM.voto(st, rl, team_goals, opp_goals, exp, fm, mins, pens_saved)
 
@@ -528,6 +523,7 @@ def lineups(game):
     saved = _pens_saved(s)
     import voto_my11 as VM
     VCTX['summary'] = s
+    VCTX['mins'] = VM.minutes_from_espn(s)
     VCTX['fm'] = VM.fotmob_players(get_text, game['league'], game['home'], game['away'])
     out = []
     wanted = sides_to_publish(game, folder_of(game), int(hs or 0), int(as_ or 0))
