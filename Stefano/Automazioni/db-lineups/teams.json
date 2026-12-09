@@ -1865,19 +1865,9 @@
   "file": "Santa Fe"
  },
  {
-  "name": "Comunicaciones",
-  "folder": "America/Other America",
-  "file": "Comunicaciones"
- },
- {
   "name": "Defensor",
   "folder": "America/Other America",
   "file": "Defensor"
- },
- {
-  "name": "Motagua",
-  "folder": "America/Other America",
-  "file": "Motagua"
  },
  {
   "name": "Alajuelense",
@@ -1988,11 +1978,6 @@
   "name": "Esteghlal",
   "folder": "World",
   "file": "Esteghlal"
- },
- {
-  "name": "Persepolis",
-  "folder": "World",
-  "file": "Persepolis"
  },
  {
   "name": "Sydney FC",
