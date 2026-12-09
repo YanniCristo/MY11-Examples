@@ -37,6 +37,46 @@ PROJECT = os.environ.get('FIREBASE_PROJECT') or 'my11-dev'
 BASE = f'https://firestore.googleapis.com/v1/projects/{PROJECT}/databases/(default)/documents'
 DOC = 'catalog/db_lineups_v3'
 META = 'catalog/db_lineups_v3_meta'
+# Dalla build 65 l'app legge db_lineups_v4 (DB con la Lega turca, immagini
+# presenti solo da quella build). Il robot scrive la stessa sezione in tutti e
+# due: v3 per le versioni vecchie, v4 per le nuove. Base iniziale di ognuno.
+TARGETS = [(DOC, META, 'db_base.json'), ('catalog/db_lineups_v4', 'catalog/db_lineups_v4_meta', 'db_base_v4.json')]
+
+
+def publish_section(s, section, now, prova=False):
+    """Mette `section` (weekend o totw) in ogni catalogo di TARGETS e pubblica
+    quelli cambiati. Ritorna le versioni pubblicate."""
+    done = []
+    for doc, meta_doc, base in TARGETS:
+        cat = read(s, doc) if s else None
+        if not cat:
+            cat = json.load(open(os.path.join(HERE, base)))
+        sections = cat.get('sections', [])
+        old = next((x for x in sections if x.get('id') == section['id']), None)
+        if json.dumps(section, sort_keys=True) == json.dumps(old, sort_keys=True):
+            continue
+        if old is None and section['id'] == 'totw':
+            cat['sections'] = [section] + sections
+        elif old is None:
+            cat['sections'] = [section] + sections
+        else:
+            cat['sections'] = [section if x.get('id') == section['id'] else x for x in sections]
+        if prova:
+            done.append((doc, 'prova'))
+            continue
+        meta = read(s, meta_doc) or {}
+        version = max(int(meta.get('version', 0)), int(cat.get('version', 0))) + 1
+        stamp = now.isoformat(timespec='seconds')
+        cat['version'] = version
+        cat['updatedAt'] = stamp
+        size = len(json.dumps(cat, ensure_ascii=False).encode())
+        if size > 900_000:
+            sys.exit(f'catalogo troppo grande: {size} byte ({doc})')
+        write(s, doc, cat)
+        write(s, meta_doc, {'version': version, 'updatedAt': stamp})
+        print('pubblicato', doc, 'versione', version)
+        done.append((doc, version))
+    return done
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
                     '(KHTML, like Gecko) Chrome/131.0 Safari/537.36'}
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer'
@@ -686,20 +726,8 @@ def main():
         n = sum(len(f['teams']) for f in new_section['folders'])
         print(f'prova: {n} formazioni della settimana, cambiato={changed} -> anteprima.json')
         return
-    if not changed:
+    if not publish_section(s, new_section, now):
         print('niente di nuovo')
-        return
-    meta = read(s, META) or {}
-    version = max(int(meta.get('version', 0)), int(cat.get('version', 0))) + 1
-    stamp = now.isoformat(timespec='seconds')
-    cat['version'] = version
-    cat['updatedAt'] = stamp
-    size = len(json.dumps(cat, ensure_ascii=False).encode())
-    if size > 900_000:
-        sys.exit(f'catalogo troppo grande: {size} byte')
-    write(s, DOC, cat)
-    write(s, META, {'version': version, 'updatedAt': stamp})
-    print('pubblicato versione', version)
 
 
 if __name__ == '__main__':

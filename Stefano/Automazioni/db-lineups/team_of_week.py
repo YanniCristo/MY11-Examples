@@ -288,17 +288,11 @@ def main():
         print('prova -> anteprima_totw.json')
         return
     s = W.session()
-    cat = W.read(s, W.DOC) or json.load(open(os.path.join(HERE, 'db_base.json')))
-    rest = [x for x in cat.get('sections', []) if x.get('id') != SECTION_ID]
-    cat['sections'] = [section] + rest
-    meta = W.read(s, W.META) or {}
-    version = max(int(meta.get('version', 0)), int(cat.get('version', 0))) + 1
-    stamp = now.isoformat(timespec='seconds')
-    cat['version'] = version
-    cat['updatedAt'] = stamp
-    W.write(s, W.DOC, cat)
-    W.write(s, W.META, {'version': version, 'updatedAt': stamp})
-    print('pubblicato TEAM OF THE WEEK, versione', version)
+    # stessa sezione in db_lineups_v3 (versioni vecchie) e v4 (dalla build 65)
+    if W.publish_section(s, section, now):
+        print('pubblicato TEAM OF THE WEEK')
+    else:
+        print('TEAM OF THE WEEK già aggiornato')
 
 
 if __name__ == '__main__':
