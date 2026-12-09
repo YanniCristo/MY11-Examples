@@ -40,28 +40,40 @@ META = 'catalog/db_lineups_v3_meta'
 # Dalla build 65 l'app legge db_lineups_v4 (DB con la Lega turca, immagini
 # presenti solo da quella build). Il robot scrive la stessa sezione in tutti e
 # due: v3 per le versioni vecchie, v4 per le nuove. Base iniziale di ognuno.
-TARGETS = [(DOC, META, 'db_base.json'), ('catalog/db_lineups_v4', 'catalog/db_lineups_v4_meta', 'db_base_v4.json')]
+TARGETS = [(DOC, META, 'db_base.json'),
+           ('catalog/db_lineups_v4', 'catalog/db_lineups_v4_meta', 'db_base_v4.json'),
+           # build 66+: nuove leghe (Grecia, Danimarca, Austria, Svizzera,
+           # Scozia) e seconde divisioni.
+           ('catalog/db_lineups_v5', 'catalog/db_lineups_v5_meta', 'db_base_v5.json')]
 
 
 # Immagini di maglie/loghi presenti nelle build vecchie (fino alla 64).
-LEGACY_ASSETS = set(open(os.path.join(HERE, 'legacy_assets_v3.txt')).read().split('\n')) - {''}
+def _assets(name):
+    return set(open(os.path.join(HERE, name)).read().split('\n')) - {''}
 
 
-def legacy_v3(section):
+# Immagini presenti nelle build vecchie: v3 = fino alla 64, v4 = la 65.
+LEGACY_ASSETS = _assets('legacy_assets_v3.txt')
+ASSETS_BY_DOC = {DOC: LEGACY_ASSETS,
+                 'catalog/db_lineups_v4': _assets('legacy_assets_v4.txt')}
+
+
+def legacy_v3(section, assets=None):
     """Versioni vecchie (db_lineups_v3): non hanno le cartelle nuove (Lega
     turca, olandese, belga, club aggiunti). Un club che prima stava in Other
     Europe (Galatasaray, Ajax, Anderlecht…) torna lì; le squadre senza
     immagine nelle build vecchie si tolgono."""
+    assets = LEGACY_ASSETS if assets is None else assets
     sec = json.loads(json.dumps(section))
 
     def fix(p):
         if not isinstance(p, str) or not p.startswith(('Maglie/', 'Loghi/')) \
                 or p.startswith(('Maglie/Standard/', 'Maglie/Nazionali/', 'Maglie/Basket/')):
             return p, True
-        if p in LEGACY_ASSETS:
+        if p in assets:
             return p, True
         kind, file = p.split('/', 1)[0], p.rsplit('/', 1)[1]
-        if f'{kind}/Europe/Other Europe/{file}' in LEGACY_ASSETS:
+        if f'{kind}/Europe/Other Europe/{file}' in assets:
             return f'{kind}/Europe/Other Europe/{file}', True
         return p, False
 
@@ -93,7 +105,8 @@ def publish_section(s, section, now, prova=False):
     quelli cambiati. Ritorna le versioni pubblicate."""
     done = []
     for doc, meta_doc, base in TARGETS:
-        sec = legacy_v3(section) if doc == DOC else section
+        sec = (legacy_v3(section, ASSETS_BY_DOC[doc]) if doc in ASSETS_BY_DOC
+               else section)
         cat = read(s, doc) if s else None
         basecat = json.load(open(os.path.join(HERE, base)))
         if not cat:
@@ -149,6 +162,17 @@ LEAGUES = {
     'tur.1': ('Turkey', 'Europe/Turkey', 3.0),
     'ned.1': ('Netherlands', 'Europe/Netherlands', 3.0),
     'bel.1': ('Belgium', 'Europe/Belgium', 2.5),
+    'gre.1': ('Greece', 'Europe/Greece', 2.0),
+    'den.1': ('Denmark', 'Europe/Denmark', 1.8),
+    'aut.1': ('Austria', 'Europe/Austria', 1.8),
+    'sui.1': ('Switzerland', 'Europe/Switzerland', 1.6),
+    'sco.1': ('Scotland', 'Europe/Scotland', 2.2),
+    'eng.2': ('England 2', 'Second/England 2', 2.0),
+    'ita.2': ('Italy 2', 'Second/Italy 2', 1.8),
+    'esp.2': ('Spain 2', 'Second/Spain 2', 1.6),
+    'ger.2': ('Germany 2', 'Second/Germany 2', 1.6),
+    'fra.2': ('France 2', 'Second/France 2', 1.4),
+    'bra.2': ('Brazil 2', 'Second/Brazil 2', 1.4),
 }
 CUPS = {
     'uefa.champions': ('Europe · Cup 1', None, 7.0),
@@ -158,7 +182,10 @@ CUPS = {
 # Ordine dentro il giorno: coppe europee, poi campionati per ranking UEFA.
 COMP_ORDER = ['Europe · Cup 1', 'Europe · Cup 2', 'Europe · Cup 3',
               'England', 'Italy', 'Spain', 'Germany', 'France', 'Netherlands',
-              'Portugal', 'Belgium', 'Turkey', 'Brazil']
+              'Portugal', 'Belgium', 'Turkey', 'Greece', 'Denmark', 'Austria',
+              'Switzerland', 'Scotland', 'Brazil',
+              'England 2', 'Italy 2', 'Spain 2', 'Germany 2', 'France 2',
+              'Brazil 2']
 
 
 def comp_rank(t):
@@ -178,9 +205,11 @@ def comp_rank(t):
 # Quante partite per giorno (lunedì=0 … domenica=6).
 PLAN = {
     0: [('league', 5)],                                   # lunedì
-    4: [('league', 8)],                                   # venerdì
-    5: [('league', 14), ('tur.1', 1)],                    # sabato (+1 turca)
-    6: [('league', 14), ('tur.1', 1)],                    # domenica (+1 turca)
+    4: [('league', 8), ('eng.2', 1), ('ita.2', 1), ('ger.2', 1)],  # venerdì
+    5: [('league', 14), ('tur.1', 1),
+        ('sco.1', 1), ('gre.1', 1), ('eng.2', 2), ('ita.2', 2), ('esp.2', 1), ('ger.2', 1), ('fra.2', 1)],  # sabato: +1 turca, nuove leghe e serie B
+    6: [('league', 14), ('tur.1', 1),
+        ('sco.1', 1), ('gre.1', 1), ('eng.2', 2), ('ita.2', 2), ('esp.2', 1), ('ger.2', 1), ('fra.2', 1)],  # domenica: +1 turca, nuove leghe e serie B
     1: [('uefa.champions', 18)],                          # martedì: tutte
     2: [('uefa.champions', 18)],                          # mercoledì: tutte
     3: [('uefa.europa', 6), ('uefa.europa.conf', 4)],     # giovedì
@@ -205,6 +234,103 @@ BIG = {
 }
 # Nomi ESPN diversi dai nostri (teams.json).
 ALIASES = {
+    'heart of midlothian': 'Hearts',
+    'ofi crete': 'OFI',
+    'volos nfc': 'Volos',
+    'ac horsens': 'Horsens',
+    'brøndby if': 'Brondby',
+    'f.c. københavn': 'Copenhagen',
+    'fc midtjylland': 'Midtjylland',
+    'fc nordsjælland': 'Nordsjaelland',
+    'lyngby boldklub': 'Lyngby',
+    'odense boldklub': 'OB',
+    'randers fc': 'Randers',
+    'silkeborg if': 'Silkeborg',
+    'sønderjyske fodbold': 'Sonderjyske',
+    'viborg ff': 'Viborg',
+    'austria vienna': 'Austria Wien',
+    'lask linz': 'LASK',
+    'rb salzburg': 'Salzburg',
+    'rapid vienna': 'Rapid Wien',
+    'sc rheindorf altach': 'Altach',
+    'sk sturm graz': 'Sturm Graz',
+    'sv josko ried': 'Ried',
+    'tsv hartberg': 'Hartberg',
+    'wsg swarovski tirol': 'WSG Tirol',
+    'wolfsberger': 'WAC',
+    'fc basel': 'Basel',
+    'fc lugano': 'Lugano',
+    'fc luzern': 'Luzern',
+    'fc sion': 'Sion',
+    'fc thun': 'Thun',
+    'fc zürich': 'Zurich',
+    'lausanne sports': 'Lausanne',
+    'birmingham city': 'Birmingham',
+    'blackburn rovers': 'Blackburn',
+    'bolton wanderers': 'Bolton',
+    'cardiff city': 'Cardiff',
+    'charlton athletic': 'Charlton',
+    'derby county': 'Derby',
+    'lincoln city': 'Lincoln',
+    'norwich city': 'Norwich',
+    'preston north end': 'Preston',
+    'queens park rangers': 'QPR',
+    'stoke city': 'Stoke',
+    'swansea city': 'Swansea',
+    'west bromwich albion': 'West Brom',
+    'west ham united': 'West Ham',
+    'wolverhampton wanderers': 'Wolves',
+    'hellas verona': 'Verona',
+    'us avellino': 'Avellino',
+    'virtus entella': 'Entella',
+    'almería': 'Almeria',
+    'cd sabadell': 'Sabadell',
+    'castellón': 'Castellon',
+    'cádiz': 'Cadiz',
+    'córdoba': 'Cordoba',
+    'fc andorra': 'Andorra',
+    'leganés': 'Leganes',
+    'rc celta fortuna': 'Celta Fortuna',
+    'real oviedo': 'Oviedo',
+    'real sociedad ii': 'Real Sociedad B',
+    'real valladolid': 'Valladolid',
+    'sporting gijón': 'Sporting Gijon',
+    '1. fc heidenheim 1846': 'Heidenheim',
+    '1. fc magdeburg': 'Magdeburg',
+    '1. fc nürnberg': 'Nurnberg',
+    'arminia bielefeld': 'Bielefeld',
+    'dynamo dresden': 'Dresden',
+    'energie cottbus': 'Cottbus',
+    'hannover 96': 'Hannover',
+    'hertha berlin': 'Hertha',
+    'karlsruher sc': 'Karlsruhe',
+    'sv darmstadt 98': 'Darmstadt',
+    'spvgg greuther fürth': 'Furth',
+    'tsv eintracht braunschweig': 'Braunschweig',
+    'vfl bochum': 'Bochum',
+    'vfl osnabruck': 'Osnabruck',
+    'vfl wolfsburg': 'Wolfsburg',
+    'as nancy lorraine': 'Nancy',
+    'clermont foot': 'Clermont',
+    'dijon fco': 'Dijon',
+    'red star fc 93': 'Red Star',
+    'rodez aveyron': 'Rodez',
+    'saint-étienne': 'Saint-Etienne',
+    'stade laval': 'Laval',
+    'stade de reims': 'Reims',
+    'américa mineiro': 'America-MG',
+    'athletic': 'Athletic-MG',
+    'atlético goianiense': 'Atletico-GO',
+    'avaí': 'Avai',
+    'ceará': 'Ceara',
+    'criciúma': 'Criciuma',
+    'cuiabá': 'Cuiaba',
+    'fortaleza': 'Fortaleza EC',
+    'goiás': 'Goias',
+    'náutico': 'Nautico',
+    'operário pr': 'Operario-PR',
+    'sport': 'Sport Recife',
+    'são bernardo': 'Sao Bernardo',
     'az alkmaar': 'AZ', 'nec nijmegen': 'NEC', 'kaa gent': 'Gent', 'racing genk': 'Genk',
     'royal charleroi sc': 'Charleroi', 'standard liege': 'Standard',
     'union st.-gilloise': 'Union SG', 'waasland-beveren': 'Beveren',
@@ -809,7 +935,12 @@ def main():
 
     s = None if a.prova else session()
     # le formazioni già pubblicate si leggono da v4 (completo: v3 non ha le turche)
-    cat = (read(s, TARGETS[-1][0]) or read(s, DOC)) if s else None
+    cat = None
+    if s:  # il più completo che c'è: v5, poi v4, poi v3
+        for doc, _, _ in reversed(TARGETS):
+            cat = read(s, doc)
+            if cat:
+                break
     if not cat:
         cat = json.load(open(os.path.join(HERE, 'db_base.json')))
     sections = cat.get('sections', [])

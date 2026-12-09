@@ -841,8 +841,313 @@
  },
  {
   "name": "AEK Athens",
-  "folder": "Europe/Other Europe",
+  "folder": "Europe/Greece",
   "file": "AEK Athens"
+ },
+ {
+  "name": "Aris",
+  "folder": "Europe/Greece",
+  "file": "Aris"
+ },
+ {
+  "name": "Asteras Tripoli",
+  "folder": "Europe/Greece",
+  "file": "Asteras Tripoli"
+ },
+ {
+  "name": "Atromitos",
+  "folder": "Europe/Greece",
+  "file": "Atromitos"
+ },
+ {
+  "name": "Iraklis",
+  "folder": "Europe/Greece",
+  "file": "Iraklis"
+ },
+ {
+  "name": "Kalamata",
+  "folder": "Europe/Greece",
+  "file": "Kalamata"
+ },
+ {
+  "name": "Kifisia",
+  "folder": "Europe/Greece",
+  "file": "Kifisia"
+ },
+ {
+  "name": "Levadiakos",
+  "folder": "Europe/Greece",
+  "file": "Levadiakos"
+ },
+ {
+  "name": "OFI",
+  "folder": "Europe/Greece",
+  "file": "OFI"
+ },
+ {
+  "name": "Olympiacos",
+  "folder": "Europe/Greece",
+  "file": "Olympiacos"
+ },
+ {
+  "name": "PAOK",
+  "folder": "Europe/Greece",
+  "file": "PAOK"
+ },
+ {
+  "name": "Panathinaikos",
+  "folder": "Europe/Greece",
+  "file": "Panathinaikos"
+ },
+ {
+  "name": "Panetolikos",
+  "folder": "Europe/Greece",
+  "file": "Panetolikos"
+ },
+ {
+  "name": "Volos",
+  "folder": "Europe/Greece",
+  "file": "Volos"
+ },
+ {
+  "name": "Horsens",
+  "folder": "Europe/Denmark",
+  "file": "Horsens"
+ },
+ {
+  "name": "AGF",
+  "folder": "Europe/Denmark",
+  "file": "AGF"
+ },
+ {
+  "name": "Brondby",
+  "folder": "Europe/Denmark",
+  "file": "Brondby"
+ },
+ {
+  "name": "Copenhagen",
+  "folder": "Europe/Denmark",
+  "file": "Copenhagen"
+ },
+ {
+  "name": "Midtjylland",
+  "folder": "Europe/Denmark",
+  "file": "Midtjylland"
+ },
+ {
+  "name": "Nordsjaelland",
+  "folder": "Europe/Denmark",
+  "file": "Nordsjaelland"
+ },
+ {
+  "name": "Lyngby",
+  "folder": "Europe/Denmark",
+  "file": "Lyngby"
+ },
+ {
+  "name": "OB",
+  "folder": "Europe/Denmark",
+  "file": "OB"
+ },
+ {
+  "name": "Randers",
+  "folder": "Europe/Denmark",
+  "file": "Randers"
+ },
+ {
+  "name": "Silkeborg",
+  "folder": "Europe/Denmark",
+  "file": "Silkeborg"
+ },
+ {
+  "name": "Sonderjyske",
+  "folder": "Europe/Denmark",
+  "file": "Sonderjyske"
+ },
+ {
+  "name": "Viborg",
+  "folder": "Europe/Denmark",
+  "file": "Viborg"
+ },
+ {
+  "name": "Altach",
+  "folder": "Europe/Austria",
+  "file": "Altach"
+ },
+ {
+  "name": "Austria Lustenau",
+  "folder": "Europe/Austria",
+  "file": "Austria Lustenau"
+ },
+ {
+  "name": "Austria Wien",
+  "folder": "Europe/Austria",
+  "file": "Austria Wien"
+ },
+ {
+  "name": "Grazer AK",
+  "folder": "Europe/Austria",
+  "file": "Grazer AK"
+ },
+ {
+  "name": "Hartberg",
+  "folder": "Europe/Austria",
+  "file": "Hartberg"
+ },
+ {
+  "name": "LASK",
+  "folder": "Europe/Austria",
+  "file": "LASK"
+ },
+ {
+  "name": "Ried",
+  "folder": "Europe/Austria",
+  "file": "Ried"
+ },
+ {
+  "name": "Rapid Wien",
+  "folder": "Europe/Austria",
+  "file": "Rapid Wien"
+ },
+ {
+  "name": "Salzburg",
+  "folder": "Europe/Austria",
+  "file": "Salzburg"
+ },
+ {
+  "name": "Sturm Graz",
+  "folder": "Europe/Austria",
+  "file": "Sturm Graz"
+ },
+ {
+  "name": "WAC",
+  "folder": "Europe/Austria",
+  "file": "WAC"
+ },
+ {
+  "name": "WSG Tirol",
+  "folder": "Europe/Austria",
+  "file": "WSG Tirol"
+ },
+ {
+  "name": "Basel",
+  "folder": "Europe/Switzerland",
+  "file": "Basel"
+ },
+ {
+  "name": "Grasshoppers",
+  "folder": "Europe/Switzerland",
+  "file": "Grasshoppers"
+ },
+ {
+  "name": "Lausanne",
+  "folder": "Europe/Switzerland",
+  "file": "Lausanne"
+ },
+ {
+  "name": "Lugano",
+  "folder": "Europe/Switzerland",
+  "file": "Lugano"
+ },
+ {
+  "name": "Luzern",
+  "folder": "Europe/Switzerland",
+  "file": "Luzern"
+ },
+ {
+  "name": "Servette",
+  "folder": "Europe/Switzerland",
+  "file": "Servette"
+ },
+ {
+  "name": "Sion",
+  "folder": "Europe/Switzerland",
+  "file": "Sion"
+ },
+ {
+  "name": "St. Gallen",
+  "folder": "Europe/Switzerland",
+  "file": "St Gallen"
+ },
+ {
+  "name": "Thun",
+  "folder": "Europe/Switzerland",
+  "file": "Thun"
+ },
+ {
+  "name": "Winterthur",
+  "folder": "Europe/Switzerland",
+  "file": "Winterthur"
+ },
+ {
+  "name": "Young Boys",
+  "folder": "Europe/Switzerland",
+  "file": "Young Boys"
+ },
+ {
+  "name": "Zurich",
+  "folder": "Europe/Switzerland",
+  "file": "Zurich"
+ },
+ {
+  "name": "Aberdeen",
+  "folder": "Europe/Scotland",
+  "file": "Aberdeen"
+ },
+ {
+  "name": "Celtic",
+  "folder": "Europe/Scotland",
+  "file": "Celtic"
+ },
+ {
+  "name": "Dundee",
+  "folder": "Europe/Scotland",
+  "file": "Dundee"
+ },
+ {
+  "name": "Dundee United",
+  "folder": "Europe/Scotland",
+  "file": "Dundee United"
+ },
+ {
+  "name": "Falkirk",
+  "folder": "Europe/Scotland",
+  "file": "Falkirk"
+ },
+ {
+  "name": "Hearts",
+  "folder": "Europe/Scotland",
+  "file": "Hearts"
+ },
+ {
+  "name": "Hibernian",
+  "folder": "Europe/Scotland",
+  "file": "Hibernian"
+ },
+ {
+  "name": "Kilmarnock",
+  "folder": "Europe/Scotland",
+  "file": "Kilmarnock"
+ },
+ {
+  "name": "Motherwell",
+  "folder": "Europe/Scotland",
+  "file": "Motherwell"
+ },
+ {
+  "name": "Rangers",
+  "folder": "Europe/Scotland",
+  "file": "Rangers"
+ },
+ {
+  "name": "St Johnstone",
+  "folder": "Europe/Scotland",
+  "file": "St Johnstone"
+ },
+ {
+  "name": "St Mirren",
+  "folder": "Europe/Scotland",
+  "file": "St Mirren"
  },
  {
   "name": "APOEL",
@@ -853,11 +1158,6 @@
   "name": "Bodo Glimt",
   "folder": "Europe/Other Europe",
   "file": "Bodo Glimt"
- },
- {
-  "name": "Brondby",
-  "folder": "Europe/Other Europe",
-  "file": "Brondby"
  },
  {
   "name": "CFR Cluj",
@@ -915,11 +1215,6 @@
   "file": "Malmo"
  },
  {
-  "name": "Midtjylland",
-  "folder": "Europe/Other Europe",
-  "file": "Midtjylland"
- },
- {
   "name": "Molde",
   "folder": "Europe/Other Europe",
   "file": "Molde"
@@ -933,11 +1228,6 @@
   "name": "Qarabag",
   "folder": "Europe/Other Europe",
   "file": "Qarabag"
- },
- {
-  "name": "Rapid Wien",
-  "folder": "Europe/Other Europe",
-  "file": "Rapid Wien"
  },
  {
   "name": "Rosenborg",
@@ -960,34 +1250,9 @@
   "file": "Sparta Praha"
  },
  {
-  "name": "Sturm Graz",
-  "folder": "Europe/Other Europe",
-  "file": "Sturm Graz"
- },
- {
   "name": "Viktoria Plzen",
   "folder": "Europe/Other Europe",
   "file": "Viktoria Plzen"
- },
- {
-  "name": "Young Boys",
-  "folder": "Europe/Other Europe",
-  "file": "Young Boys"
- },
- {
-  "name": "Basel",
-  "folder": "Europe/Other Europe",
-  "file": "Basel"
- },
- {
-  "name": "Celtic",
-  "folder": "Europe/Other Europe",
-  "file": "Celtic"
- },
- {
-  "name": "Copenhagen",
-  "folder": "Europe/Other Europe",
-  "file": "Copenhagen"
  },
  {
   "name": "Dinamo Zagreb",
@@ -998,31 +1263,6 @@
   "name": "Dynamo Kyiv",
   "folder": "Europe/Other Europe",
   "file": "Dynamo Kyiv"
- },
- {
-  "name": "Olympiacos",
-  "folder": "Europe/Other Europe",
-  "file": "Olympiacos"
- },
- {
-  "name": "Panathinaikos",
-  "folder": "Europe/Other Europe",
-  "file": "Panathinaikos"
- },
- {
-  "name": "PAOK",
-  "folder": "Europe/Other Europe",
-  "file": "PAOK"
- },
- {
-  "name": "Rangers",
-  "folder": "Europe/Other Europe",
-  "file": "Rangers"
- },
- {
-  "name": "Salzburg",
-  "folder": "Europe/Other Europe",
-  "file": "Salzburg"
  },
  {
   "name": "Shakhtar",
@@ -1863,5 +2103,615 @@
   "name": "Zamalek",
   "folder": "World",
   "file": "Zamalek"
+ },
+ {
+  "name": "Birmingham",
+  "folder": "Second/England 2",
+  "file": "Birmingham"
+ },
+ {
+  "name": "Blackburn",
+  "folder": "Second/England 2",
+  "file": "Blackburn"
+ },
+ {
+  "name": "Bolton",
+  "folder": "Second/England 2",
+  "file": "Bolton"
+ },
+ {
+  "name": "Bristol City",
+  "folder": "Second/England 2",
+  "file": "Bristol City"
+ },
+ {
+  "name": "Burnley",
+  "folder": "Second/England 2",
+  "file": "Burnley"
+ },
+ {
+  "name": "Cardiff",
+  "folder": "Second/England 2",
+  "file": "Cardiff"
+ },
+ {
+  "name": "Charlton",
+  "folder": "Second/England 2",
+  "file": "Charlton"
+ },
+ {
+  "name": "Derby",
+  "folder": "Second/England 2",
+  "file": "Derby"
+ },
+ {
+  "name": "Lincoln",
+  "folder": "Second/England 2",
+  "file": "Lincoln"
+ },
+ {
+  "name": "Middlesbrough",
+  "folder": "Second/England 2",
+  "file": "Middlesbrough"
+ },
+ {
+  "name": "Millwall",
+  "folder": "Second/England 2",
+  "file": "Millwall"
+ },
+ {
+  "name": "Norwich",
+  "folder": "Second/England 2",
+  "file": "Norwich"
+ },
+ {
+  "name": "Portsmouth",
+  "folder": "Second/England 2",
+  "file": "Portsmouth"
+ },
+ {
+  "name": "Preston",
+  "folder": "Second/England 2",
+  "file": "Preston"
+ },
+ {
+  "name": "QPR",
+  "folder": "Second/England 2",
+  "file": "QPR"
+ },
+ {
+  "name": "Sheffield United",
+  "folder": "Second/England 2",
+  "file": "Sheffield United"
+ },
+ {
+  "name": "Southampton",
+  "folder": "Second/England 2",
+  "file": "Southampton"
+ },
+ {
+  "name": "Stoke",
+  "folder": "Second/England 2",
+  "file": "Stoke"
+ },
+ {
+  "name": "Swansea",
+  "folder": "Second/England 2",
+  "file": "Swansea"
+ },
+ {
+  "name": "Watford",
+  "folder": "Second/England 2",
+  "file": "Watford"
+ },
+ {
+  "name": "West Brom",
+  "folder": "Second/England 2",
+  "file": "West Brom"
+ },
+ {
+  "name": "West Ham",
+  "folder": "Second/England 2",
+  "file": "West Ham"
+ },
+ {
+  "name": "Wolves",
+  "folder": "Second/England 2",
+  "file": "Wolves"
+ },
+ {
+  "name": "Wrexham",
+  "folder": "Second/England 2",
+  "file": "Wrexham"
+ },
+ {
+  "name": "Arezzo",
+  "folder": "Second/Italy 2",
+  "file": "Arezzo"
+ },
+ {
+  "name": "Ascoli",
+  "folder": "Second/Italy 2",
+  "file": "Ascoli"
+ },
+ {
+  "name": "Avellino",
+  "folder": "Second/Italy 2",
+  "file": "Avellino"
+ },
+ {
+  "name": "Benevento",
+  "folder": "Second/Italy 2",
+  "file": "Benevento"
+ },
+ {
+  "name": "Carrarese",
+  "folder": "Second/Italy 2",
+  "file": "Carrarese"
+ },
+ {
+  "name": "Catanzaro",
+  "folder": "Second/Italy 2",
+  "file": "Catanzaro"
+ },
+ {
+  "name": "Cesena",
+  "folder": "Second/Italy 2",
+  "file": "Cesena"
+ },
+ {
+  "name": "Cremonese",
+  "folder": "Second/Italy 2",
+  "file": "Cremonese"
+ },
+ {
+  "name": "Empoli",
+  "folder": "Second/Italy 2",
+  "file": "Empoli"
+ },
+ {
+  "name": "Entella",
+  "folder": "Second/Italy 2",
+  "file": "Entella"
+ },
+ {
+  "name": "Juve Stabia",
+  "folder": "Second/Italy 2",
+  "file": "Juve Stabia"
+ },
+ {
+  "name": "Mantova",
+  "folder": "Second/Italy 2",
+  "file": "Mantova"
+ },
+ {
+  "name": "Modena",
+  "folder": "Second/Italy 2",
+  "file": "Modena"
+ },
+ {
+  "name": "Padova",
+  "folder": "Second/Italy 2",
+  "file": "Padova"
+ },
+ {
+  "name": "Palermo",
+  "folder": "Second/Italy 2",
+  "file": "Palermo"
+ },
+ {
+  "name": "Pisa",
+  "folder": "Second/Italy 2",
+  "file": "Pisa"
+ },
+ {
+  "name": "Sampdoria",
+  "folder": "Second/Italy 2",
+  "file": "Sampdoria"
+ },
+ {
+  "name": "Sudtirol",
+  "folder": "Second/Italy 2",
+  "file": "Sudtirol"
+ },
+ {
+  "name": "Verona",
+  "folder": "Second/Italy 2",
+  "file": "Verona"
+ },
+ {
+  "name": "Vicenza",
+  "folder": "Second/Italy 2",
+  "file": "Vicenza"
+ },
+ {
+  "name": "Albacete",
+  "folder": "Second/Spain 2",
+  "file": "Albacete"
+ },
+ {
+  "name": "Almeria",
+  "folder": "Second/Spain 2",
+  "file": "Almeria"
+ },
+ {
+  "name": "Andorra",
+  "folder": "Second/Spain 2",
+  "file": "Andorra"
+ },
+ {
+  "name": "Burgos",
+  "folder": "Second/Spain 2",
+  "file": "Burgos"
+ },
+ {
+  "name": "Cadiz",
+  "folder": "Second/Spain 2",
+  "file": "Cadiz"
+ },
+ {
+  "name": "Castellon",
+  "folder": "Second/Spain 2",
+  "file": "Castellon"
+ },
+ {
+  "name": "Celta Fortuna",
+  "folder": "Second/Spain 2",
+  "file": "Celta Fortuna"
+ },
+ {
+  "name": "Ceuta",
+  "folder": "Second/Spain 2",
+  "file": "Ceuta"
+ },
+ {
+  "name": "Cordoba",
+  "folder": "Second/Spain 2",
+  "file": "Cordoba"
+ },
+ {
+  "name": "Eibar",
+  "folder": "Second/Spain 2",
+  "file": "Eibar"
+ },
+ {
+  "name": "Eldense",
+  "folder": "Second/Spain 2",
+  "file": "Eldense"
+ },
+ {
+  "name": "Girona",
+  "folder": "Second/Spain 2",
+  "file": "Girona"
+ },
+ {
+  "name": "Granada",
+  "folder": "Second/Spain 2",
+  "file": "Granada"
+ },
+ {
+  "name": "Las Palmas",
+  "folder": "Second/Spain 2",
+  "file": "Las Palmas"
+ },
+ {
+  "name": "Leganes",
+  "folder": "Second/Spain 2",
+  "file": "Leganes"
+ },
+ {
+  "name": "Mallorca",
+  "folder": "Second/Spain 2",
+  "file": "Mallorca"
+ },
+ {
+  "name": "Oviedo",
+  "folder": "Second/Spain 2",
+  "file": "Oviedo"
+ },
+ {
+  "name": "Real Sociedad B",
+  "folder": "Second/Spain 2",
+  "file": "Real Sociedad B"
+ },
+ {
+  "name": "Sabadell",
+  "folder": "Second/Spain 2",
+  "file": "Sabadell"
+ },
+ {
+  "name": "Sporting Gijon",
+  "folder": "Second/Spain 2",
+  "file": "Sporting Gijon"
+ },
+ {
+  "name": "Tenerife",
+  "folder": "Second/Spain 2",
+  "file": "Tenerife"
+ },
+ {
+  "name": "Valladolid",
+  "folder": "Second/Spain 2",
+  "file": "Valladolid"
+ },
+ {
+  "name": "Bielefeld",
+  "folder": "Second/Germany 2",
+  "file": "Bielefeld"
+ },
+ {
+  "name": "Bochum",
+  "folder": "Second/Germany 2",
+  "file": "Bochum"
+ },
+ {
+  "name": "Braunschweig",
+  "folder": "Second/Germany 2",
+  "file": "Braunschweig"
+ },
+ {
+  "name": "Cottbus",
+  "folder": "Second/Germany 2",
+  "file": "Cottbus"
+ },
+ {
+  "name": "Darmstadt",
+  "folder": "Second/Germany 2",
+  "file": "Darmstadt"
+ },
+ {
+  "name": "Dresden",
+  "folder": "Second/Germany 2",
+  "file": "Dresden"
+ },
+ {
+  "name": "Furth",
+  "folder": "Second/Germany 2",
+  "file": "Furth"
+ },
+ {
+  "name": "Hannover",
+  "folder": "Second/Germany 2",
+  "file": "Hannover"
+ },
+ {
+  "name": "Heidenheim",
+  "folder": "Second/Germany 2",
+  "file": "Heidenheim"
+ },
+ {
+  "name": "Hertha",
+  "folder": "Second/Germany 2",
+  "file": "Hertha"
+ },
+ {
+  "name": "Holstein Kiel",
+  "folder": "Second/Germany 2",
+  "file": "Holstein Kiel"
+ },
+ {
+  "name": "Kaiserslautern",
+  "folder": "Second/Germany 2",
+  "file": "Kaiserslautern"
+ },
+ {
+  "name": "Karlsruhe",
+  "folder": "Second/Germany 2",
+  "file": "Karlsruhe"
+ },
+ {
+  "name": "Magdeburg",
+  "folder": "Second/Germany 2",
+  "file": "Magdeburg"
+ },
+ {
+  "name": "Nurnberg",
+  "folder": "Second/Germany 2",
+  "file": "Nurnberg"
+ },
+ {
+  "name": "Osnabruck",
+  "folder": "Second/Germany 2",
+  "file": "Osnabruck"
+ },
+ {
+  "name": "St. Pauli",
+  "folder": "Second/Germany 2",
+  "file": "St Pauli"
+ },
+ {
+  "name": "Wolfsburg",
+  "folder": "Second/Germany 2",
+  "file": "Wolfsburg"
+ },
+ {
+  "name": "Annecy",
+  "folder": "Second/France 2",
+  "file": "Annecy"
+ },
+ {
+  "name": "Boulogne",
+  "folder": "Second/France 2",
+  "file": "Boulogne"
+ },
+ {
+  "name": "Clermont",
+  "folder": "Second/France 2",
+  "file": "Clermont"
+ },
+ {
+  "name": "Dijon",
+  "folder": "Second/France 2",
+  "file": "Dijon"
+ },
+ {
+  "name": "Dunkerque",
+  "folder": "Second/France 2",
+  "file": "Dunkerque"
+ },
+ {
+  "name": "Grenoble",
+  "folder": "Second/France 2",
+  "file": "Grenoble"
+ },
+ {
+  "name": "Guingamp",
+  "folder": "Second/France 2",
+  "file": "Guingamp"
+ },
+ {
+  "name": "Laval",
+  "folder": "Second/France 2",
+  "file": "Laval"
+ },
+ {
+  "name": "Metz",
+  "folder": "Second/France 2",
+  "file": "Metz"
+ },
+ {
+  "name": "Montpellier",
+  "folder": "Second/France 2",
+  "file": "Montpellier"
+ },
+ {
+  "name": "Nancy",
+  "folder": "Second/France 2",
+  "file": "Nancy"
+ },
+ {
+  "name": "Nantes",
+  "folder": "Second/France 2",
+  "file": "Nantes"
+ },
+ {
+  "name": "Pau",
+  "folder": "Second/France 2",
+  "file": "Pau"
+ },
+ {
+  "name": "Red Star",
+  "folder": "Second/France 2",
+  "file": "Red Star"
+ },
+ {
+  "name": "Reims",
+  "folder": "Second/France 2",
+  "file": "Reims"
+ },
+ {
+  "name": "Rodez",
+  "folder": "Second/France 2",
+  "file": "Rodez"
+ },
+ {
+  "name": "Saint-Etienne",
+  "folder": "Second/France 2",
+  "file": "Saint-Etienne"
+ },
+ {
+  "name": "Sochaux",
+  "folder": "Second/France 2",
+  "file": "Sochaux"
+ },
+ {
+  "name": "America-MG",
+  "folder": "Second/Brazil 2",
+  "file": "America-MG"
+ },
+ {
+  "name": "Athletic-MG",
+  "folder": "Second/Brazil 2",
+  "file": "Athletic-MG"
+ },
+ {
+  "name": "Atletico-GO",
+  "folder": "Second/Brazil 2",
+  "file": "Atletico-GO"
+ },
+ {
+  "name": "Avai",
+  "folder": "Second/Brazil 2",
+  "file": "Avai"
+ },
+ {
+  "name": "Botafogo-SP",
+  "folder": "Second/Brazil 2",
+  "file": "Botafogo-SP"
+ },
+ {
+  "name": "CRB",
+  "folder": "Second/Brazil 2",
+  "file": "CRB"
+ },
+ {
+  "name": "Ceara",
+  "folder": "Second/Brazil 2",
+  "file": "Ceara"
+ },
+ {
+  "name": "Criciuma",
+  "folder": "Second/Brazil 2",
+  "file": "Criciuma"
+ },
+ {
+  "name": "Cuiaba",
+  "folder": "Second/Brazil 2",
+  "file": "Cuiaba"
+ },
+ {
+  "name": "Fortaleza EC",
+  "folder": "Second/Brazil 2",
+  "file": "Fortaleza EC"
+ },
+ {
+  "name": "Goias",
+  "folder": "Second/Brazil 2",
+  "file": "Goias"
+ },
+ {
+  "name": "Juventude",
+  "folder": "Second/Brazil 2",
+  "file": "Juventude"
+ },
+ {
+  "name": "Londrina",
+  "folder": "Second/Brazil 2",
+  "file": "Londrina"
+ },
+ {
+  "name": "Nautico",
+  "folder": "Second/Brazil 2",
+  "file": "Nautico"
+ },
+ {
+  "name": "Novorizontino",
+  "folder": "Second/Brazil 2",
+  "file": "Novorizontino"
+ },
+ {
+  "name": "Operario-PR",
+  "folder": "Second/Brazil 2",
+  "file": "Operario-PR"
+ },
+ {
+  "name": "Ponte Preta",
+  "folder": "Second/Brazil 2",
+  "file": "Ponte Preta"
+ },
+ {
+  "name": "Sao Bernardo",
+  "folder": "Second/Brazil 2",
+  "file": "Sao Bernardo"
+ },
+ {
+  "name": "Sport Recife",
+  "folder": "Second/Brazil 2",
+  "file": "Sport Recife"
+ },
+ {
+  "name": "Vila Nova",
+  "folder": "Second/Brazil 2",
+  "file": "Vila Nova"
  }
 ]
