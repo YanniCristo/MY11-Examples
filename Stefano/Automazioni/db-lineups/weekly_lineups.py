@@ -155,6 +155,23 @@ CUPS = {
     'uefa.europa': ('Europe · Cup 2', None, 4.0),
     'uefa.europa.conf': ('Europe · Cup 3', None, 3.0),
 }
+# Ordine dentro il giorno: coppe europee, poi campionati per ranking UEFA.
+COMP_ORDER = ['Europe · Cup 1', 'Europe · Cup 2', 'Europe · Cup 3',
+              'England', 'Italy', 'Spain', 'Germany', 'France', 'Netherlands',
+              'Portugal', 'Belgium', 'Turkey', 'Brazil']
+
+
+def comp_rank(t):
+    """Posizione della competizione di una formazione (99 = sconosciuta)."""
+    if isinstance(t.get('compRank'), int):
+        return t['compRank']
+    sub = (t.get('subtitle') or {}).get('en', '')
+    for i, label in enumerate(COMP_ORDER):
+        if sub.endswith(' · ' + league_names(label)['en']):
+            return i
+    return 99
+
+
 # Quante partite per giorno (lunedì=0 … domenica=6).
 PLAN = {
     0: [('league', 5)],                                   # lunedì
@@ -599,6 +616,8 @@ def lineups(game):
             'subsOnly': True,
             'expiresAt': expires.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
             'kickoff': game['kickoff'].isoformat(),
+            'compRank': (COMP_ORDER.index(league_label)
+                         if league_label in COMP_ORDER else 99),
             'players': entry_players,
         })
     return out
@@ -743,7 +762,12 @@ def weekend_section(all_teams, now):
         days.setdefault(d, []).append(t)
     folders = []
     for d in sorted(days, reverse=True):
-        teams = sorted(days[d], key=lambda t: (t['kickoff'], t['id']))
+        # Prima le coppe europee, poi i campionati per ranking; dentro ogni
+        # competizione le squadre più seguite in alto.
+        teams = sorted(days[d], key=lambda t: (
+            comp_rank(t),
+            -BIG.get(t['name'].split(' (')[0], 0),
+            t['kickoff'], t['id']))
         folders.append({
             'id': f'week_{d:%Y%m%d}',
             'title': day_title(d),
