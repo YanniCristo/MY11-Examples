@@ -23,7 +23,7 @@ Se FotMob non risponde si usa lo stesso schema con le sole statistiche ESPN.
 import re, json, unicodedata
 
 FOTMOB_LEAGUE = {
-    'ita.1': (55, 'serie'), 'eng.1': (47, 'premier-league'), 'esp.1': (87, 'laliga'),
+    'ita.1': (55, 'serie'), 'ita.2': (86, 'serie-b'), 'eng.1': (47, 'premier-league'), 'esp.1': (87, 'laliga'),
     'ger.1': (54, 'bundesliga'), 'fra.1': (53, 'ligue-1'), 'por.1': (61, 'liga-portugal'),
     'bra.1': (268, 'serie-a'), 'uefa.champions': (42, 'champions-league'),
     'uefa.europa': (73, 'europa-league'), 'uefa.europa.conf': (10216, 'conference-league'),
