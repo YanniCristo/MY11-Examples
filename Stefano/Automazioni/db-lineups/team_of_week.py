@@ -5,7 +5,7 @@ Si pubblica il lunedì alle 9:00 (ora di Roma) e copre la settimana prima,
 da lunedì a domenica. Solo 5 campionati: Inghilterra, Spagna, Italia,
 Germania, Francia, e si cerca di avere almeno un giocatore da ognuno.
 
-Voto: "voto MY11" per tutti, calcolato dalle statistiche ESPN (gol,
+Voto: "voto MY11" v2 per tutti (voto_my11.py): statistiche della partita + risultato rispetto alle attese (gol,
 assist, parate, porta inviolata, risultato, cartellini). Vedi voto_my11().
 Stessa scala in ogni lega.
 
@@ -94,6 +94,8 @@ def candidates(game):
     folder = W.folder_of(game)
     # Voto MY11 per tutti (stessa scala in ogni lega).
     saved_against = penalties_saved(s)
+    import voto_my11 as VM
+    fm_all = VM.fotmob_players(W.get_text, game['league'], game['home'], game['away'])
     out = []
     for roster in s.get('rosters', []):
         tid = roster['team']['id']
@@ -108,7 +110,11 @@ def candidates(game):
             st = {x['name']: int(x.get('value') or 0) for x in p.get('stats', [])}
             rl = role(p.get('position', {}).get('abbreviation'))
             pens = saved_against.get(opp, 0) if rl == 'gk' else 0
-            voto = voto_my11(st, rl, score[tid], score[opp], pens)
+            fm = VM.find(fm_all, p['athlete'].get('displayName', '')) if fm_all else None
+            mins = float((fm.get('Minutes played') or (0, 0))[0] or 0) if fm else None
+            voto = VM.voto(st, rl, score[tid], score[opp], VM.expected_diff(s, tid), fm, mins, pens)
+            if voto is None:
+                continue
             ev = {}
             if st.get('totalGoals'):
                 ev['goal'] = st['totalGoals']

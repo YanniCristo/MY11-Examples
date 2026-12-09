@@ -399,30 +399,28 @@ def _stats(p):
     return {x['name']: int(x.get('value') or 0) for x in p.get('stats', [])}
 
 
+# Contesto della partita in corso (impostato da lineups()): statistiche
+# FotMob (solo numeri, mai il loro voto), attese dalle quote ESPN, squadra.
+VCTX = {'fm': {}, 'summary': {}, 'team_id': None}
+
+
 def voto_my11(p, team_goals, opp_goals, pens_saved=0):
-    """Voto MY11: stimato dalle statistiche della partita (scala 3-10, mezzi punti).
-    Stessa formula del Team of the Week, uguale per tutti i campionati."""
+    """Voto MY11 v2: vedi voto_my11.py (risultato rispetto alle attese +
+    contributo individuale dalle statistiche). Uguale per tutte le leghe."""
+    import voto_my11 as VM
     st = _stats(p)
     rl = _role((p.get('position') or {}).get('abbreviation'))
-    v = 6.0
-    v += st.get('totalGoals', 0) * (1.5 if rl in ('gk', 'def') else 1.0)
-    v += st.get('goalAssists', 0) * 0.5
-    if team_goals > opp_goals:
-        v += 0.25
-    elif team_goals < opp_goals:
-        v -= 0.25
-    if rl == 'gk':
-        v += min(1.0, st.get('saves', 0) * 0.15)
-        v += pens_saved * 1.0
-    if rl in ('gk', 'def'):
-        if opp_goals == 0:
-            v += 0.5 if rl == 'gk' else 0.25
-        elif opp_goals >= 3:
-            v -= 0.5
-    v -= st.get('yellowCards', 0) * 0.25
-    v -= st.get('redCards', 0) * 1.5
-    v -= st.get('ownGoals', 0) * 1.0
-    return max(3.0, min(10.0, round(v * 2) / 2))
+    fm = VM.find(VCTX['fm'], p['athlete'].get('displayName', '')) if VCTX['fm'] else None
+    if fm and fm.get('_gk'):
+        rl = 'gk'
+    mins = None
+    if fm:
+        try:
+            mins = float((fm.get('Minutes played') or (0, 0))[0] or 0)
+        except Exception:
+            mins = None
+    exp = VM.expected_diff(VCTX['summary'], VCTX['team_id']) if VCTX['summary'] else 0.0
+    return VM.voto(st, rl, team_goals, opp_goals, exp, fm, mins, pens_saved)
 
 
 def _pens_saved(summary):
@@ -508,6 +506,9 @@ def lineups(game):
                 subs.setdefault(p[1]['athlete']['id'], p[0]['athlete']['id'])
     league_label, folder, _ = (LEAGUES.get(game['league']) or CUPS.get(game['league']))
     saved = _pens_saved(s)
+    import voto_my11 as VM
+    VCTX['summary'] = s
+    VCTX['fm'] = VM.fotmob_players(get_text, game['league'], game['home'], game['away'])
     out = []
     wanted = sides_to_publish(game, folder_of(game), int(hs or 0), int(as_ or 0))
     for roster in s.get('rosters', []):
@@ -519,6 +520,7 @@ def lineups(game):
         theirs = int((as_ if side == 'home' else hs) or 0)
         opp_id = teams['away' if side == 'home' else 'home']['team']['id']
         pens = saved.get(opp_id, 0)
+        VCTX['team_id'] = roster['team']['id']
         players = roster.get('roster') or []
         starters = [p for p in players if p.get('starter')]
         if len(starters) != 11:
