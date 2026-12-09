@@ -651,7 +651,7 @@ def lineups(game):
     import voto_my11 as VM
     VCTX['summary'] = s
     VCTX['mins'] = VM.minutes_from_espn(s)
-    VCTX['fm'] = VM.fotmob_players(get_text, game['league'], game['home'], game['away'])
+    VCTX['fm'] = VM.fotmob_players(get_text, game['league'], game['home'], game['away'], game['kickoff'].astimezone(dt.timezone.utc).strftime('%Y-%m-%d'))
     out = []
     wanted = sides_to_publish(game, folder_of(game), int(hs or 0), int(as_ or 0))
     for roster in s.get('rosters', []):

@@ -95,7 +95,7 @@ def candidates(game):
     # Voto MY11 per tutti (stessa scala in ogni lega).
     saved_against = penalties_saved(s)
     import voto_my11 as VM
-    fm_all = VM.fotmob_players(W.get_text, game['league'], game['home'], game['away'])
+    fm_all = VM.fotmob_players(W.get_text, game['league'], game['home'], game['away'], game['kickoff'].astimezone(W.dt.timezone.utc).strftime('%Y-%m-%d'))
     MINS = VM.minutes_from_espn(s)
     out = []
     for roster in s.get('rosters', []):

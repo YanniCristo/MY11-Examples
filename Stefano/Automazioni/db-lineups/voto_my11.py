@@ -36,38 +36,51 @@ def norm(s):
 
 
 # ---------------------------------------------------------------- FotMob
-def fotmob_players(get_text, league, home, away):
-    """{nome normalizzato: statistiche} della partita, o {} se non trovata."""
+def fotmob_players(get_text, league, home, away, date=None):
+    """{nome normalizzato: statistiche} della partita, o {} se non trovata.
+    date = 'YYYY-MM-DD' (UTC) della partita: serve a scegliere la partita giusta
+    quando le stesse squadre si sono già incontrate (FotMob mette i nomi in ordine suo)."""
     lg = FOTMOB_LEAGUE.get(league)
     if not lg:
         return {}
     try:
         page = get_text(f'https://www.fotmob.com/leagues/{lg[0]}/overview/{lg[1]}')
         urls = set(re.findall(r'/matches/[a-z0-9\-]+/[a-z0-9]+', page))
-        th, ta = set(norm(home)) - {'fc', 'cf', 'ac', 'as', 'sc'}, set(norm(away)) - {'fc', 'cf', 'ac', 'as', 'sc'}
-        best, score = None, 0
+        stop = {'fc', 'cf', 'ac', 'as', 'sc', 'real', 'club', 'de', 'vs'}
+        AL = {'internazionale': 'inter', 'munich': 'munchen', 'atletico': 'atletico', 'prague': 'prague',
+              'psv': 'psv', 'eindhoven': 'psv'}
+        th = {AL.get(w, w) for w in norm(home)} - stop
+        ta = {AL.get(w, w) for w in norm(away)} - stop
+        cands = []
         for u in urls:
-            slug = set(u.split('/')[2].split('-'))
-            s = (len(th & slug) > 0) + (len(ta & slug) > 0)
-            if s > score:
-                best, score = u, s
-        if score < 2:
-            return {}
-        q = get_text('https://www.fotmob.com' + best)
-        d = json.loads(re.search(r'__NEXT_DATA__[^>]*>(.*?)</script>', q, re.S).group(1))
-        ps = d['props']['pageProps']['content'].get('playerStats') or {}
-        out = {}
-        for x in ps.values():
-            st = {}
-            for g in x.get('stats', []) or []:
-                for k, v in (g.get('stats') or {}).items():
-                    if k == 'FotMob rating' or k in st:
-                        continue          # il loro voto NON si usa
-                    o = v.get('stat') or {}
-                    st[k] = (o.get('value'), o.get('total'))
-            st['_gk'] = x.get('isGoalkeeper', False)
-            out[' '.join(norm(x.get('name', '')))] = st
-        return out
+            slug = set(u.split('/')[2].split('-')) - stop
+            sh, sa = len(th & slug), len(ta & slug)
+            if sh and sa:
+                cands.append((sh + sa - len(slug - th - ta) * 0.1, u))
+        cands.sort(reverse=True)
+        for _, best in cands[:4]:
+            q = get_text('https://www.fotmob.com' + best)
+            d = json.loads(re.search(r'__NEXT_DATA__[^>]*>(.*?)</script>', q, re.S).group(1))
+            pp = d['props']['pageProps']
+            when = ((pp.get('general') or {}).get('matchTimeUTCDate') or '')[:10]
+            if date and when and when != date:
+                continue
+            ps = (pp.get('content') or {}).get('playerStats') or {}
+            if not ps:
+                continue
+            out = {}
+            for x in ps.values():
+                st = {}
+                for g in x.get('stats', []) or []:
+                    for k, v in (g.get('stats') or {}).items():
+                        if k == 'FotMob rating' or k in st:
+                            continue          # il loro voto NON si usa
+                        o = v.get('stat') or {}
+                        st[k] = (o.get('value'), o.get('total'))
+                st['_gk'] = x.get('isGoalkeeper', False)
+                out[' '.join(norm(x.get('name', '')))] = st
+            return out
+        return {}
     except Exception as e:
         print('FotMob non disponibile:', e)
         return {}
@@ -191,8 +204,11 @@ def voto(espn_stats, role, team_goals, opp_goals, exp_diff=0.0, fm=None,
     v -= 0.2 * (yel if not red else 0) + 1.5 * red + 1.0 * og
 
     ind = (v - 6.0) * (0.6 + 0.4 * f) * 0.7
+    if ind > 1.0:                      # sopra il 7 si sale piano (scala italiana)
+        ind = 1.0 + (ind - 1.0) * 0.5
     diff = team_goals - opp_goals
     team = (0.3 if diff > 0 else (-0.4 if diff < 0 else 0.0)) + max(-1.5, min(1.0, 0.25 * (diff - exp_diff)))
+    team = min(team, 0.5)              # vincere alza, ma non regala voti a tutti
     team *= {'gk': 1.0, 'def': 1.0, 'mid': 0.9, 'fw': 0.8}[role]
     team -= {'gk': 0.0, 'def': 0.0, 'mid': 0.12, 'fw': 0.05}[role] * max(0, opp_goals - 1)
     if team <= -0.75 and ind > 0:
