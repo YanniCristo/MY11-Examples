@@ -43,24 +43,63 @@ META = 'catalog/db_lineups_v3_meta'
 TARGETS = [(DOC, META, 'db_base.json'), ('catalog/db_lineups_v4', 'catalog/db_lineups_v4_meta', 'db_base_v4.json')]
 
 
+OLD_HOME = {'Galatasaray', 'Fenerbahce', 'Besiktas'}
+
+
+def legacy_v3(section):
+    """Versioni vecchie (db_lineups_v3): non hanno le immagini Europe/Turkey.
+    Galatasaray, Fenerbahce e Besiktas tornano su Other Europe; le altre
+    squadre turche si tolgono."""
+    sec = json.loads(json.dumps(section))
+
+    def fix(p):
+        if not isinstance(p, str) or 'Europe/Turkey/' not in p:
+            return p, True
+        name = p.rsplit('/', 1)[1].rsplit('.', 1)[0]
+        if name in OLD_HOME:
+            return p.replace('Europe/Turkey/', 'Europe/Other Europe/'), True
+        return p, False
+
+    for f in sec.get('folders', []):
+        keep = []
+        for t in f.get('teams', []):
+            ok = True
+            for k in ('logo', 'logoRight', 'jersey'):
+                t[k], good = fix(t.get(k))
+                if not good:
+                    if k == 'logoRight':
+                        t[k] = '-'
+                    else:
+                        ok = False
+            for p in t.get('players', []):
+                for k in ('jersey', 'reserveJersey'):
+                    if k in p:
+                        p[k], good = fix(p[k])
+                        ok = ok and good
+            if ok:
+                keep.append(t)
+        f['teams'] = keep
+    sec['folders'] = [f for f in sec.get('folders', []) if f.get('teams')]
+    return sec
+
+
 def publish_section(s, section, now, prova=False):
     """Mette `section` (weekend o totw) in ogni catalogo di TARGETS e pubblica
     quelli cambiati. Ritorna le versioni pubblicate."""
     done = []
     for doc, meta_doc, base in TARGETS:
+        sec = legacy_v3(section) if doc == DOC else section
         cat = read(s, doc) if s else None
         if not cat:
             cat = json.load(open(os.path.join(HERE, base)))
         sections = cat.get('sections', [])
-        old = next((x for x in sections if x.get('id') == section['id']), None)
-        if json.dumps(section, sort_keys=True) == json.dumps(old, sort_keys=True):
+        old = next((x for x in sections if x.get('id') == sec['id']), None)
+        if json.dumps(sec, sort_keys=True) == json.dumps(old, sort_keys=True):
             continue
-        if old is None and section['id'] == 'totw':
-            cat['sections'] = [section] + sections
-        elif old is None:
-            cat['sections'] = [section] + sections
+        if old is None:
+            cat['sections'] = [sec] + sections
         else:
-            cat['sections'] = [section if x.get('id') == section['id'] else x for x in sections]
+            cat['sections'] = [sec if x.get('id') == sec['id'] else x for x in sections]
         if prova:
             done.append((doc, 'prova'))
             continue
@@ -92,6 +131,7 @@ LEAGUES = {
     'fra.1': ('France', 'Europe/France', 4.0),
     'bra.1': ('Brazil', 'America/Brazil', 3.5),
     'por.1': ('Portugal', 'Europe/Portugal', 3.0),
+    'tur.1': ('Turkey', 'Europe/Turkey', 3.0),
 }
 CUPS = {
     'uefa.champions': ('Europe · Cup 1', None, 7.0),
@@ -102,8 +142,8 @@ CUPS = {
 PLAN = {
     0: [('league', 3)],                                   # lunedì
     4: [('league', 5)],                                   # venerdì
-    5: [('league', 10)],                                  # sabato
-    6: [('league', 10)],                                  # domenica
+    5: [('league', 10), ('tur.1', 1)],                    # sabato (+1 turca)
+    6: [('league', 10), ('tur.1', 1)],                    # domenica (+1 turca)
     1: [('uefa.champions', 6)],                           # martedì
     2: [('uefa.champions', 6)],                           # mercoledì
     3: [('uefa.europa', 3), ('uefa.europa.conf', 2)],     # giovedì
@@ -121,7 +161,7 @@ BIG = {
     'Santos': 6, 'Fiorentina': 6, 'Bologna': 5.5, 'Como': 5.5, 'Sevilla': 6,
     'Villarreal': 5.5, 'Athletic Bilbao': 6, 'Real Sociedad': 5.5, 'Betis': 5.5,
     'Ajax': 6.5, 'PSV': 6, 'Feyenoord': 6, 'Celtic': 6, 'Rangers': 5.5,
-    'Galatasaray': 6, 'Fenerbahce': 6, 'Brighton': 5.5, 'West Ham': 5.5,
+    'Galatasaray': 6, 'Fenerbahce': 6, 'Besiktas': 5.5, 'Trabzonspor': 5, 'Basaksehir': 4.5, 'Brighton': 5.5, 'West Ham': 5.5,
     'Stuttgart': 5.5, 'Frankfurt': 5.5, 'Lille': 5.5, 'Botafogo': 5.5,
     'Fluminense': 5.5, 'Gremio': 5.5, 'Internacional': 5.5, 'Atletico Mineiro': 5.5,
     'Cruzeiro': 5.5, 'Braga': 5,
@@ -131,6 +171,8 @@ ALIASES = {
     'manchester city': 'Man City', 'manchester united': 'Man United',
     'bayern munich': 'Bayern', 'paris saint-germain': 'PSG',
     'internazionale': 'Inter', 'ac milan': 'Milan', 'as roma': 'Roma',
+    'caykur rizespor': 'Rizespor', 'erzurum bb': 'Erzurumspor', 'gaziantep fk': 'Gaziantep',
+    'istanbul basaksehir': 'Basaksehir', 'amed sfk': 'Amedspor', 'corum fk': 'Corum',
     'atletico madrid': 'Atletico Madrid', 'atletico de madrid': 'Atletico Madrid',
     'borussia dortmund': 'Dortmund', 'bayer leverkusen': 'Leverkusen',
     'rb leipzig': 'Leipzig', 'borussia monchengladbach': 'Gladbach',
@@ -706,7 +748,8 @@ def main():
             fresh += got
 
     s = None if a.prova else session()
-    cat = read(s, DOC) if s else None
+    # le formazioni già pubblicate si leggono da v4 (completo: v3 non ha le turche)
+    cat = (read(s, TARGETS[-1][0]) or read(s, DOC)) if s else None
     if not cat:
         cat = json.load(open(os.path.join(HERE, 'db_base.json')))
     sections = cat.get('sections', [])

@@ -1,1462 +1,1537 @@
 [
-{
-"name": "Arsenal",
-"folder": "Europe/England",
-"file": "Arsenal"
-},
-{
-"name": "Aston Villa",
-"folder": "Europe/England",
-"file": "Aston Villa"
-},
-{
-"name": "Bournemouth",
-"folder": "Europe/England",
-"file": "Bournemouth"
-},
-{
-"name": "Brentford",
-"folder": "Europe/England",
-"file": "Brentford"
-},
-{
-"name": "Brighton",
-"folder": "Europe/England",
-"file": "Brighton"
-},
-{
-"name": "Chelsea",
-"folder": "Europe/England",
-"file": "Chelsea"
-},
-{
-"name": "Coventry",
-"folder": "Europe/England",
-"file": "Coventry"
-},
-{
-"name": "Crystal Palace",
-"folder": "Europe/England",
-"file": "Crystal Palace"
-},
-{
-"name": "Everton",
-"folder": "Europe/England",
-"file": "Everton"
-},
-{
-"name": "Fulham",
-"folder": "Europe/England",
-"file": "Fulham"
-},
-{
-"name": "Hull",
-"folder": "Europe/England",
-"file": "Hull"
-},
-{
-"name": "Ipswich",
-"folder": "Europe/England",
-"file": "Ipswich"
-},
-{
-"name": "Leeds",
-"folder": "Europe/England",
-"file": "Leeds"
-},
-{
-"name": "Liverpool",
-"folder": "Europe/England",
-"file": "Liverpool"
-},
-{
-"name": "Man City",
-"folder": "Europe/England",
-"file": "Man City"
-},
-{
-"name": "Man United",
-"folder": "Europe/England",
-"file": "Man United"
-},
-{
-"name": "Newcastle",
-"folder": "Europe/England",
-"file": "Newcastle"
-},
-{
-"name": "Nottingham Forest",
-"folder": "Europe/England",
-"file": "Nottingham Forest"
-},
-{
-"name": "Sunderland",
-"folder": "Europe/England",
-"file": "Sunderland"
-},
-{
-"name": "Tottenham",
-"folder": "Europe/England",
-"file": "Tottenham"
-},
-{
-"name": "Atalanta",
-"folder": "Europe/Italy",
-"file": "Atalanta"
-},
-{
-"name": "Bologna",
-"folder": "Europe/Italy",
-"file": "Bologna"
-},
-{
-"name": "Cagliari",
-"folder": "Europe/Italy",
-"file": "Cagliari"
-},
-{
-"name": "Como",
-"folder": "Europe/Italy",
-"file": "Como"
-},
-{
-"name": "Fiorentina",
-"folder": "Europe/Italy",
-"file": "Fiorentina"
-},
-{
-"name": "Frosinone",
-"folder": "Europe/Italy",
-"file": "Frosinone"
-},
-{
-"name": "Genoa",
-"folder": "Europe/Italy",
-"file": "Genoa"
-},
-{
-"name": "Inter",
-"folder": "Europe/Italy",
-"file": "Inter"
-},
-{
-"name": "Juventus",
-"folder": "Europe/Italy",
-"file": "Juventus"
-},
-{
-"name": "Lazio",
-"folder": "Europe/Italy",
-"file": "Lazio"
-},
-{
-"name": "Lecce",
-"folder": "Europe/Italy",
-"file": "Lecce"
-},
-{
-"name": "Milan",
-"folder": "Europe/Italy",
-"file": "Milan"
-},
-{
-"name": "Monza",
-"folder": "Europe/Italy",
-"file": "Monza"
-},
-{
-"name": "Napoli",
-"folder": "Europe/Italy",
-"file": "Napoli"
-},
-{
-"name": "Parma",
-"folder": "Europe/Italy",
-"file": "Parma"
-},
-{
-"name": "Roma",
-"folder": "Europe/Italy",
-"file": "Roma"
-},
-{
-"name": "Sassuolo",
-"folder": "Europe/Italy",
-"file": "Sassuolo"
-},
-{
-"name": "Torino",
-"folder": "Europe/Italy",
-"file": "Torino"
-},
-{
-"name": "Udinese",
-"folder": "Europe/Italy",
-"file": "Udinese"
-},
-{
-"name": "Venezia",
-"folder": "Europe/Italy",
-"file": "Venezia"
-},
-{
-"name": "Alaves",
-"folder": "Europe/Spain",
-"file": "Alaves"
-},
-{
-"name": "Athletic Bilbao",
-"folder": "Europe/Spain",
-"file": "Athletic Bilbao"
-},
-{
-"name": "Atletico Madrid",
-"folder": "Europe/Spain",
-"file": "Atletico Madrid"
-},
-{
-"name": "Barcelona",
-"folder": "Europe/Spain",
-"file": "Barcelona"
-},
-{
-"name": "Celta Vigo",
-"folder": "Europe/Spain",
-"file": "Celta Vigo"
-},
-{
-"name": "Deportivo La Coruna",
-"folder": "Europe/Spain",
-"file": "Deportivo La Coruna"
-},
-{
-"name": "Elche",
-"folder": "Europe/Spain",
-"file": "Elche"
-},
-{
-"name": "Espanyol",
-"folder": "Europe/Spain",
-"file": "Espanyol"
-},
-{
-"name": "Getafe",
-"folder": "Europe/Spain",
-"file": "Getafe"
-},
-{
-"name": "Levante",
-"folder": "Europe/Spain",
-"file": "Levante"
-},
-{
-"name": "Malaga",
-"folder": "Europe/Spain",
-"file": "Malaga"
-},
-{
-"name": "Osasuna",
-"folder": "Europe/Spain",
-"file": "Osasuna"
-},
-{
-"name": "Racing Santander",
-"folder": "Europe/Spain",
-"file": "Racing Santander"
-},
-{
-"name": "Rayo Vallecano",
-"folder": "Europe/Spain",
-"file": "Rayo Vallecano"
-},
-{
-"name": "Betis",
-"folder": "Europe/Spain",
-"file": "Betis"
-},
-{
-"name": "Real Madrid",
-"folder": "Europe/Spain",
-"file": "Real Madrid"
-},
-{
-"name": "Real Sociedad",
-"folder": "Europe/Spain",
-"file": "Real Sociedad"
-},
-{
-"name": "Sevilla",
-"folder": "Europe/Spain",
-"file": "Sevilla"
-},
-{
-"name": "Valencia",
-"folder": "Europe/Spain",
-"file": "Valencia"
-},
-{
-"name": "Villarreal",
-"folder": "Europe/Spain",
-"file": "Villarreal"
-},
-{
-"name": "Augsburg",
-"folder": "Europe/Germany",
-"file": "Augsburg"
-},
-{
-"name": "Leverkusen",
-"folder": "Europe/Germany",
-"file": "Leverkusen"
-},
-{
-"name": "Bayern",
-"folder": "Europe/Germany",
-"file": "Bayern"
-},
-{
-"name": "Dortmund",
-"folder": "Europe/Germany",
-"file": "Dortmund"
-},
-{
-"name": "Gladbach",
-"folder": "Europe/Germany",
-"file": "Gladbach"
-},
-{
-"name": "Frankfurt",
-"folder": "Europe/Germany",
-"file": "Frankfurt"
-},
-{
-"name": "Elversberg",
-"folder": "Europe/Germany",
-"file": "Elversberg"
-},
-{
-"name": "Freiburg",
-"folder": "Europe/Germany",
-"file": "Freiburg"
-},
-{
-"name": "Hamburg",
-"folder": "Europe/Germany",
-"file": "Hamburg"
-},
-{
-"name": "Hoffenheim",
-"folder": "Europe/Germany",
-"file": "Hoffenheim"
-},
-{
-"name": "Cologne",
-"folder": "Europe/Germany",
-"file": "Cologne"
-},
-{
-"name": "Mainz",
-"folder": "Europe/Germany",
-"file": "Mainz"
-},
-{
-"name": "Paderborn",
-"folder": "Europe/Germany",
-"file": "Paderborn"
-},
-{
-"name": "Leipzig",
-"folder": "Europe/Germany",
-"file": "Leipzig"
-},
-{
-"name": "Schalke",
-"folder": "Europe/Germany",
-"file": "Schalke"
-},
-{
-"name": "Stuttgart",
-"folder": "Europe/Germany",
-"file": "Stuttgart"
-},
-{
-"name": "Union Berlin",
-"folder": "Europe/Germany",
-"file": "Union Berlin"
-},
-{
-"name": "Werder Bremen",
-"folder": "Europe/Germany",
-"file": "Werder Bremen"
-},
-{
-"name": "Angers",
-"folder": "Europe/France",
-"file": "Angers"
-},
-{
-"name": "Auxerre",
-"folder": "Europe/France",
-"file": "Auxerre"
-},
-{
-"name": "Brest",
-"folder": "Europe/France",
-"file": "Brest"
-},
-{
-"name": "Le Havre",
-"folder": "Europe/France",
-"file": "Le Havre"
-},
-{
-"name": "Le Mans",
-"folder": "Europe/France",
-"file": "Le Mans"
-},
-{
-"name": "Lens",
-"folder": "Europe/France",
-"file": "Lens"
-},
-{
-"name": "Lille",
-"folder": "Europe/France",
-"file": "Lille"
-},
-{
-"name": "Lorient",
-"folder": "Europe/France",
-"file": "Lorient"
-},
-{
-"name": "Lyon",
-"folder": "Europe/France",
-"file": "Lyon"
-},
-{
-"name": "Marseille",
-"folder": "Europe/France",
-"file": "Marseille"
-},
-{
-"name": "Monaco",
-"folder": "Europe/France",
-"file": "Monaco"
-},
-{
-"name": "Nice",
-"folder": "Europe/France",
-"file": "Nice"
-},
-{
-"name": "Paris FC",
-"folder": "Europe/France",
-"file": "Paris FC"
-},
-{
-"name": "PSG",
-"folder": "Europe/France",
-"file": "PSG"
-},
-{
-"name": "Rennes",
-"folder": "Europe/France",
-"file": "Rennes"
-},
-{
-"name": "Strasbourg",
-"folder": "Europe/France",
-"file": "Strasbourg"
-},
-{
-"name": "Toulouse",
-"folder": "Europe/France",
-"file": "Toulouse"
-},
-{
-"name": "Troyes",
-"folder": "Europe/France",
-"file": "Troyes"
-},
-{
-"name": "Academico Viseu",
-"folder": "Europe/Portugal",
-"file": "Academico Viseu"
-},
-{
-"name": "Alverca",
-"folder": "Europe/Portugal",
-"file": "Alverca"
-},
-{
-"name": "Arouca",
-"folder": "Europe/Portugal",
-"file": "Arouca"
-},
-{
-"name": "Benfica",
-"folder": "Europe/Portugal",
-"file": "Benfica"
-},
-{
-"name": "Braga",
-"folder": "Europe/Portugal",
-"file": "Braga"
-},
-{
-"name": "Casa Pia",
-"folder": "Europe/Portugal",
-"file": "Casa Pia"
-},
-{
-"name": "Estoril",
-"folder": "Europe/Portugal",
-"file": "Estoril"
-},
-{
-"name": "Estrela",
-"folder": "Europe/Portugal",
-"file": "Estrela"
-},
-{
-"name": "Famalicao",
-"folder": "Europe/Portugal",
-"file": "Famalicao"
-},
-{
-"name": "Gil Vicente",
-"folder": "Europe/Portugal",
-"file": "Gil Vicente"
-},
-{
-"name": "Maritimo",
-"folder": "Europe/Portugal",
-"file": "Maritimo"
-},
-{
-"name": "Moreirense",
-"folder": "Europe/Portugal",
-"file": "Moreirense"
-},
-{
-"name": "Nacional",
-"folder": "Europe/Portugal",
-"file": "Nacional"
-},
-{
-"name": "Porto",
-"folder": "Europe/Portugal",
-"file": "Porto"
-},
-{
-"name": "Rio Ave",
-"folder": "Europe/Portugal",
-"file": "Rio Ave"
-},
-{
-"name": "Santa Clara",
-"folder": "Europe/Portugal",
-"file": "Santa Clara"
-},
-{
-"name": "Sporting",
-"folder": "Europe/Portugal",
-"file": "Sporting"
-},
-{
-"name": "Vitoria Guimaraes",
-"folder": "Europe/Portugal",
-"file": "Vitoria Guimaraes"
-},
-{
-"name": "Ajax",
-"folder": "Europe/Other Europe",
-"file": "Ajax"
-},
-{
-"name": "Anderlecht",
-"folder": "Europe/Other Europe",
-"file": "Anderlecht"
-},
-{
-"name": "Basel",
-"folder": "Europe/Other Europe",
-"file": "Basel"
-},
-{
-"name": "Besiktas",
-"folder": "Europe/Other Europe",
-"file": "Besiktas"
-},
-{
-"name": "Celtic",
-"folder": "Europe/Other Europe",
-"file": "Celtic"
-},
-{
-"name": "Club Brugge",
-"folder": "Europe/Other Europe",
-"file": "Club Brugge"
-},
-{
-"name": "Copenhagen",
-"folder": "Europe/Other Europe",
-"file": "Copenhagen"
-},
-{
-"name": "Dinamo Zagreb",
-"folder": "Europe/Other Europe",
-"file": "Dinamo Zagreb"
-},
-{
-"name": "Dynamo Kyiv",
-"folder": "Europe/Other Europe",
-"file": "Dynamo Kyiv"
-},
-{
-"name": "Fenerbahce",
-"folder": "Europe/Other Europe",
-"file": "Fenerbahce"
-},
-{
-"name": "Feyenoord",
-"folder": "Europe/Other Europe",
-"file": "Feyenoord"
-},
-{
-"name": "Galatasaray",
-"folder": "Europe/Other Europe",
-"file": "Galatasaray"
-},
-{
-"name": "Olympiacos",
-"folder": "Europe/Other Europe",
-"file": "Olympiacos"
-},
-{
-"name": "Panathinaikos",
-"folder": "Europe/Other Europe",
-"file": "Panathinaikos"
-},
-{
-"name": "PAOK",
-"folder": "Europe/Other Europe",
-"file": "PAOK"
-},
-{
-"name": "PSV",
-"folder": "Europe/Other Europe",
-"file": "PSV"
-},
-{
-"name": "Rangers",
-"folder": "Europe/Other Europe",
-"file": "Rangers"
-},
-{
-"name": "Salzburg",
-"folder": "Europe/Other Europe",
-"file": "Salzburg"
-},
-{
-"name": "Shakhtar",
-"folder": "Europe/Other Europe",
-"file": "Shakhtar"
-},
-{
-"name": "Red Star",
-"folder": "Europe/Other Europe",
-"file": "Red Star"
-},
-{
-"name": "Atlanta",
-"folder": "America/USA",
-"file": "Atlanta"
-},
-{
-"name": "Austin",
-"folder": "America/USA",
-"file": "Austin"
-},
-{
-"name": "Montreal",
-"folder": "America/USA",
-"file": "Montreal"
-},
-{
-"name": "Charlotte",
-"folder": "America/USA",
-"file": "Charlotte"
-},
-{
-"name": "Chicago",
-"folder": "America/USA",
-"file": "Chicago"
-},
-{
-"name": "Colorado",
-"folder": "America/USA",
-"file": "Colorado"
-},
-{
-"name": "Columbus",
-"folder": "America/USA",
-"file": "Columbus"
-},
-{
-"name": "DC United",
-"folder": "America/USA",
-"file": "DC United"
-},
-{
-"name": "Cincinnati",
-"folder": "America/USA",
-"file": "Cincinnati"
-},
-{
-"name": "Dallas",
-"folder": "America/USA",
-"file": "Dallas"
-},
-{
-"name": "Houston",
-"folder": "America/USA",
-"file": "Houston"
-},
-{
-"name": "Inter Miami",
-"folder": "America/USA",
-"file": "Inter Miami"
-},
-{
-"name": "LA Galaxy",
-"folder": "America/USA",
-"file": "LA Galaxy"
-},
-{
-"name": "LAFC",
-"folder": "America/USA",
-"file": "LAFC"
-},
-{
-"name": "Minnesota",
-"folder": "America/USA",
-"file": "Minnesota"
-},
-{
-"name": "Nashville",
-"folder": "America/USA",
-"file": "Nashville"
-},
-{
-"name": "New England",
-"folder": "America/USA",
-"file": "New England"
-},
-{
-"name": "NYCFC",
-"folder": "America/USA",
-"file": "NYCFC"
-},
-{
-"name": "NY Red Bulls",
-"folder": "America/USA",
-"file": "NY Red Bulls"
-},
-{
-"name": "Orlando",
-"folder": "America/USA",
-"file": "Orlando"
-},
-{
-"name": "Philadelphia",
-"folder": "America/USA",
-"file": "Philadelphia"
-},
-{
-"name": "Portland",
-"folder": "America/USA",
-"file": "Portland"
-},
-{
-"name": "Salt Lake",
-"folder": "America/USA",
-"file": "Salt Lake"
-},
-{
-"name": "San Diego",
-"folder": "America/USA",
-"file": "San Diego"
-},
-{
-"name": "San Jose",
-"folder": "America/USA",
-"file": "San Jose"
-},
-{
-"name": "Seattle",
-"folder": "America/USA",
-"file": "Seattle"
-},
-{
-"name": "Kansas City",
-"folder": "America/USA",
-"file": "Kansas City"
-},
-{
-"name": "St Louis",
-"folder": "America/USA",
-"file": "St Louis"
-},
-{
-"name": "Toronto",
-"folder": "America/USA",
-"file": "Toronto"
-},
-{
-"name": "Vancouver",
-"folder": "America/USA",
-"file": "Vancouver"
-},
-{
-"name": "Athletico-PR",
-"folder": "America/Brazil",
-"file": "Athletico-PR"
-},
-{
-"name": "Atletico Mineiro",
-"folder": "America/Brazil",
-"file": "Atletico Mineiro"
-},
-{
-"name": "Bahia",
-"folder": "America/Brazil",
-"file": "Bahia"
-},
-{
-"name": "Botafogo",
-"folder": "America/Brazil",
-"file": "Botafogo"
-},
-{
-"name": "Chapecoense",
-"folder": "America/Brazil",
-"file": "Chapecoense"
-},
-{
-"name": "Corinthians",
-"folder": "America/Brazil",
-"file": "Corinthians"
-},
-{
-"name": "Coritiba",
-"folder": "America/Brazil",
-"file": "Coritiba"
-},
-{
-"name": "Cruzeiro",
-"folder": "America/Brazil",
-"file": "Cruzeiro"
-},
-{
-"name": "Flamengo",
-"folder": "America/Brazil",
-"file": "Flamengo"
-},
-{
-"name": "Fluminense",
-"folder": "America/Brazil",
-"file": "Fluminense"
-},
-{
-"name": "Gremio",
-"folder": "America/Brazil",
-"file": "Gremio"
-},
-{
-"name": "Internacional",
-"folder": "America/Brazil",
-"file": "Internacional"
-},
-{
-"name": "Mirassol",
-"folder": "America/Brazil",
-"file": "Mirassol"
-},
-{
-"name": "Palmeiras",
-"folder": "America/Brazil",
-"file": "Palmeiras"
-},
-{
-"name": "Bragantino",
-"folder": "America/Brazil",
-"file": "Bragantino"
-},
-{
-"name": "Remo",
-"folder": "America/Brazil",
-"file": "Remo"
-},
-{
-"name": "Santos",
-"folder": "America/Brazil",
-"file": "Santos"
-},
-{
-"name": "Sao Paulo",
-"folder": "America/Brazil",
-"file": "Sao Paulo"
-},
-{
-"name": "Vasco",
-"folder": "America/Brazil",
-"file": "Vasco"
-},
-{
-"name": "Vitoria",
-"folder": "America/Brazil",
-"file": "Vitoria"
-},
-{
-"name": "Aldosivi",
-"folder": "America/Argentina",
-"file": "Aldosivi"
-},
-{
-"name": "Argentinos Juniors",
-"folder": "America/Argentina",
-"file": "Argentinos Juniors"
-},
-{
-"name": "Atletico Tucuman",
-"folder": "America/Argentina",
-"file": "Atletico Tucuman"
-},
-{
-"name": "Banfield",
-"folder": "America/Argentina",
-"file": "Banfield"
-},
-{
-"name": "Barracas Central",
-"folder": "America/Argentina",
-"file": "Barracas Central"
-},
-{
-"name": "Belgrano",
-"folder": "America/Argentina",
-"file": "Belgrano"
-},
-{
-"name": "Boca",
-"folder": "America/Argentina",
-"file": "Boca"
-},
-{
-"name": "Central Cordoba",
-"folder": "America/Argentina",
-"file": "Central Cordoba"
-},
-{
-"name": "Defensa",
-"folder": "America/Argentina",
-"file": "Defensa"
-},
-{
-"name": "Riestra",
-"folder": "America/Argentina",
-"file": "Riestra"
-},
-{
-"name": "Estudiantes",
-"folder": "America/Argentina",
-"file": "Estudiantes"
-},
-{
-"name": "Estudiantes RC",
-"folder": "America/Argentina",
-"file": "Estudiantes RC"
-},
-{
-"name": "Gimnasia LP",
-"folder": "America/Argentina",
-"file": "Gimnasia LP"
-},
-{
-"name": "Gimnasia Mendoza",
-"folder": "America/Argentina",
-"file": "Gimnasia Mendoza"
-},
-{
-"name": "Huracan",
-"folder": "America/Argentina",
-"file": "Huracan"
-},
-{
-"name": "Independiente",
-"folder": "America/Argentina",
-"file": "Independiente"
-},
-{
-"name": "Ind Rivadavia",
-"folder": "America/Argentina",
-"file": "Ind Rivadavia"
-},
-{
-"name": "Instituto",
-"folder": "America/Argentina",
-"file": "Instituto"
-},
-{
-"name": "Lanus",
-"folder": "America/Argentina",
-"file": "Lanus"
-},
-{
-"name": "Newells",
-"folder": "America/Argentina",
-"file": "Newells"
-},
-{
-"name": "Platense",
-"folder": "America/Argentina",
-"file": "Platense"
-},
-{
-"name": "Racing",
-"folder": "America/Argentina",
-"file": "Racing"
-},
-{
-"name": "River",
-"folder": "America/Argentina",
-"file": "River"
-},
-{
-"name": "Rosario Central",
-"folder": "America/Argentina",
-"file": "Rosario Central"
-},
-{
-"name": "San Lorenzo",
-"folder": "America/Argentina",
-"file": "San Lorenzo"
-},
-{
-"name": "Sarmiento",
-"folder": "America/Argentina",
-"file": "Sarmiento"
-},
-{
-"name": "Talleres",
-"folder": "America/Argentina",
-"file": "Talleres"
-},
-{
-"name": "Tigre",
-"folder": "America/Argentina",
-"file": "Tigre"
-},
-{
-"name": "Union",
-"folder": "America/Argentina",
-"file": "Union"
-},
-{
-"name": "Velez",
-"folder": "America/Argentina",
-"file": "Velez"
-},
-{
-"name": "America",
-"folder": "America/Mexico",
-"file": "America"
-},
-{
-"name": "Atlante",
-"folder": "America/Mexico",
-"file": "Atlante"
-},
-{
-"name": "Atlas",
-"folder": "America/Mexico",
-"file": "Atlas"
-},
-{
-"name": "San Luis",
-"folder": "America/Mexico",
-"file": "San Luis"
-},
-{
-"name": "Cruz Azul",
-"folder": "America/Mexico",
-"file": "Cruz Azul"
-},
-{
-"name": "Chivas",
-"folder": "America/Mexico",
-"file": "Chivas"
-},
-{
-"name": "Juarez",
-"folder": "America/Mexico",
-"file": "Juarez"
-},
-{
-"name": "Leon",
-"folder": "America/Mexico",
-"file": "Leon"
-},
-{
-"name": "Monterrey",
-"folder": "America/Mexico",
-"file": "Monterrey"
-},
-{
-"name": "Necaxa",
-"folder": "America/Mexico",
-"file": "Necaxa"
-},
-{
-"name": "Pachuca",
-"folder": "America/Mexico",
-"file": "Pachuca"
-},
-{
-"name": "Puebla",
-"folder": "America/Mexico",
-"file": "Puebla"
-},
-{
-"name": "Pumas",
-"folder": "America/Mexico",
-"file": "Pumas"
-},
-{
-"name": "Queretaro",
-"folder": "America/Mexico",
-"file": "Queretaro"
-},
-{
-"name": "Santos Laguna",
-"folder": "America/Mexico",
-"file": "Santos Laguna"
-},
-{
-"name": "Tigres",
-"folder": "America/Mexico",
-"file": "Tigres"
-},
-{
-"name": "Tijuana",
-"folder": "America/Mexico",
-"file": "Tijuana"
-},
-{
-"name": "Toluca",
-"folder": "America/Mexico",
-"file": "Toluca"
-},
-{
-"name": "Aguilas Doradas",
-"folder": "America/Colombia",
-"file": "Aguilas Doradas"
-},
-{
-"name": "Alianza",
-"folder": "America/Colombia",
-"file": "Alianza"
-},
-{
-"name": "America de Cali",
-"folder": "America/Colombia",
-"file": "America de Cali"
-},
-{
-"name": "Bucaramanga",
-"folder": "America/Colombia",
-"file": "Bucaramanga"
-},
-{
-"name": "Junior",
-"folder": "America/Colombia",
-"file": "Junior"
-},
-{
-"name": "Nacional",
-"folder": "America/Colombia",
-"file": "Nacional"
-},
-{
-"name": "Boyaca Chico",
-"folder": "America/Colombia",
-"file": "Boyaca Chico"
-},
-{
-"name": "Cucuta",
-"folder": "America/Colombia",
-"file": "Cucuta"
-},
-{
-"name": "Tolima",
-"folder": "America/Colombia",
-"file": "Tolima"
-},
-{
-"name": "Deportivo Cali",
-"folder": "America/Colombia",
-"file": "Deportivo Cali"
-},
-{
-"name": "Pasto",
-"folder": "America/Colombia",
-"file": "Pasto"
-},
-{
-"name": "Pereira",
-"folder": "America/Colombia",
-"file": "Pereira"
-},
-{
-"name": "Fortaleza",
-"folder": "America/Colombia",
-"file": "Fortaleza"
-},
-{
-"name": "Medellin",
-"folder": "America/Colombia",
-"file": "Medellin"
-},
-{
-"name": "Internacional Bogota",
-"folder": "America/Colombia",
-"file": "Internacional Bogota"
-},
-{
-"name": "Jaguares",
-"folder": "America/Colombia",
-"file": "Jaguares"
-},
-{
-"name": "Llaneros",
-"folder": "America/Colombia",
-"file": "Llaneros"
-},
-{
-"name": "Millonarios",
-"folder": "America/Colombia",
-"file": "Millonarios"
-},
-{
-"name": "Once Caldas",
-"folder": "America/Colombia",
-"file": "Once Caldas"
-},
-{
-"name": "Santa Fe",
-"folder": "America/Colombia",
-"file": "Santa Fe"
-},
-{
-"name": "Alajuelense",
-"folder": "America/Other America",
-"file": "Alajuelense"
-},
-{
-"name": "Alianza Lima",
-"folder": "America/Other America",
-"file": "Alianza Lima"
-},
-{
-"name": "Barcelona SC",
-"folder": "America/Other America",
-"file": "Barcelona SC"
-},
-{
-"name": "Bolivar",
-"folder": "America/Other America",
-"file": "Bolivar"
-},
-{
-"name": "Cerro Porteno",
-"folder": "America/Other America",
-"file": "Cerro Porteno"
-},
-{
-"name": "Colo-Colo",
-"folder": "America/Other America",
-"file": "Colo-Colo"
-},
-{
-"name": "Emelec",
-"folder": "America/Other America",
-"file": "Emelec"
-},
-{
-"name": "Herediano",
-"folder": "America/Other America",
-"file": "Herediano"
-},
-{
-"name": "Ind del Valle",
-"folder": "America/Other America",
-"file": "Ind del Valle"
-},
-{
-"name": "LDU Quito",
-"folder": "America/Other America",
-"file": "LDU Quito"
-},
-{
-"name": "Libertad",
-"folder": "America/Other America",
-"file": "Libertad"
-},
-{
-"name": "Nacional",
-"folder": "America/Other America",
-"file": "Nacional"
-},
-{
-"name": "Olimpia",
-"folder": "America/Other America",
-"file": "Olimpia"
-},
-{
-"name": "Penarol",
-"folder": "America/Other America",
-"file": "Penarol"
-},
-{
-"name": "Saprissa",
-"folder": "America/Other America",
-"file": "Saprissa"
-},
-{
-"name": "Sporting Cristal",
-"folder": "America/Other America",
-"file": "Sporting Cristal"
-},
-{
-"name": "The Strongest",
-"folder": "America/Other America",
-"file": "The Strongest"
-},
-{
-"name": "Univ Catolica",
-"folder": "America/Other America",
-"file": "Univ Catolica"
-},
-{
-"name": "U de Chile",
-"folder": "America/Other America",
-"file": "U de Chile"
-},
-{
-"name": "Universitario",
-"folder": "America/Other America",
-"file": "Universitario"
-},
-{
-"name": "Al Ahli",
-"folder": "World",
-"file": "Al Ahli"
-},
-{
-"name": "Al Ahly",
-"folder": "World",
-"file": "Al Ahly"
-},
-{
-"name": "Al Hilal",
-"folder": "World",
-"file": "Al Hilal"
-},
-{
-"name": "Al Ittihad",
-"folder": "World",
-"file": "Al Ittihad"
-},
-{
-"name": "Al Nassr",
-"folder": "World",
-"file": "Al Nassr"
-},
-{
-"name": "Al Sadd",
-"folder": "World",
-"file": "Al Sadd"
-},
-{
-"name": "Esperance",
-"folder": "World",
-"file": "Esperance"
-},
-{
-"name": "Jeonbuk",
-"folder": "World",
-"file": "Jeonbuk"
-},
-{
-"name": "Kaizer Chiefs",
-"folder": "World",
-"file": "Kaizer Chiefs"
-},
-{
-"name": "Kashima Antlers",
-"folder": "World",
-"file": "Kashima Antlers"
-},
-{
-"name": "Sundowns",
-"folder": "World",
-"file": "Sundowns"
-},
-{
-"name": "Melbourne Victory",
-"folder": "World",
-"file": "Melbourne Victory"
-},
-{
-"name": "Orlando Pirates",
-"folder": "World",
-"file": "Orlando Pirates"
-},
-{
-"name": "Raja",
-"folder": "World",
-"file": "Raja"
-},
-{
-"name": "Shanghai Port",
-"folder": "World",
-"file": "Shanghai Port"
-},
-{
-"name": "Ulsan",
-"folder": "World",
-"file": "Ulsan"
-},
-{
-"name": "Urawa Reds",
-"folder": "World",
-"file": "Urawa Reds"
-},
-{
-"name": "Vissel Kobe",
-"folder": "World",
-"file": "Vissel Kobe"
-},
-{
-"name": "Wydad",
-"folder": "World",
-"file": "Wydad"
-},
-{
-"name": "Zamalek",
-"folder": "World",
-"file": "Zamalek"
-}
+ {
+  "name": "Arsenal",
+  "folder": "Europe/England",
+  "file": "Arsenal"
+ },
+ {
+  "name": "Aston Villa",
+  "folder": "Europe/England",
+  "file": "Aston Villa"
+ },
+ {
+  "name": "Bournemouth",
+  "folder": "Europe/England",
+  "file": "Bournemouth"
+ },
+ {
+  "name": "Brentford",
+  "folder": "Europe/England",
+  "file": "Brentford"
+ },
+ {
+  "name": "Brighton",
+  "folder": "Europe/England",
+  "file": "Brighton"
+ },
+ {
+  "name": "Chelsea",
+  "folder": "Europe/England",
+  "file": "Chelsea"
+ },
+ {
+  "name": "Coventry",
+  "folder": "Europe/England",
+  "file": "Coventry"
+ },
+ {
+  "name": "Crystal Palace",
+  "folder": "Europe/England",
+  "file": "Crystal Palace"
+ },
+ {
+  "name": "Everton",
+  "folder": "Europe/England",
+  "file": "Everton"
+ },
+ {
+  "name": "Fulham",
+  "folder": "Europe/England",
+  "file": "Fulham"
+ },
+ {
+  "name": "Hull",
+  "folder": "Europe/England",
+  "file": "Hull"
+ },
+ {
+  "name": "Ipswich",
+  "folder": "Europe/England",
+  "file": "Ipswich"
+ },
+ {
+  "name": "Leeds",
+  "folder": "Europe/England",
+  "file": "Leeds"
+ },
+ {
+  "name": "Liverpool",
+  "folder": "Europe/England",
+  "file": "Liverpool"
+ },
+ {
+  "name": "Man City",
+  "folder": "Europe/England",
+  "file": "Man City"
+ },
+ {
+  "name": "Man United",
+  "folder": "Europe/England",
+  "file": "Man United"
+ },
+ {
+  "name": "Newcastle",
+  "folder": "Europe/England",
+  "file": "Newcastle"
+ },
+ {
+  "name": "Nottingham Forest",
+  "folder": "Europe/England",
+  "file": "Nottingham Forest"
+ },
+ {
+  "name": "Sunderland",
+  "folder": "Europe/England",
+  "file": "Sunderland"
+ },
+ {
+  "name": "Tottenham",
+  "folder": "Europe/England",
+  "file": "Tottenham"
+ },
+ {
+  "name": "Atalanta",
+  "folder": "Europe/Italy",
+  "file": "Atalanta"
+ },
+ {
+  "name": "Bologna",
+  "folder": "Europe/Italy",
+  "file": "Bologna"
+ },
+ {
+  "name": "Cagliari",
+  "folder": "Europe/Italy",
+  "file": "Cagliari"
+ },
+ {
+  "name": "Como",
+  "folder": "Europe/Italy",
+  "file": "Como"
+ },
+ {
+  "name": "Fiorentina",
+  "folder": "Europe/Italy",
+  "file": "Fiorentina"
+ },
+ {
+  "name": "Frosinone",
+  "folder": "Europe/Italy",
+  "file": "Frosinone"
+ },
+ {
+  "name": "Genoa",
+  "folder": "Europe/Italy",
+  "file": "Genoa"
+ },
+ {
+  "name": "Inter",
+  "folder": "Europe/Italy",
+  "file": "Inter"
+ },
+ {
+  "name": "Juventus",
+  "folder": "Europe/Italy",
+  "file": "Juventus"
+ },
+ {
+  "name": "Lazio",
+  "folder": "Europe/Italy",
+  "file": "Lazio"
+ },
+ {
+  "name": "Lecce",
+  "folder": "Europe/Italy",
+  "file": "Lecce"
+ },
+ {
+  "name": "Milan",
+  "folder": "Europe/Italy",
+  "file": "Milan"
+ },
+ {
+  "name": "Monza",
+  "folder": "Europe/Italy",
+  "file": "Monza"
+ },
+ {
+  "name": "Napoli",
+  "folder": "Europe/Italy",
+  "file": "Napoli"
+ },
+ {
+  "name": "Parma",
+  "folder": "Europe/Italy",
+  "file": "Parma"
+ },
+ {
+  "name": "Roma",
+  "folder": "Europe/Italy",
+  "file": "Roma"
+ },
+ {
+  "name": "Sassuolo",
+  "folder": "Europe/Italy",
+  "file": "Sassuolo"
+ },
+ {
+  "name": "Torino",
+  "folder": "Europe/Italy",
+  "file": "Torino"
+ },
+ {
+  "name": "Udinese",
+  "folder": "Europe/Italy",
+  "file": "Udinese"
+ },
+ {
+  "name": "Venezia",
+  "folder": "Europe/Italy",
+  "file": "Venezia"
+ },
+ {
+  "name": "Alaves",
+  "folder": "Europe/Spain",
+  "file": "Alaves"
+ },
+ {
+  "name": "Athletic Bilbao",
+  "folder": "Europe/Spain",
+  "file": "Athletic Bilbao"
+ },
+ {
+  "name": "Atletico Madrid",
+  "folder": "Europe/Spain",
+  "file": "Atletico Madrid"
+ },
+ {
+  "name": "Barcelona",
+  "folder": "Europe/Spain",
+  "file": "Barcelona"
+ },
+ {
+  "name": "Celta Vigo",
+  "folder": "Europe/Spain",
+  "file": "Celta Vigo"
+ },
+ {
+  "name": "Deportivo La Coruna",
+  "folder": "Europe/Spain",
+  "file": "Deportivo La Coruna"
+ },
+ {
+  "name": "Elche",
+  "folder": "Europe/Spain",
+  "file": "Elche"
+ },
+ {
+  "name": "Espanyol",
+  "folder": "Europe/Spain",
+  "file": "Espanyol"
+ },
+ {
+  "name": "Getafe",
+  "folder": "Europe/Spain",
+  "file": "Getafe"
+ },
+ {
+  "name": "Levante",
+  "folder": "Europe/Spain",
+  "file": "Levante"
+ },
+ {
+  "name": "Malaga",
+  "folder": "Europe/Spain",
+  "file": "Malaga"
+ },
+ {
+  "name": "Osasuna",
+  "folder": "Europe/Spain",
+  "file": "Osasuna"
+ },
+ {
+  "name": "Racing Santander",
+  "folder": "Europe/Spain",
+  "file": "Racing Santander"
+ },
+ {
+  "name": "Rayo Vallecano",
+  "folder": "Europe/Spain",
+  "file": "Rayo Vallecano"
+ },
+ {
+  "name": "Betis",
+  "folder": "Europe/Spain",
+  "file": "Betis"
+ },
+ {
+  "name": "Real Madrid",
+  "folder": "Europe/Spain",
+  "file": "Real Madrid"
+ },
+ {
+  "name": "Real Sociedad",
+  "folder": "Europe/Spain",
+  "file": "Real Sociedad"
+ },
+ {
+  "name": "Sevilla",
+  "folder": "Europe/Spain",
+  "file": "Sevilla"
+ },
+ {
+  "name": "Valencia",
+  "folder": "Europe/Spain",
+  "file": "Valencia"
+ },
+ {
+  "name": "Villarreal",
+  "folder": "Europe/Spain",
+  "file": "Villarreal"
+ },
+ {
+  "name": "Augsburg",
+  "folder": "Europe/Germany",
+  "file": "Augsburg"
+ },
+ {
+  "name": "Leverkusen",
+  "folder": "Europe/Germany",
+  "file": "Leverkusen"
+ },
+ {
+  "name": "Bayern",
+  "folder": "Europe/Germany",
+  "file": "Bayern"
+ },
+ {
+  "name": "Dortmund",
+  "folder": "Europe/Germany",
+  "file": "Dortmund"
+ },
+ {
+  "name": "Gladbach",
+  "folder": "Europe/Germany",
+  "file": "Gladbach"
+ },
+ {
+  "name": "Frankfurt",
+  "folder": "Europe/Germany",
+  "file": "Frankfurt"
+ },
+ {
+  "name": "Elversberg",
+  "folder": "Europe/Germany",
+  "file": "Elversberg"
+ },
+ {
+  "name": "Freiburg",
+  "folder": "Europe/Germany",
+  "file": "Freiburg"
+ },
+ {
+  "name": "Hamburg",
+  "folder": "Europe/Germany",
+  "file": "Hamburg"
+ },
+ {
+  "name": "Hoffenheim",
+  "folder": "Europe/Germany",
+  "file": "Hoffenheim"
+ },
+ {
+  "name": "Cologne",
+  "folder": "Europe/Germany",
+  "file": "Cologne"
+ },
+ {
+  "name": "Mainz",
+  "folder": "Europe/Germany",
+  "file": "Mainz"
+ },
+ {
+  "name": "Paderborn",
+  "folder": "Europe/Germany",
+  "file": "Paderborn"
+ },
+ {
+  "name": "Leipzig",
+  "folder": "Europe/Germany",
+  "file": "Leipzig"
+ },
+ {
+  "name": "Schalke",
+  "folder": "Europe/Germany",
+  "file": "Schalke"
+ },
+ {
+  "name": "Stuttgart",
+  "folder": "Europe/Germany",
+  "file": "Stuttgart"
+ },
+ {
+  "name": "Union Berlin",
+  "folder": "Europe/Germany",
+  "file": "Union Berlin"
+ },
+ {
+  "name": "Werder Bremen",
+  "folder": "Europe/Germany",
+  "file": "Werder Bremen"
+ },
+ {
+  "name": "Angers",
+  "folder": "Europe/France",
+  "file": "Angers"
+ },
+ {
+  "name": "Auxerre",
+  "folder": "Europe/France",
+  "file": "Auxerre"
+ },
+ {
+  "name": "Brest",
+  "folder": "Europe/France",
+  "file": "Brest"
+ },
+ {
+  "name": "Le Havre",
+  "folder": "Europe/France",
+  "file": "Le Havre"
+ },
+ {
+  "name": "Le Mans",
+  "folder": "Europe/France",
+  "file": "Le Mans"
+ },
+ {
+  "name": "Lens",
+  "folder": "Europe/France",
+  "file": "Lens"
+ },
+ {
+  "name": "Lille",
+  "folder": "Europe/France",
+  "file": "Lille"
+ },
+ {
+  "name": "Lorient",
+  "folder": "Europe/France",
+  "file": "Lorient"
+ },
+ {
+  "name": "Lyon",
+  "folder": "Europe/France",
+  "file": "Lyon"
+ },
+ {
+  "name": "Marseille",
+  "folder": "Europe/France",
+  "file": "Marseille"
+ },
+ {
+  "name": "Monaco",
+  "folder": "Europe/France",
+  "file": "Monaco"
+ },
+ {
+  "name": "Nice",
+  "folder": "Europe/France",
+  "file": "Nice"
+ },
+ {
+  "name": "Paris FC",
+  "folder": "Europe/France",
+  "file": "Paris FC"
+ },
+ {
+  "name": "PSG",
+  "folder": "Europe/France",
+  "file": "PSG"
+ },
+ {
+  "name": "Rennes",
+  "folder": "Europe/France",
+  "file": "Rennes"
+ },
+ {
+  "name": "Strasbourg",
+  "folder": "Europe/France",
+  "file": "Strasbourg"
+ },
+ {
+  "name": "Toulouse",
+  "folder": "Europe/France",
+  "file": "Toulouse"
+ },
+ {
+  "name": "Troyes",
+  "folder": "Europe/France",
+  "file": "Troyes"
+ },
+ {
+  "name": "Academico Viseu",
+  "folder": "Europe/Portugal",
+  "file": "Academico Viseu"
+ },
+ {
+  "name": "Alverca",
+  "folder": "Europe/Portugal",
+  "file": "Alverca"
+ },
+ {
+  "name": "Arouca",
+  "folder": "Europe/Portugal",
+  "file": "Arouca"
+ },
+ {
+  "name": "Benfica",
+  "folder": "Europe/Portugal",
+  "file": "Benfica"
+ },
+ {
+  "name": "Braga",
+  "folder": "Europe/Portugal",
+  "file": "Braga"
+ },
+ {
+  "name": "Casa Pia",
+  "folder": "Europe/Portugal",
+  "file": "Casa Pia"
+ },
+ {
+  "name": "Estoril",
+  "folder": "Europe/Portugal",
+  "file": "Estoril"
+ },
+ {
+  "name": "Estrela",
+  "folder": "Europe/Portugal",
+  "file": "Estrela"
+ },
+ {
+  "name": "Famalicao",
+  "folder": "Europe/Portugal",
+  "file": "Famalicao"
+ },
+ {
+  "name": "Gil Vicente",
+  "folder": "Europe/Portugal",
+  "file": "Gil Vicente"
+ },
+ {
+  "name": "Maritimo",
+  "folder": "Europe/Portugal",
+  "file": "Maritimo"
+ },
+ {
+  "name": "Moreirense",
+  "folder": "Europe/Portugal",
+  "file": "Moreirense"
+ },
+ {
+  "name": "Nacional",
+  "folder": "Europe/Portugal",
+  "file": "Nacional"
+ },
+ {
+  "name": "Porto",
+  "folder": "Europe/Portugal",
+  "file": "Porto"
+ },
+ {
+  "name": "Rio Ave",
+  "folder": "Europe/Portugal",
+  "file": "Rio Ave"
+ },
+ {
+  "name": "Santa Clara",
+  "folder": "Europe/Portugal",
+  "file": "Santa Clara"
+ },
+ {
+  "name": "Sporting",
+  "folder": "Europe/Portugal",
+  "file": "Sporting"
+ },
+ {
+  "name": "Vitoria Guimaraes",
+  "folder": "Europe/Portugal",
+  "file": "Vitoria Guimaraes"
+ },
+ {
+  "name": "Ajax",
+  "folder": "Europe/Other Europe",
+  "file": "Ajax"
+ },
+ {
+  "name": "Anderlecht",
+  "folder": "Europe/Other Europe",
+  "file": "Anderlecht"
+ },
+ {
+  "name": "Basel",
+  "folder": "Europe/Other Europe",
+  "file": "Basel"
+ },
+ {
+  "name": "Celtic",
+  "folder": "Europe/Other Europe",
+  "file": "Celtic"
+ },
+ {
+  "name": "Club Brugge",
+  "folder": "Europe/Other Europe",
+  "file": "Club Brugge"
+ },
+ {
+  "name": "Copenhagen",
+  "folder": "Europe/Other Europe",
+  "file": "Copenhagen"
+ },
+ {
+  "name": "Dinamo Zagreb",
+  "folder": "Europe/Other Europe",
+  "file": "Dinamo Zagreb"
+ },
+ {
+  "name": "Dynamo Kyiv",
+  "folder": "Europe/Other Europe",
+  "file": "Dynamo Kyiv"
+ },
+ {
+  "name": "Feyenoord",
+  "folder": "Europe/Other Europe",
+  "file": "Feyenoord"
+ },
+ {
+  "name": "Olympiacos",
+  "folder": "Europe/Other Europe",
+  "file": "Olympiacos"
+ },
+ {
+  "name": "Panathinaikos",
+  "folder": "Europe/Other Europe",
+  "file": "Panathinaikos"
+ },
+ {
+  "name": "PAOK",
+  "folder": "Europe/Other Europe",
+  "file": "PAOK"
+ },
+ {
+  "name": "PSV",
+  "folder": "Europe/Other Europe",
+  "file": "PSV"
+ },
+ {
+  "name": "Rangers",
+  "folder": "Europe/Other Europe",
+  "file": "Rangers"
+ },
+ {
+  "name": "Salzburg",
+  "folder": "Europe/Other Europe",
+  "file": "Salzburg"
+ },
+ {
+  "name": "Shakhtar",
+  "folder": "Europe/Other Europe",
+  "file": "Shakhtar"
+ },
+ {
+  "name": "Red Star",
+  "folder": "Europe/Other Europe",
+  "file": "Red Star"
+ },
+ {
+  "name": "Atlanta",
+  "folder": "America/USA",
+  "file": "Atlanta"
+ },
+ {
+  "name": "Austin",
+  "folder": "America/USA",
+  "file": "Austin"
+ },
+ {
+  "name": "Montreal",
+  "folder": "America/USA",
+  "file": "Montreal"
+ },
+ {
+  "name": "Charlotte",
+  "folder": "America/USA",
+  "file": "Charlotte"
+ },
+ {
+  "name": "Chicago",
+  "folder": "America/USA",
+  "file": "Chicago"
+ },
+ {
+  "name": "Colorado",
+  "folder": "America/USA",
+  "file": "Colorado"
+ },
+ {
+  "name": "Columbus",
+  "folder": "America/USA",
+  "file": "Columbus"
+ },
+ {
+  "name": "DC United",
+  "folder": "America/USA",
+  "file": "DC United"
+ },
+ {
+  "name": "Cincinnati",
+  "folder": "America/USA",
+  "file": "Cincinnati"
+ },
+ {
+  "name": "Dallas",
+  "folder": "America/USA",
+  "file": "Dallas"
+ },
+ {
+  "name": "Houston",
+  "folder": "America/USA",
+  "file": "Houston"
+ },
+ {
+  "name": "Inter Miami",
+  "folder": "America/USA",
+  "file": "Inter Miami"
+ },
+ {
+  "name": "LA Galaxy",
+  "folder": "America/USA",
+  "file": "LA Galaxy"
+ },
+ {
+  "name": "LAFC",
+  "folder": "America/USA",
+  "file": "LAFC"
+ },
+ {
+  "name": "Minnesota",
+  "folder": "America/USA",
+  "file": "Minnesota"
+ },
+ {
+  "name": "Nashville",
+  "folder": "America/USA",
+  "file": "Nashville"
+ },
+ {
+  "name": "New England",
+  "folder": "America/USA",
+  "file": "New England"
+ },
+ {
+  "name": "NYCFC",
+  "folder": "America/USA",
+  "file": "NYCFC"
+ },
+ {
+  "name": "NY Red Bulls",
+  "folder": "America/USA",
+  "file": "NY Red Bulls"
+ },
+ {
+  "name": "Orlando",
+  "folder": "America/USA",
+  "file": "Orlando"
+ },
+ {
+  "name": "Philadelphia",
+  "folder": "America/USA",
+  "file": "Philadelphia"
+ },
+ {
+  "name": "Portland",
+  "folder": "America/USA",
+  "file": "Portland"
+ },
+ {
+  "name": "Salt Lake",
+  "folder": "America/USA",
+  "file": "Salt Lake"
+ },
+ {
+  "name": "San Diego",
+  "folder": "America/USA",
+  "file": "San Diego"
+ },
+ {
+  "name": "San Jose",
+  "folder": "America/USA",
+  "file": "San Jose"
+ },
+ {
+  "name": "Seattle",
+  "folder": "America/USA",
+  "file": "Seattle"
+ },
+ {
+  "name": "Kansas City",
+  "folder": "America/USA",
+  "file": "Kansas City"
+ },
+ {
+  "name": "St Louis",
+  "folder": "America/USA",
+  "file": "St Louis"
+ },
+ {
+  "name": "Toronto",
+  "folder": "America/USA",
+  "file": "Toronto"
+ },
+ {
+  "name": "Vancouver",
+  "folder": "America/USA",
+  "file": "Vancouver"
+ },
+ {
+  "name": "Athletico-PR",
+  "folder": "America/Brazil",
+  "file": "Athletico-PR"
+ },
+ {
+  "name": "Atletico Mineiro",
+  "folder": "America/Brazil",
+  "file": "Atletico Mineiro"
+ },
+ {
+  "name": "Bahia",
+  "folder": "America/Brazil",
+  "file": "Bahia"
+ },
+ {
+  "name": "Botafogo",
+  "folder": "America/Brazil",
+  "file": "Botafogo"
+ },
+ {
+  "name": "Chapecoense",
+  "folder": "America/Brazil",
+  "file": "Chapecoense"
+ },
+ {
+  "name": "Corinthians",
+  "folder": "America/Brazil",
+  "file": "Corinthians"
+ },
+ {
+  "name": "Coritiba",
+  "folder": "America/Brazil",
+  "file": "Coritiba"
+ },
+ {
+  "name": "Cruzeiro",
+  "folder": "America/Brazil",
+  "file": "Cruzeiro"
+ },
+ {
+  "name": "Flamengo",
+  "folder": "America/Brazil",
+  "file": "Flamengo"
+ },
+ {
+  "name": "Fluminense",
+  "folder": "America/Brazil",
+  "file": "Fluminense"
+ },
+ {
+  "name": "Gremio",
+  "folder": "America/Brazil",
+  "file": "Gremio"
+ },
+ {
+  "name": "Internacional",
+  "folder": "America/Brazil",
+  "file": "Internacional"
+ },
+ {
+  "name": "Mirassol",
+  "folder": "America/Brazil",
+  "file": "Mirassol"
+ },
+ {
+  "name": "Palmeiras",
+  "folder": "America/Brazil",
+  "file": "Palmeiras"
+ },
+ {
+  "name": "Bragantino",
+  "folder": "America/Brazil",
+  "file": "Bragantino"
+ },
+ {
+  "name": "Remo",
+  "folder": "America/Brazil",
+  "file": "Remo"
+ },
+ {
+  "name": "Santos",
+  "folder": "America/Brazil",
+  "file": "Santos"
+ },
+ {
+  "name": "Sao Paulo",
+  "folder": "America/Brazil",
+  "file": "Sao Paulo"
+ },
+ {
+  "name": "Vasco",
+  "folder": "America/Brazil",
+  "file": "Vasco"
+ },
+ {
+  "name": "Vitoria",
+  "folder": "America/Brazil",
+  "file": "Vitoria"
+ },
+ {
+  "name": "Aldosivi",
+  "folder": "America/Argentina",
+  "file": "Aldosivi"
+ },
+ {
+  "name": "Argentinos Juniors",
+  "folder": "America/Argentina",
+  "file": "Argentinos Juniors"
+ },
+ {
+  "name": "Atletico Tucuman",
+  "folder": "America/Argentina",
+  "file": "Atletico Tucuman"
+ },
+ {
+  "name": "Banfield",
+  "folder": "America/Argentina",
+  "file": "Banfield"
+ },
+ {
+  "name": "Barracas Central",
+  "folder": "America/Argentina",
+  "file": "Barracas Central"
+ },
+ {
+  "name": "Belgrano",
+  "folder": "America/Argentina",
+  "file": "Belgrano"
+ },
+ {
+  "name": "Boca",
+  "folder": "America/Argentina",
+  "file": "Boca"
+ },
+ {
+  "name": "Central Cordoba",
+  "folder": "America/Argentina",
+  "file": "Central Cordoba"
+ },
+ {
+  "name": "Defensa",
+  "folder": "America/Argentina",
+  "file": "Defensa"
+ },
+ {
+  "name": "Riestra",
+  "folder": "America/Argentina",
+  "file": "Riestra"
+ },
+ {
+  "name": "Estudiantes",
+  "folder": "America/Argentina",
+  "file": "Estudiantes"
+ },
+ {
+  "name": "Estudiantes RC",
+  "folder": "America/Argentina",
+  "file": "Estudiantes RC"
+ },
+ {
+  "name": "Gimnasia LP",
+  "folder": "America/Argentina",
+  "file": "Gimnasia LP"
+ },
+ {
+  "name": "Gimnasia Mendoza",
+  "folder": "America/Argentina",
+  "file": "Gimnasia Mendoza"
+ },
+ {
+  "name": "Huracan",
+  "folder": "America/Argentina",
+  "file": "Huracan"
+ },
+ {
+  "name": "Independiente",
+  "folder": "America/Argentina",
+  "file": "Independiente"
+ },
+ {
+  "name": "Ind Rivadavia",
+  "folder": "America/Argentina",
+  "file": "Ind Rivadavia"
+ },
+ {
+  "name": "Instituto",
+  "folder": "America/Argentina",
+  "file": "Instituto"
+ },
+ {
+  "name": "Lanus",
+  "folder": "America/Argentina",
+  "file": "Lanus"
+ },
+ {
+  "name": "Newells",
+  "folder": "America/Argentina",
+  "file": "Newells"
+ },
+ {
+  "name": "Platense",
+  "folder": "America/Argentina",
+  "file": "Platense"
+ },
+ {
+  "name": "Racing",
+  "folder": "America/Argentina",
+  "file": "Racing"
+ },
+ {
+  "name": "River",
+  "folder": "America/Argentina",
+  "file": "River"
+ },
+ {
+  "name": "Rosario Central",
+  "folder": "America/Argentina",
+  "file": "Rosario Central"
+ },
+ {
+  "name": "San Lorenzo",
+  "folder": "America/Argentina",
+  "file": "San Lorenzo"
+ },
+ {
+  "name": "Sarmiento",
+  "folder": "America/Argentina",
+  "file": "Sarmiento"
+ },
+ {
+  "name": "Talleres",
+  "folder": "America/Argentina",
+  "file": "Talleres"
+ },
+ {
+  "name": "Tigre",
+  "folder": "America/Argentina",
+  "file": "Tigre"
+ },
+ {
+  "name": "Union",
+  "folder": "America/Argentina",
+  "file": "Union"
+ },
+ {
+  "name": "Velez",
+  "folder": "America/Argentina",
+  "file": "Velez"
+ },
+ {
+  "name": "America",
+  "folder": "America/Mexico",
+  "file": "America"
+ },
+ {
+  "name": "Atlante",
+  "folder": "America/Mexico",
+  "file": "Atlante"
+ },
+ {
+  "name": "Atlas",
+  "folder": "America/Mexico",
+  "file": "Atlas"
+ },
+ {
+  "name": "San Luis",
+  "folder": "America/Mexico",
+  "file": "San Luis"
+ },
+ {
+  "name": "Cruz Azul",
+  "folder": "America/Mexico",
+  "file": "Cruz Azul"
+ },
+ {
+  "name": "Chivas",
+  "folder": "America/Mexico",
+  "file": "Chivas"
+ },
+ {
+  "name": "Juarez",
+  "folder": "America/Mexico",
+  "file": "Juarez"
+ },
+ {
+  "name": "Leon",
+  "folder": "America/Mexico",
+  "file": "Leon"
+ },
+ {
+  "name": "Monterrey",
+  "folder": "America/Mexico",
+  "file": "Monterrey"
+ },
+ {
+  "name": "Necaxa",
+  "folder": "America/Mexico",
+  "file": "Necaxa"
+ },
+ {
+  "name": "Pachuca",
+  "folder": "America/Mexico",
+  "file": "Pachuca"
+ },
+ {
+  "name": "Puebla",
+  "folder": "America/Mexico",
+  "file": "Puebla"
+ },
+ {
+  "name": "Pumas",
+  "folder": "America/Mexico",
+  "file": "Pumas"
+ },
+ {
+  "name": "Queretaro",
+  "folder": "America/Mexico",
+  "file": "Queretaro"
+ },
+ {
+  "name": "Santos Laguna",
+  "folder": "America/Mexico",
+  "file": "Santos Laguna"
+ },
+ {
+  "name": "Tigres",
+  "folder": "America/Mexico",
+  "file": "Tigres"
+ },
+ {
+  "name": "Tijuana",
+  "folder": "America/Mexico",
+  "file": "Tijuana"
+ },
+ {
+  "name": "Toluca",
+  "folder": "America/Mexico",
+  "file": "Toluca"
+ },
+ {
+  "name": "Aguilas Doradas",
+  "folder": "America/Colombia",
+  "file": "Aguilas Doradas"
+ },
+ {
+  "name": "Alianza",
+  "folder": "America/Colombia",
+  "file": "Alianza"
+ },
+ {
+  "name": "America de Cali",
+  "folder": "America/Colombia",
+  "file": "America de Cali"
+ },
+ {
+  "name": "Bucaramanga",
+  "folder": "America/Colombia",
+  "file": "Bucaramanga"
+ },
+ {
+  "name": "Junior",
+  "folder": "America/Colombia",
+  "file": "Junior"
+ },
+ {
+  "name": "Nacional",
+  "folder": "America/Colombia",
+  "file": "Nacional"
+ },
+ {
+  "name": "Boyaca Chico",
+  "folder": "America/Colombia",
+  "file": "Boyaca Chico"
+ },
+ {
+  "name": "Cucuta",
+  "folder": "America/Colombia",
+  "file": "Cucuta"
+ },
+ {
+  "name": "Tolima",
+  "folder": "America/Colombia",
+  "file": "Tolima"
+ },
+ {
+  "name": "Deportivo Cali",
+  "folder": "America/Colombia",
+  "file": "Deportivo Cali"
+ },
+ {
+  "name": "Pasto",
+  "folder": "America/Colombia",
+  "file": "Pasto"
+ },
+ {
+  "name": "Pereira",
+  "folder": "America/Colombia",
+  "file": "Pereira"
+ },
+ {
+  "name": "Fortaleza",
+  "folder": "America/Colombia",
+  "file": "Fortaleza"
+ },
+ {
+  "name": "Medellin",
+  "folder": "America/Colombia",
+  "file": "Medellin"
+ },
+ {
+  "name": "Internacional Bogota",
+  "folder": "America/Colombia",
+  "file": "Internacional Bogota"
+ },
+ {
+  "name": "Jaguares",
+  "folder": "America/Colombia",
+  "file": "Jaguares"
+ },
+ {
+  "name": "Llaneros",
+  "folder": "America/Colombia",
+  "file": "Llaneros"
+ },
+ {
+  "name": "Millonarios",
+  "folder": "America/Colombia",
+  "file": "Millonarios"
+ },
+ {
+  "name": "Once Caldas",
+  "folder": "America/Colombia",
+  "file": "Once Caldas"
+ },
+ {
+  "name": "Santa Fe",
+  "folder": "America/Colombia",
+  "file": "Santa Fe"
+ },
+ {
+  "name": "Alajuelense",
+  "folder": "America/Other America",
+  "file": "Alajuelense"
+ },
+ {
+  "name": "Alianza Lima",
+  "folder": "America/Other America",
+  "file": "Alianza Lima"
+ },
+ {
+  "name": "Barcelona SC",
+  "folder": "America/Other America",
+  "file": "Barcelona SC"
+ },
+ {
+  "name": "Bolivar",
+  "folder": "America/Other America",
+  "file": "Bolivar"
+ },
+ {
+  "name": "Cerro Porteno",
+  "folder": "America/Other America",
+  "file": "Cerro Porteno"
+ },
+ {
+  "name": "Colo-Colo",
+  "folder": "America/Other America",
+  "file": "Colo-Colo"
+ },
+ {
+  "name": "Emelec",
+  "folder": "America/Other America",
+  "file": "Emelec"
+ },
+ {
+  "name": "Herediano",
+  "folder": "America/Other America",
+  "file": "Herediano"
+ },
+ {
+  "name": "Ind del Valle",
+  "folder": "America/Other America",
+  "file": "Ind del Valle"
+ },
+ {
+  "name": "LDU Quito",
+  "folder": "America/Other America",
+  "file": "LDU Quito"
+ },
+ {
+  "name": "Libertad",
+  "folder": "America/Other America",
+  "file": "Libertad"
+ },
+ {
+  "name": "Nacional",
+  "folder": "America/Other America",
+  "file": "Nacional"
+ },
+ {
+  "name": "Olimpia",
+  "folder": "America/Other America",
+  "file": "Olimpia"
+ },
+ {
+  "name": "Penarol",
+  "folder": "America/Other America",
+  "file": "Penarol"
+ },
+ {
+  "name": "Saprissa",
+  "folder": "America/Other America",
+  "file": "Saprissa"
+ },
+ {
+  "name": "Sporting Cristal",
+  "folder": "America/Other America",
+  "file": "Sporting Cristal"
+ },
+ {
+  "name": "The Strongest",
+  "folder": "America/Other America",
+  "file": "The Strongest"
+ },
+ {
+  "name": "Univ Catolica",
+  "folder": "America/Other America",
+  "file": "Univ Catolica"
+ },
+ {
+  "name": "U de Chile",
+  "folder": "America/Other America",
+  "file": "U de Chile"
+ },
+ {
+  "name": "Universitario",
+  "folder": "America/Other America",
+  "file": "Universitario"
+ },
+ {
+  "name": "Al Ahli",
+  "folder": "World",
+  "file": "Al Ahli"
+ },
+ {
+  "name": "Al Ahly",
+  "folder": "World",
+  "file": "Al Ahly"
+ },
+ {
+  "name": "Al Hilal",
+  "folder": "World",
+  "file": "Al Hilal"
+ },
+ {
+  "name": "Al Ittihad",
+  "folder": "World",
+  "file": "Al Ittihad"
+ },
+ {
+  "name": "Al Nassr",
+  "folder": "World",
+  "file": "Al Nassr"
+ },
+ {
+  "name": "Al Sadd",
+  "folder": "World",
+  "file": "Al Sadd"
+ },
+ {
+  "name": "Esperance",
+  "folder": "World",
+  "file": "Esperance"
+ },
+ {
+  "name": "Jeonbuk",
+  "folder": "World",
+  "file": "Jeonbuk"
+ },
+ {
+  "name": "Kaizer Chiefs",
+  "folder": "World",
+  "file": "Kaizer Chiefs"
+ },
+ {
+  "name": "Kashima Antlers",
+  "folder": "World",
+  "file": "Kashima Antlers"
+ },
+ {
+  "name": "Sundowns",
+  "folder": "World",
+  "file": "Sundowns"
+ },
+ {
+  "name": "Melbourne Victory",
+  "folder": "World",
+  "file": "Melbourne Victory"
+ },
+ {
+  "name": "Orlando Pirates",
+  "folder": "World",
+  "file": "Orlando Pirates"
+ },
+ {
+  "name": "Raja",
+  "folder": "World",
+  "file": "Raja"
+ },
+ {
+  "name": "Shanghai Port",
+  "folder": "World",
+  "file": "Shanghai Port"
+ },
+ {
+  "name": "Ulsan",
+  "folder": "World",
+  "file": "Ulsan"
+ },
+ {
+  "name": "Urawa Reds",
+  "folder": "World",
+  "file": "Urawa Reds"
+ },
+ {
+  "name": "Vissel Kobe",
+  "folder": "World",
+  "file": "Vissel Kobe"
+ },
+ {
+  "name": "Wydad",
+  "folder": "World",
+  "file": "Wydad"
+ },
+ {
+  "name": "Zamalek",
+  "folder": "World",
+  "file": "Zamalek"
+ },
+ {
+  "name": "Alanyaspor",
+  "folder": "Europe/Turkey",
+  "file": "Alanyaspor"
+ },
+ {
+  "name": "Amedspor",
+  "folder": "Europe/Turkey",
+  "file": "Amedspor"
+ },
+ {
+  "name": "Basaksehir",
+  "folder": "Europe/Turkey",
+  "file": "Basaksehir"
+ },
+ {
+  "name": "Besiktas",
+  "folder": "Europe/Turkey",
+  "file": "Besiktas"
+ },
+ {
+  "name": "Corum",
+  "folder": "Europe/Turkey",
+  "file": "Corum"
+ },
+ {
+  "name": "Erzurumspor",
+  "folder": "Europe/Turkey",
+  "file": "Erzurumspor"
+ },
+ {
+  "name": "Eyupspor",
+  "folder": "Europe/Turkey",
+  "file": "Eyupspor"
+ },
+ {
+  "name": "Fenerbahce",
+  "folder": "Europe/Turkey",
+  "file": "Fenerbahce"
+ },
+ {
+  "name": "Galatasaray",
+  "folder": "Europe/Turkey",
+  "file": "Galatasaray"
+ },
+ {
+  "name": "Gaziantep",
+  "folder": "Europe/Turkey",
+  "file": "Gaziantep"
+ },
+ {
+  "name": "Genclerbirligi",
+  "folder": "Europe/Turkey",
+  "file": "Genclerbirligi"
+ },
+ {
+  "name": "Goztepe",
+  "folder": "Europe/Turkey",
+  "file": "Goztepe"
+ },
+ {
+  "name": "Kasimpasa",
+  "folder": "Europe/Turkey",
+  "file": "Kasimpasa"
+ },
+ {
+  "name": "Kocaelispor",
+  "folder": "Europe/Turkey",
+  "file": "Kocaelispor"
+ },
+ {
+  "name": "Konyaspor",
+  "folder": "Europe/Turkey",
+  "file": "Konyaspor"
+ },
+ {
+  "name": "Rizespor",
+  "folder": "Europe/Turkey",
+  "file": "Rizespor"
+ },
+ {
+  "name": "Samsunspor",
+  "folder": "Europe/Turkey",
+  "file": "Samsunspor"
+ },
+ {
+  "name": "Trabzonspor",
+  "folder": "Europe/Turkey",
+  "file": "Trabzonspor"
+ }
 ]
