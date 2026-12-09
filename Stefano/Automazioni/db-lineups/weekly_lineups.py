@@ -169,6 +169,9 @@ def comp_rank(t):
     for i, label in enumerate(COMP_ORDER):
         if sub.endswith(' · ' + league_names(label)['en']):
             return i
+    for n in (1, 2, 3):  # vecchi nomi delle coppe ("Europe · Cup 1")
+        if sub.endswith(f' · Europe · Cup {n}'):
+            return n - 1
     return 99
 
 
@@ -688,12 +691,12 @@ def e(text):
 # Nomi mostrati delle leghe, uguali a quelli dell'app (folder_names.json).
 FOLDER_NAMES = json.load(open(os.path.join(HERE, 'folder_names.json')))
 CUP_NAMES = {
-    1: ('Europa · Coppa 1', 'Europe · Cup 1', 'Europe · Coupe 1',
-        'Europa · Copa 1', 'Europa · Taça 1', 'Europa · Pokal 1'),
-    2: ('Europa · Coppa 2', 'Europe · Cup 2', 'Europe · Coupe 2',
-        'Europa · Copa 2', 'Europa · Taça 2', 'Europa · Pokal 2'),
-    3: ('Europa · Coppa 3', 'Europe · Cup 3', 'Europe · Coupe 3',
-        'Europa · Copa 3', 'Europa · Taça 3', 'Europa · Pokal 3'),
+    1: ('Coppa Europea 1', 'European Cup 1', 'Coupe européenne 1',
+        'Copa Europea 1', 'Taça Europeia 1', 'Europapokal 1'),
+    2: ('Coppa Europea 2', 'European Cup 2', 'Coupe européenne 2',
+        'Copa Europea 2', 'Taça Europeia 2', 'Europapokal 2'),
+    3: ('Coppa Europea 3', 'European Cup 3', 'Coupe européenne 3',
+        'Copa Europea 3', 'Taça Europeia 3', 'Europapokal 3'),
 }
 DAYS = {
     'it': ('Lun', 'Mar', 'Mer', 'Gio', 'Ven', 'Sab', 'Dom'),
@@ -760,6 +763,15 @@ def weekend_section(all_teams, now):
     for t in alive:
         d = dt.datetime.fromisoformat(t['kickoff']).astimezone(ROME).date()
         days.setdefault(d, []).append(t)
+    # Competizione di ogni formazione: posizione (ordine) e titolino per
+    # lingua (dalla build 65 l'app lo mostra sopra ogni gruppo del giorno).
+    for t in alive:
+        r = comp_rank(t)
+        t['compRank'] = r
+        if r < len(COMP_ORDER):
+            t['compTitle'] = league_names(COMP_ORDER[r])
+        else:
+            t.pop('compTitle', None)
     folders = []
     for d in sorted(days, reverse=True):
         # Prima le coppe europee, poi i campionati per ranking; dentro ogni
