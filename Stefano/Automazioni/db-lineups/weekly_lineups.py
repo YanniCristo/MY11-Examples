@@ -157,13 +157,13 @@ CUPS = {
 }
 # Quante partite per giorno (lunedì=0 … domenica=6).
 PLAN = {
-    0: [('league', 3)],                                   # lunedì
-    4: [('league', 5)],                                   # venerdì
-    5: [('league', 10), ('tur.1', 1)],                    # sabato (+1 turca)
-    6: [('league', 10), ('tur.1', 1)],                    # domenica (+1 turca)
-    1: [('uefa.champions', 6)],                           # martedì
-    2: [('uefa.champions', 6)],                           # mercoledì
-    3: [('uefa.europa', 3), ('uefa.europa.conf', 2)],     # giovedì
+    0: [('league', 5)],                                   # lunedì
+    4: [('league', 8)],                                   # venerdì
+    5: [('league', 14), ('tur.1', 1)],                    # sabato (+1 turca)
+    6: [('league', 14), ('tur.1', 1)],                    # domenica (+1 turca)
+    1: [('uefa.champions', 18)],                          # martedì: tutte
+    2: [('uefa.champions', 18)],                          # mercoledì: tutte
+    3: [('uefa.europa', 6), ('uefa.europa.conf', 4)],     # giovedì
 }
 
 # Club più seguiti: punteggio di "cartello" (gli altri valgono il peso della lega).
