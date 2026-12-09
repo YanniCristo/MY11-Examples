@@ -43,21 +43,26 @@ META = 'catalog/db_lineups_v3_meta'
 TARGETS = [(DOC, META, 'db_base.json'), ('catalog/db_lineups_v4', 'catalog/db_lineups_v4_meta', 'db_base_v4.json')]
 
 
-OLD_HOME = {'Galatasaray', 'Fenerbahce', 'Besiktas'}
+# Immagini di maglie/loghi presenti nelle build vecchie (fino alla 64).
+LEGACY_ASSETS = set(open(os.path.join(HERE, 'legacy_assets_v3.txt')).read().split('\n')) - {''}
 
 
 def legacy_v3(section):
-    """Versioni vecchie (db_lineups_v3): non hanno le immagini Europe/Turkey.
-    Galatasaray, Fenerbahce e Besiktas tornano su Other Europe; le altre
-    squadre turche si tolgono."""
+    """Versioni vecchie (db_lineups_v3): non hanno le cartelle nuove (Lega
+    turca, olandese, belga, club aggiunti). Un club che prima stava in Other
+    Europe (Galatasaray, Ajax, Anderlecht…) torna lì; le squadre senza
+    immagine nelle build vecchie si tolgono."""
     sec = json.loads(json.dumps(section))
 
     def fix(p):
-        if not isinstance(p, str) or 'Europe/Turkey/' not in p:
+        if not isinstance(p, str) or not p.startswith(('Maglie/', 'Loghi/')) \
+                or p.startswith(('Maglie/Standard/', 'Maglie/Nazionali/', 'Maglie/Basket/')):
             return p, True
-        name = p.rsplit('/', 1)[1].rsplit('.', 1)[0]
-        if name in OLD_HOME:
-            return p.replace('Europe/Turkey/', 'Europe/Other Europe/'), True
+        if p in LEGACY_ASSETS:
+            return p, True
+        kind, file = p.split('/', 1)[0], p.rsplit('/', 1)[1]
+        if f'{kind}/Europe/Other Europe/{file}' in LEGACY_ASSETS:
+            return f'{kind}/Europe/Other Europe/{file}', True
         return p, False
 
     for f in sec.get('folders', []):
@@ -90,11 +95,20 @@ def publish_section(s, section, now, prova=False):
     for doc, meta_doc, base in TARGETS:
         sec = legacy_v3(section) if doc == DOC else section
         cat = read(s, doc) if s else None
+        basecat = json.load(open(os.path.join(HERE, base)))
         if not cat:
-            cat = json.load(open(os.path.join(HERE, base)))
+            cat = basecat
+        elif int(basecat.get('version', 0)) > int(cat.get('version', 0)):
+            # Base nuova (cartelle/squadre aggiunte nell'app): le sezioni fisse
+            # si prendono dalla base, weekend e Team of the Week restano quelli online.
+            live = {x.get('id'): x for x in cat.get('sections', []) if x.get('id') in ('weekend', 'totw')}
+            cat['sections'] = [live.get(x.get('id'), x) for x in basecat['sections']]
+            cat['version'] = max(int(cat.get('version', 0)), int(basecat['version']))
+            cat['_base_changed'] = True
         sections = cat.get('sections', [])
         old = next((x for x in sections if x.get('id') == sec['id']), None)
-        if json.dumps(sec, sort_keys=True) == json.dumps(old, sort_keys=True):
+        changed = cat.pop('_base_changed', False)
+        if json.dumps(sec, sort_keys=True) == json.dumps(old, sort_keys=True) and not changed:
             continue
         if old is None:
             cat['sections'] = [sec] + sections
@@ -104,7 +118,8 @@ def publish_section(s, section, now, prova=False):
             done.append((doc, 'prova'))
             continue
         meta = read(s, meta_doc) or {}
-        version = max(int(meta.get('version', 0)), int(cat.get('version', 0))) + 1
+        version = max(int(meta.get('version', 0)), int(cat.get('version', 0)),
+                      int(basecat.get('version', 0))) + 1
         stamp = now.isoformat(timespec='seconds')
         cat['version'] = version
         cat['updatedAt'] = stamp
@@ -132,6 +147,8 @@ LEAGUES = {
     'bra.1': ('Brazil', 'America/Brazil', 3.5),
     'por.1': ('Portugal', 'Europe/Portugal', 3.0),
     'tur.1': ('Turkey', 'Europe/Turkey', 3.0),
+    'ned.1': ('Netherlands', 'Europe/Netherlands', 3.0),
+    'bel.1': ('Belgium', 'Europe/Belgium', 2.5),
 }
 CUPS = {
     'uefa.champions': ('Europe · Cup 1', None, 7.0),
@@ -161,13 +178,19 @@ BIG = {
     'Santos': 6, 'Fiorentina': 6, 'Bologna': 5.5, 'Como': 5.5, 'Sevilla': 6,
     'Villarreal': 5.5, 'Athletic Bilbao': 6, 'Real Sociedad': 5.5, 'Betis': 5.5,
     'Ajax': 6.5, 'PSV': 6, 'Feyenoord': 6, 'Celtic': 6, 'Rangers': 5.5,
-    'Galatasaray': 6, 'Fenerbahce': 6, 'Besiktas': 5.5, 'Trabzonspor': 5, 'Basaksehir': 4.5, 'Brighton': 5.5, 'West Ham': 5.5,
+    'Club Brugge': 5.5, 'Anderlecht': 5, 'Galatasaray': 6, 'Fenerbahce': 6, 'Besiktas': 5.5, 'Trabzonspor': 5, 'Basaksehir': 4.5, 'Brighton': 5.5, 'West Ham': 5.5,
     'Stuttgart': 5.5, 'Frankfurt': 5.5, 'Lille': 5.5, 'Botafogo': 5.5,
     'Fluminense': 5.5, 'Gremio': 5.5, 'Internacional': 5.5, 'Atletico Mineiro': 5.5,
     'Cruzeiro': 5.5, 'Braga': 5,
 }
 # Nomi ESPN diversi dai nostri (teams.json).
 ALIASES = {
+    'az alkmaar': 'AZ', 'nec nijmegen': 'NEC', 'kaa gent': 'Gent', 'racing genk': 'Genk',
+    'royal charleroi sc': 'Charleroi', 'standard liege': 'Standard',
+    'union st.-gilloise': 'Union SG', 'waasland-beveren': 'Beveren',
+    'bsc young boys': 'Young Boys', 'legia warsaw': 'Legia', 'ludogorets razgrad': 'Ludogorets',
+    'apoel nicosia': 'APOEL', 'bodo/glimt': 'Bodo Glimt', 'fk bodo/glimt': 'Bodo Glimt',
+    'slavia prague': 'Slavia Praha', 'sparta prague': 'Sparta Praha', 'aek athens': 'AEK Athens',
     'manchester city': 'Man City', 'manchester united': 'Man United',
     'bayern munich': 'Bayern', 'paris saint-germain': 'PSG',
     'internazionale': 'Inter', 'ac milan': 'Milan', 'as roma': 'Roma',

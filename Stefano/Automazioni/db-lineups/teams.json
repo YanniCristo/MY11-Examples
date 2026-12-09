@@ -480,6 +480,96 @@
   "file": "Troyes"
  },
  {
+  "name": "ADO Den Haag",
+  "folder": "Europe/Netherlands",
+  "file": "ADO Den Haag"
+ },
+ {
+  "name": "Ajax",
+  "folder": "Europe/Netherlands",
+  "file": "Ajax"
+ },
+ {
+  "name": "AZ",
+  "folder": "Europe/Netherlands",
+  "file": "AZ"
+ },
+ {
+  "name": "Cambuur",
+  "folder": "Europe/Netherlands",
+  "file": "Cambuur"
+ },
+ {
+  "name": "Excelsior",
+  "folder": "Europe/Netherlands",
+  "file": "Excelsior"
+ },
+ {
+  "name": "Feyenoord",
+  "folder": "Europe/Netherlands",
+  "file": "Feyenoord"
+ },
+ {
+  "name": "Fortuna Sittard",
+  "folder": "Europe/Netherlands",
+  "file": "Fortuna Sittard"
+ },
+ {
+  "name": "Go Ahead Eagles",
+  "folder": "Europe/Netherlands",
+  "file": "Go Ahead Eagles"
+ },
+ {
+  "name": "Groningen",
+  "folder": "Europe/Netherlands",
+  "file": "Groningen"
+ },
+ {
+  "name": "Heerenveen",
+  "folder": "Europe/Netherlands",
+  "file": "Heerenveen"
+ },
+ {
+  "name": "NEC",
+  "folder": "Europe/Netherlands",
+  "file": "NEC"
+ },
+ {
+  "name": "PEC Zwolle",
+  "folder": "Europe/Netherlands",
+  "file": "PEC Zwolle"
+ },
+ {
+  "name": "PSV",
+  "folder": "Europe/Netherlands",
+  "file": "PSV"
+ },
+ {
+  "name": "Sparta Rotterdam",
+  "folder": "Europe/Netherlands",
+  "file": "Sparta Rotterdam"
+ },
+ {
+  "name": "Telstar",
+  "folder": "Europe/Netherlands",
+  "file": "Telstar"
+ },
+ {
+  "name": "Twente",
+  "folder": "Europe/Netherlands",
+  "file": "Twente"
+ },
+ {
+  "name": "Utrecht",
+  "folder": "Europe/Netherlands",
+  "file": "Utrecht"
+ },
+ {
+  "name": "Willem II",
+  "folder": "Europe/Netherlands",
+  "file": "Willem II"
+ },
+ {
   "name": "Academico Viseu",
   "folder": "Europe/Portugal",
   "file": "Academico Viseu"
@@ -570,14 +660,319 @@
   "file": "Vitoria Guimaraes"
  },
  {
-  "name": "Ajax",
-  "folder": "Europe/Other Europe",
-  "file": "Ajax"
+  "name": "Anderlecht",
+  "folder": "Europe/Belgium",
+  "file": "Anderlecht"
  },
  {
-  "name": "Anderlecht",
+  "name": "Antwerp",
+  "folder": "Europe/Belgium",
+  "file": "Antwerp"
+ },
+ {
+  "name": "Beveren",
+  "folder": "Europe/Belgium",
+  "file": "Beveren"
+ },
+ {
+  "name": "Cercle Brugge",
+  "folder": "Europe/Belgium",
+  "file": "Cercle Brugge"
+ },
+ {
+  "name": "Charleroi",
+  "folder": "Europe/Belgium",
+  "file": "Charleroi"
+ },
+ {
+  "name": "Club Brugge",
+  "folder": "Europe/Belgium",
+  "file": "Club Brugge"
+ },
+ {
+  "name": "Genk",
+  "folder": "Europe/Belgium",
+  "file": "Genk"
+ },
+ {
+  "name": "Gent",
+  "folder": "Europe/Belgium",
+  "file": "Gent"
+ },
+ {
+  "name": "Kortrijk",
+  "folder": "Europe/Belgium",
+  "file": "Kortrijk"
+ },
+ {
+  "name": "La Louviere",
+  "folder": "Europe/Belgium",
+  "file": "La Louviere"
+ },
+ {
+  "name": "Lommel",
+  "folder": "Europe/Belgium",
+  "file": "Lommel"
+ },
+ {
+  "name": "Mechelen",
+  "folder": "Europe/Belgium",
+  "file": "Mechelen"
+ },
+ {
+  "name": "OH Leuven",
+  "folder": "Europe/Belgium",
+  "file": "OH Leuven"
+ },
+ {
+  "name": "Sint-Truiden",
+  "folder": "Europe/Belgium",
+  "file": "Sint-Truiden"
+ },
+ {
+  "name": "Standard",
+  "folder": "Europe/Belgium",
+  "file": "Standard"
+ },
+ {
+  "name": "Union SG",
+  "folder": "Europe/Belgium",
+  "file": "Union SG"
+ },
+ {
+  "name": "Westerlo",
+  "folder": "Europe/Belgium",
+  "file": "Westerlo"
+ },
+ {
+  "name": "Zulte Waregem",
+  "folder": "Europe/Belgium",
+  "file": "Zulte Waregem"
+ },
+ {
+  "name": "Alanyaspor",
+  "folder": "Europe/Turkey",
+  "file": "Alanyaspor"
+ },
+ {
+  "name": "Amedspor",
+  "folder": "Europe/Turkey",
+  "file": "Amedspor"
+ },
+ {
+  "name": "Besiktas",
+  "folder": "Europe/Turkey",
+  "file": "Besiktas"
+ },
+ {
+  "name": "Rizespor",
+  "folder": "Europe/Turkey",
+  "file": "Rizespor"
+ },
+ {
+  "name": "Erzurumspor",
+  "folder": "Europe/Turkey",
+  "file": "Erzurumspor"
+ },
+ {
+  "name": "Eyupspor",
+  "folder": "Europe/Turkey",
+  "file": "Eyupspor"
+ },
+ {
+  "name": "Fenerbahce",
+  "folder": "Europe/Turkey",
+  "file": "Fenerbahce"
+ },
+ {
+  "name": "Galatasaray",
+  "folder": "Europe/Turkey",
+  "file": "Galatasaray"
+ },
+ {
+  "name": "Gaziantep",
+  "folder": "Europe/Turkey",
+  "file": "Gaziantep"
+ },
+ {
+  "name": "Genclerbirligi",
+  "folder": "Europe/Turkey",
+  "file": "Genclerbirligi"
+ },
+ {
+  "name": "Goztepe",
+  "folder": "Europe/Turkey",
+  "file": "Goztepe"
+ },
+ {
+  "name": "Basaksehir",
+  "folder": "Europe/Turkey",
+  "file": "Basaksehir"
+ },
+ {
+  "name": "Kasimpasa",
+  "folder": "Europe/Turkey",
+  "file": "Kasimpasa"
+ },
+ {
+  "name": "Kocaelispor",
+  "folder": "Europe/Turkey",
+  "file": "Kocaelispor"
+ },
+ {
+  "name": "Konyaspor",
+  "folder": "Europe/Turkey",
+  "file": "Konyaspor"
+ },
+ {
+  "name": "Samsunspor",
+  "folder": "Europe/Turkey",
+  "file": "Samsunspor"
+ },
+ {
+  "name": "Trabzonspor",
+  "folder": "Europe/Turkey",
+  "file": "Trabzonspor"
+ },
+ {
+  "name": "Corum",
+  "folder": "Europe/Turkey",
+  "file": "Corum"
+ },
+ {
+  "name": "AEK Athens",
   "folder": "Europe/Other Europe",
-  "file": "Anderlecht"
+  "file": "AEK Athens"
+ },
+ {
+  "name": "APOEL",
+  "folder": "Europe/Other Europe",
+  "file": "APOEL"
+ },
+ {
+  "name": "Bodo Glimt",
+  "folder": "Europe/Other Europe",
+  "file": "Bodo Glimt"
+ },
+ {
+  "name": "Brondby",
+  "folder": "Europe/Other Europe",
+  "file": "Brondby"
+ },
+ {
+  "name": "CFR Cluj",
+  "folder": "Europe/Other Europe",
+  "file": "CFR Cluj"
+ },
+ {
+  "name": "CSKA Sofia",
+  "folder": "Europe/Other Europe",
+  "file": "CSKA Sofia"
+ },
+ {
+  "name": "FCSB",
+  "folder": "Europe/Other Europe",
+  "file": "FCSB"
+ },
+ {
+  "name": "Ferencvaros",
+  "folder": "Europe/Other Europe",
+  "file": "Ferencvaros"
+ },
+ {
+  "name": "Hajduk Split",
+  "folder": "Europe/Other Europe",
+  "file": "Hajduk Split"
+ },
+ {
+  "name": "Lech Poznan",
+  "folder": "Europe/Other Europe",
+  "file": "Lech Poznan"
+ },
+ {
+  "name": "Legia",
+  "folder": "Europe/Other Europe",
+  "file": "Legia"
+ },
+ {
+  "name": "Ludogorets",
+  "folder": "Europe/Other Europe",
+  "file": "Ludogorets"
+ },
+ {
+  "name": "Maccabi Haifa",
+  "folder": "Europe/Other Europe",
+  "file": "Maccabi Haifa"
+ },
+ {
+  "name": "Maccabi Tel Aviv",
+  "folder": "Europe/Other Europe",
+  "file": "Maccabi Tel Aviv"
+ },
+ {
+  "name": "Malmo",
+  "folder": "Europe/Other Europe",
+  "file": "Malmo"
+ },
+ {
+  "name": "Midtjylland",
+  "folder": "Europe/Other Europe",
+  "file": "Midtjylland"
+ },
+ {
+  "name": "Molde",
+  "folder": "Europe/Other Europe",
+  "file": "Molde"
+ },
+ {
+  "name": "Partizan",
+  "folder": "Europe/Other Europe",
+  "file": "Partizan"
+ },
+ {
+  "name": "Qarabag",
+  "folder": "Europe/Other Europe",
+  "file": "Qarabag"
+ },
+ {
+  "name": "Rapid Wien",
+  "folder": "Europe/Other Europe",
+  "file": "Rapid Wien"
+ },
+ {
+  "name": "Rosenborg",
+  "folder": "Europe/Other Europe",
+  "file": "Rosenborg"
+ },
+ {
+  "name": "Slavia Praha",
+  "folder": "Europe/Other Europe",
+  "file": "Slavia Praha"
+ },
+ {
+  "name": "Slovan Bratislava",
+  "folder": "Europe/Other Europe",
+  "file": "Slovan Bratislava"
+ },
+ {
+  "name": "Sparta Praha",
+  "folder": "Europe/Other Europe",
+  "file": "Sparta Praha"
+ },
+ {
+  "name": "Sturm Graz",
+  "folder": "Europe/Other Europe",
+  "file": "Sturm Graz"
+ },
+ {
+  "name": "Viktoria Plzen",
+  "folder": "Europe/Other Europe",
+  "file": "Viktoria Plzen"
+ },
+ {
+  "name": "Young Boys",
+  "folder": "Europe/Other Europe",
+  "file": "Young Boys"
  },
  {
   "name": "Basel",
@@ -588,11 +983,6 @@
   "name": "Celtic",
   "folder": "Europe/Other Europe",
   "file": "Celtic"
- },
- {
-  "name": "Club Brugge",
-  "folder": "Europe/Other Europe",
-  "file": "Club Brugge"
  },
  {
   "name": "Copenhagen",
@@ -610,11 +1000,6 @@
   "file": "Dynamo Kyiv"
  },
  {
-  "name": "Feyenoord",
-  "folder": "Europe/Other Europe",
-  "file": "Feyenoord"
- },
- {
   "name": "Olympiacos",
   "folder": "Europe/Other Europe",
   "file": "Olympiacos"
@@ -628,11 +1013,6 @@
   "name": "PAOK",
   "folder": "Europe/Other Europe",
   "file": "PAOK"
- },
- {
-  "name": "PSV",
-  "folder": "Europe/Other Europe",
-  "file": "PSV"
  },
  {
   "name": "Rangers",
@@ -1245,6 +1625,21 @@
   "file": "Santa Fe"
  },
  {
+  "name": "Comunicaciones",
+  "folder": "America/Other America",
+  "file": "Comunicaciones"
+ },
+ {
+  "name": "Defensor",
+  "folder": "America/Other America",
+  "file": "Defensor"
+ },
+ {
+  "name": "Motagua",
+  "folder": "America/Other America",
+  "file": "Motagua"
+ },
+ {
   "name": "Alajuelense",
   "folder": "America/Other America",
   "file": "Alajuelense"
@@ -1345,6 +1740,31 @@
   "file": "Universitario"
  },
  {
+  "name": "Al Ain",
+  "folder": "World",
+  "file": "Al Ain"
+ },
+ {
+  "name": "Esteghlal",
+  "folder": "World",
+  "file": "Esteghlal"
+ },
+ {
+  "name": "Persepolis",
+  "folder": "World",
+  "file": "Persepolis"
+ },
+ {
+  "name": "Sydney FC",
+  "folder": "World",
+  "file": "Sydney FC"
+ },
+ {
+  "name": "Yokohama FM",
+  "folder": "World",
+  "file": "Yokohama FM"
+ },
+ {
   "name": "Al Ahli",
   "folder": "World",
   "file": "Al Ahli"
@@ -1443,95 +1863,5 @@
   "name": "Zamalek",
   "folder": "World",
   "file": "Zamalek"
- },
- {
-  "name": "Alanyaspor",
-  "folder": "Europe/Turkey",
-  "file": "Alanyaspor"
- },
- {
-  "name": "Amedspor",
-  "folder": "Europe/Turkey",
-  "file": "Amedspor"
- },
- {
-  "name": "Basaksehir",
-  "folder": "Europe/Turkey",
-  "file": "Basaksehir"
- },
- {
-  "name": "Besiktas",
-  "folder": "Europe/Turkey",
-  "file": "Besiktas"
- },
- {
-  "name": "Corum",
-  "folder": "Europe/Turkey",
-  "file": "Corum"
- },
- {
-  "name": "Erzurumspor",
-  "folder": "Europe/Turkey",
-  "file": "Erzurumspor"
- },
- {
-  "name": "Eyupspor",
-  "folder": "Europe/Turkey",
-  "file": "Eyupspor"
- },
- {
-  "name": "Fenerbahce",
-  "folder": "Europe/Turkey",
-  "file": "Fenerbahce"
- },
- {
-  "name": "Galatasaray",
-  "folder": "Europe/Turkey",
-  "file": "Galatasaray"
- },
- {
-  "name": "Gaziantep",
-  "folder": "Europe/Turkey",
-  "file": "Gaziantep"
- },
- {
-  "name": "Genclerbirligi",
-  "folder": "Europe/Turkey",
-  "file": "Genclerbirligi"
- },
- {
-  "name": "Goztepe",
-  "folder": "Europe/Turkey",
-  "file": "Goztepe"
- },
- {
-  "name": "Kasimpasa",
-  "folder": "Europe/Turkey",
-  "file": "Kasimpasa"
- },
- {
-  "name": "Kocaelispor",
-  "folder": "Europe/Turkey",
-  "file": "Kocaelispor"
- },
- {
-  "name": "Konyaspor",
-  "folder": "Europe/Turkey",
-  "file": "Konyaspor"
- },
- {
-  "name": "Rizespor",
-  "folder": "Europe/Turkey",
-  "file": "Rizespor"
- },
- {
-  "name": "Samsunspor",
-  "folder": "Europe/Turkey",
-  "file": "Samsunspor"
- },
- {
-  "name": "Trabzonspor",
-  "folder": "Europe/Turkey",
-  "file": "Trabzonspor"
  }
 ]
