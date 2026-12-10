@@ -92,14 +92,12 @@ Loghi/America/Other America/Barcelona SC.webp
 Loghi/America/Other America/Bolivar.webp
 Loghi/America/Other America/Cerro Porteno.webp
 Loghi/America/Other America/Colo-Colo.webp
-Loghi/America/Other America/Comunicaciones.webp
 Loghi/America/Other America/Defensor.webp
 Loghi/America/Other America/Emelec.webp
 Loghi/America/Other America/Herediano.webp
 Loghi/America/Other America/Ind del Valle.webp
 Loghi/America/Other America/LDU Quito.webp
 Loghi/America/Other America/Libertad.webp
-Loghi/America/Other America/Motagua.webp
 Loghi/America/Other America/Nacional.webp
 Loghi/America/Other America/Olimpia.webp
 Loghi/America/Other America/Penarol.webp
@@ -368,7 +366,6 @@ Loghi/World/Kaizer Chiefs.webp
 Loghi/World/Kashima Antlers.webp
 Loghi/World/Melbourne Victory.webp
 Loghi/World/Orlando Pirates.webp
-Loghi/World/Persepolis.webp
 Loghi/World/Raja.webp
 Loghi/World/Shanghai Port.webp
 Loghi/World/Sundowns.webp
@@ -473,14 +470,12 @@ Maglie/America/Other America/Barcelona SC.webp
 Maglie/America/Other America/Bolivar.webp
 Maglie/America/Other America/Cerro Porteno.webp
 Maglie/America/Other America/Colo-Colo.webp
-Maglie/America/Other America/Comunicaciones.webp
 Maglie/America/Other America/Defensor.webp
 Maglie/America/Other America/Emelec.webp
 Maglie/America/Other America/Herediano.webp
 Maglie/America/Other America/Ind del Valle.webp
 Maglie/America/Other America/LDU Quito.webp
 Maglie/America/Other America/Libertad.webp
-Maglie/America/Other America/Motagua.webp
 Maglie/America/Other America/Nacional.webp
 Maglie/America/Other America/Olimpia.webp
 Maglie/America/Other America/Penarol.webp
@@ -742,35 +737,55 @@ Maglie/History/Argentina 2022.webp
 Maglie/History/Barcelona 1992.webp
 Maglie/History/Barcelona 2011.webp
 Maglie/History/Bayern 1974.webp
+Maglie/History/Bayern 2001.webp
 Maglie/History/Bayern 2013.webp
 Maglie/History/Benfica 1962.webp
 Maglie/History/Brazil 1958.webp
 Maglie/History/Brazil 1970.webp
 Maglie/History/Brazil 1994.webp
 Maglie/History/Brazil 2002.webp
+Maglie/History/Cameroon 1990.webp
 Maglie/History/Celtic 1967.webp
+Maglie/History/Colombia 1994.webp
+Maglie/History/Croatia 1998.webp
+Maglie/History/Denmark 1986.webp
+Maglie/History/Dortmund 1997.webp
 Maglie/History/England 1966.webp
+Maglie/History/France 1984.webp
 Maglie/History/France 1998.webp
+Maglie/History/Germany 1996.webp
 Maglie/History/Germany 2014.webp
+Maglie/History/Hungary 1954.webp
 Maglie/History/Inter 1965.webp
 Maglie/History/Italy 1968.webp
 Maglie/History/Italy 1982.webp
 Maglie/History/Italy 2006.webp
+Maglie/History/Jamaica 1998.webp
 Maglie/History/Juventus 1996.webp
 Maglie/History/Liverpool 1977.webp
+Maglie/History/Liverpool 1984.webp
 Maglie/History/Liverpool 2019.webp
 Maglie/History/Man City 2023.webp
 Maglie/History/Man United 1999.webp
 Maglie/History/Marseille 1993.webp
+Maglie/History/Mexico 1998.webp
 Maglie/History/Milan 1989.webp
+Maglie/History/Napoli 1987.webp
+Maglie/History/Netherlands 1974.webp
 Maglie/History/Netherlands 1988.webp
+Maglie/History/Nigeria 1996.webp
 Maglie/History/Nottingham Forest 1979.webp
+Maglie/History/Peru 1970.webp
 Maglie/History/Porto 2004.webp
 Maglie/History/Real Madrid 1960.webp
 Maglie/History/Real Madrid 2002.webp
+Maglie/History/Red Star 1991.webp
 Maglie/History/Santos 1962.webp
 Maglie/History/Spain 2010.webp
 Maglie/History/Spain 2024.webp
+Maglie/History/Steaua 1986.webp
+Maglie/History/USA 1994.webp
+Maglie/History/USSR 1988.webp
 Maglie/History/Uruguay 1950.webp
 Maglie/History/West Germany 1954.webp
 Maglie/History/West Germany 1974.webp
@@ -789,7 +804,6 @@ Maglie/World/Kaizer Chiefs.webp
 Maglie/World/Kashima Antlers.webp
 Maglie/World/Melbourne Victory.webp
 Maglie/World/Orlando Pirates.webp
-Maglie/World/Persepolis.webp
 Maglie/World/Raja.webp
 Maglie/World/Shanghai Port.webp
 Maglie/World/Sundowns.webp
