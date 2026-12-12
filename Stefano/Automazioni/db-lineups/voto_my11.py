@@ -165,7 +165,7 @@ def voto(espn_stats, role, team_goals, opp_goals, exp_diff=0.0, fm=None,
     a = es.get('goalAssists', 0) or _v(s, 'Assists')
     yel, red = es.get('yellowCards', 0), es.get('redCards', 0)
     og = es.get('ownGoals', 0)
-    mins = minutes if minutes else (_v(s, 'Minutes played') if fm and _v(s, 'Minutes played') else 90)
+    mins = minutes if minutes is not None else (_v(s, 'Minutes played') if fm and _v(s, 'Minutes played') else 90)
     if mins < 20 and not (g or a or red):
         return None
     f = min(1.0, max(mins, 30) / 90.0)
